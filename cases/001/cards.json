@@ -28,7 +28,9 @@
             143,
             150,
             165
-          ]
+          ],
+          "clip": "media/01/clip.mp4",
+          "gallery": "media/01/README.md"
         },
         {
           "section": "屋脊",
@@ -44,7 +46,9 @@
             2199,
             2207,
             2250
-          ]
+          ],
+          "clip": "media/05/clip.mp4",
+          "gallery": "media/05/README.md"
         },
         {
           "section": "终局",
@@ -63,7 +67,9 @@
             4949,
             4950,
             4980
-          ]
+          ],
+          "clip": "media/11/clip.mp4",
+          "gallery": "media/11/README.md"
         }
       ]
     },
@@ -92,7 +98,9 @@
             908,
             915,
             930
-          ]
+          ],
+          "clip": "media/02/clip.mp4",
+          "gallery": "media/02/README.md"
         }
       ]
     },
@@ -121,7 +129,9 @@
             1755,
             1763,
             1770
-          ]
+          ],
+          "clip": "media/03/clip.mp4",
+          "gallery": "media/03/README.md"
         }
       ]
     },
@@ -150,7 +160,9 @@
             2055,
             2070,
             2100
-          ]
+          ],
+          "clip": "media/04/clip.mp4",
+          "gallery": "media/04/README.md"
         }
       ]
     },
@@ -179,7 +191,9 @@
             2490,
             2513,
             2520
-          ]
+          ],
+          "clip": "media/06/clip.mp4",
+          "gallery": "media/06/README.md"
         },
         {
           "section": "天地",
@@ -195,7 +209,9 @@
             4230,
             4245,
             4260
-          ]
+          ],
+          "clip": "media/10/clip.mp4",
+          "gallery": "media/10/README.md"
         }
       ]
     },
@@ -224,7 +240,9 @@
             3068,
             3075,
             3083
-          ]
+          ],
+          "clip": "media/07/clip.mp4",
+          "gallery": "media/07/README.md"
         }
       ]
     },
@@ -253,7 +271,9 @@
             3285,
             3293,
             3300
-          ]
+          ],
+          "clip": "media/08/clip.mp4",
+          "gallery": "media/08/README.md"
         },
         {
           "section": "回场",
@@ -269,7 +289,9 @@
             3576,
             3578,
             3600
-          ]
+          ],
+          "clip": "media/09/clip.mp4",
+          "gallery": "media/09/README.md"
         }
       ]
     },
@@ -298,7 +320,9 @@
             3576,
             3578,
             3600
-          ]
+          ],
+          "clip": "media/09/clip.mp4",
+          "gallery": "media/09/README.md"
         }
       ]
     },
@@ -327,7 +351,9 @@
             4230,
             4245,
             4260
-          ]
+          ],
+          "clip": "media/10/clip.mp4",
+          "gallery": "media/10/README.md"
         }
       ]
     },
@@ -356,7 +382,9 @@
             4230,
             4245,
             4260
-          ]
+          ],
+          "clip": "media/10/clip.mp4",
+          "gallery": "media/10/README.md"
         },
         {
           "section": "终局",
@@ -375,7 +403,9 @@
             4949,
             4950,
             4980
-          ]
+          ],
+          "clip": "media/11/clip.mp4",
+          "gallery": "media/11/README.md"
         }
       ]
     }
