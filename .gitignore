@@ -1,0 +1,11 @@
+/datasets/
+/outputs/
+/.venv/
+__pycache__/
+*.pyc
+*.raw
+*.joblib
+*.onnx
+*.safetensors
+*.pt
+/film/*.exe

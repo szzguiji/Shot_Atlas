@@ -1,0 +1,30 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#101316;--sheet:#191e23;--line:#343b42;--main:#edf1ee;--sub:#aab5bf;--mint:#8de5c9;--gold:#ffc384}
+body{margin:auto;max-width:1560px;background:var(--bg);color:var(--main);font:15px/1.65 "Segoe UI","Microsoft YaHei",sans-serif;padding:0 4vw 64px}
+a{color:var(--mint);text-decoration:none}a:hover{color:white}
+header,.row,nav,footer{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+header{padding:20px 0;border-bottom:1px solid var(--line);justify-content:space-between}
+header b,.eyebrow{font:600 13px monospace;color:var(--mint);letter-spacing:.12em}
+nav{gap:20px}nav a{color:var(--sub)}h1{font-size:clamp(26px,3.6vw,54px);line-height:1.2;letter-spacing:-.035em;margin:32px 0 14px}
+h2{margin:24px 0 12px;font-size:21px}h3{font-weight:600;margin:5px 0}p{margin:8px 0}small,.muted{color:var(--sub)}strong,.gold{color:var(--gold)}
+button,select,input,.btn{font:inherit;color:var(--main);background:var(--sheet);border:1px solid var(--line);padding:7px 12px;border-radius:7px;cursor:pointer;max-width:100%}
+button:hover,.btn:hover,input:focus,select:hover{border-color:var(--mint)}button:disabled{opacity:.4}button.on,.primary{background:var(--mint);color:#0b2920;font-weight:600}
+#filters{padding:17px 0;border-bottom:1px solid var(--line)}#q{flex:1;min-width:180px}#results{justify-content:space-between;margin:18px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(310px,100%),1fr));gap:22px 16px}
+.tile,.panel{background:var(--sheet);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.tile{padding:0;text-align:left;align-self:start;display:block;position:relative;color:var(--main);width:100%}
+.tile img{width:100%;aspect-ratio:16/9;display:block;object-fit:contain;background:#090b0e}.tile:hover{border-color:var(--mint)}
+.tile .tag{position:absolute;top:10px;left:10px;background:#101316de;color:var(--main);border-radius:4px;padding:2px 7px;font:12px/1.7 monospace}
+.tile div,.panel{padding:15px}.id{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--sub);font:12px/1.6 monospace}
+.tile p{font-size:14px}.chip{display:inline-block;color:var(--mint);font-size:13px;margin-right:9px}footer{justify-content:center;margin:26px}
+dialog{position:fixed;width:min(1440px,98vw);height:95vh;max-height:95vh;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:inherit;padding:0 20px 30px}
+dialog::backdrop{background:#030608e0}dialog header{position:sticky;top:0;z-index:3;background:var(--bg);padding:12px 0}dialog header span{max-width:60%;overflow-wrap:anywhere}
+.duo{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:22px;margin:18px 0}.duo>div{min-width:0}
+#stage{position:relative;background:black;max-height:49vh;width:100%;margin:auto}#stage img,#stage canvas{width:100%;height:100%;object-fit:contain;position:absolute;inset:0}
+#seek{padding:0;flex:1;accent-color:var(--mint)}.time{font:13px monospace;color:var(--gold)}
+#charts svg,#plan svg{width:100%;display:block;background:#0d1115;border-radius:7px}#charts{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:14px}
+#charts small{display:block;font-size:12px}#phases{max-height:315px;overflow:auto;margin:12px 0}#phases button{display:block;width:100%;text-align:left;font-size:13px;border-radius:0;border-width:0 0 1px}
+#bar{display:flex;margin-top:12px;gap:1px}#bar button{height:14px;min-width:0;padding:0;border:0;border-radius:0}
+.keys{width:100%;display:block;margin-top:12px}dl{display:grid;grid-template-columns:6em 1fr;gap:9px;margin:10px 0}dt{color:var(--sub)}dd{margin:0;overflow-wrap:anywhere}
+.hero{padding:28px 0}.hero h1{max-width:980px;font-size:clamp(32px,4.6vw,68px)}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0}.metrics b{display:block;font:500 clamp(21px,2.6vw,36px) monospace;color:var(--mint)}
+@media(max-width:850px){.duo{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}dialog{padding:0 10px}header{gap:6px}nav{gap:12px}body{font-size:14px}#stage{max-height:40vh}.grid{gap:12px}}

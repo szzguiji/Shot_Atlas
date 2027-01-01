@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shot Atlas V2.1 · 全片浏览</title>
+<title>Shot Atlas Film · 全片浏览</title>
 <style>
 :root{color-scheme:dark;--ink:#efede7;--teal:#70dfc6;--muted:#a9b1ba;--base:#0f1216;--line:#323943;--gold:#f1ba71}
 *{box-sizing:border-box}body{background:var(--base);color:var(--ink);font:15px/1.6 system-ui;margin:auto;max-width:1550px;padding:22px 4vw 60px}
@@ -31,14 +31,21 @@ footer{justify-content:center;margin-top:20px}dialog{width:min(780px,96vw);backg
 #marker{font-size:13px;color:#c1a3ff}.action{color:#c1a3ff}
 #list{max-height:200px;overflow:auto}.card.hot{border-color:#635577}
 </style>
-<header><b>SHOT ATLAS 02.1　/　全片浏览</b><label class="file">关联本地原片<input hidden id="source" type="file" accept="video/*,.mkv"></label></header>
+<header><b id="version">SHOT ATLAS　/　全片浏览</b><label class="file">关联本地原片<input hidden id="source" type="file" accept="video/*,.mkv"></label></header>
 <h1 id="name"></h1><div id="info" class="muted"></div>
 <section>
 <div class="line spread"><span><span class="teal">画面变化</span>　<span class="gold">声音电平</span>　<span class="action">高变化</span>　代表帧平均色</span><small id="hover">点时间轴跳转</small></div>
 <canvas id="chart" height="150" width="1400"></canvas><div class="line spread"><small>00:00:00</small><small id="end"></small></div>
 </section>
 <section>
-<div class="line spread"><label>运镜复核　<select style="max-width:68vw" id="cam"><option value="">选择一段画面运动</option></select></label><small id="camCount"></small></div>
+<div id="v22" hidden>
+<b>镜内变化</b>　<select style="max-width:70vw" id="shot22"></select>
+<p id="summary22"></p>
+<canvas id="traces22" width="1150" height="180" style="height:160px"></canvas>
+<small id="range22"></small>
+<div id="phases22" style="max-height:200px;overflow:auto"></div>
+<small>点击阶段选取回看窗口。方向为纹理运动，拍法与跟踪为候选。中断处请查固定参照。</small><hr></div>
+<div class="line spread"><label>V2.1 运镜复核　<select style="max-width:68vw" id="cam"><option value="">选择一段画面运动</option></select></label><small id="camCount"></small></div>
 <div id="camPanel" hidden>
 <div id="camPics" style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:13px 0"></div>
 <div id="camInfo"></div>
@@ -200,6 +207,47 @@ function suggestCam(){
  if(best){camMenu.value=String(best);camMenu.onchange()}
 }
 suggestCam();
+$('version').textContent='SHOT ATLAS '+m.version+'　/　全片浏览';
+if(data.trajectory){
+ const menu=$('shot22'),series=data.trajectory.shots;
+ $('v22').hidden=false;
+ series.forEach((r,i)=>menu.add(new Option('#'+r.shot+' · '+time(shots[i][1])+' · '+r.dominant,i)));
+ menu.onchange=()=>{
+  const r=series[Number(menu.value)],panel=$('phases22');
+  panel.replaceChildren();
+  const rows=data.trajectory.rows.slice(r.first,r.stop),plot=$('traces22'),ctx=plot.getContext('2d');
+  ctx.clearRect(0,0,1150,180);
+  const colors=['#8de5c9','#86bbfa','#ffc384','#d5aaff','#ec9282'],names=['水平 %宽','垂直 %高','尺度 %','顺转 °','平移 %/s'];
+  let v=[0,0,0,0],steps=[],limit=[0,0,0,0,0];
+  const left=rows[0]?.[2]??0,duration=(rows[rows.length-1]?.[3]??left)-left;
+  for(const row of rows){
+   if(row[5]==null){steps.push(null);v=[0,0,0,0];continue}
+   v=[v[0]+row[5],v[1]+row[6],(1+v[2]/100)*(100+row[7])-100,v[3]+row[8],row[9]];
+   steps.push([(row[3]-left)/duration,v]);limit=limit.map((n,k)=>Math.max(n,Math.abs(v[k])))
+  }
+  colors.forEach((color,k)=>{
+   ctx.strokeStyle=color;ctx.lineWidth=2;ctx.beginPath();let pen=false;
+   for(const point of steps){
+    if(!point){pen=false;continue}
+    const x=230*k+10+210*point[0],y=90-76*point[1][k]/(limit[k]||1);
+    if(pen)ctx.lineTo(x,y);else ctx.moveTo(x,y);pen=true
+   }
+   ctx.stroke()
+  });
+  $('range22').textContent='从左到右，每图独立归零，最大绝对值　'+names.map((n,i)=>n+' '+limit[i].toFixed(2)).join('　');
+  plot.onclick=e=>{if(duration>0)jump(left+((e.offsetX/plot.clientWidth*5)%1)*duration)};
+  $('summary22').textContent=[r.axes.join(' + ')||r.dominant,r.activity,r.steady,r.speed,
+    r.tracking?'疑似跟踪':'',r.semantic.length?'优先复核 '+r.semantic.join(' / '):'',
+    r.candidates.map(v=>v.join(' 或 ')).join('，'),data.trajectory.trained?'开发集模型':'规则模式'].filter(Boolean).join('　');
+  for(const p of r.phases){
+   const b=button(time(p.start)+' – '+time(p.end)+'　'+p.text,()=>{
+     jump(p.start);$('startS').value=p.start;$('endS').value=p.end;$('note').value='核对 '+p.text
+   });
+   b.style.margin='3px';panel.append(b)
+  }
+ };
+ menu.value=String(Math.max(0,series.findIndex(r=>r.axes.length>1)));menu.onchange()
+}
 for(const e of data.events){
  $('events').add(new Option(time(e[4])+'　'+kinds[e[1]]+' · F'+e[2],e[0]));
  for(let n=e[6];n<e[7];n++){

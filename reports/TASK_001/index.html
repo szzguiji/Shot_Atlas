@@ -1,0 +1,27 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shot Atlas · CameraBench 全量研究</title><link rel="stylesheet" href="atlas.css">
+<body><header><b>SHOT ATLAS　/　TASK 001</b><nav><a href="CAMERABENCH_REVIEW.html">浏览全库</a><a href="CAMERABENCH_REVIEW.html?errors=1">误差对照</a><a href="DIRECTOR_MOTION_CARDS.html">经验卡</a></nav></header>
+<div class="duo hero"><div><div class="eyebrow">CAMERABENCH　 /　 FILM V2.2</div>
+<h1>镜头转向时，<br>视线跟着谁走？</h1>
+<p>沿时间看位移、尺度和滚转，再对照主体与背景。<br>1,071 个片段　·　85,699 帧　·　34 种专家标签</p>
+<div class="row" style="margin-top:24px"><a class="btn primary" href="CAMERABENCH_REVIEW.html">进入参考库　↗</a><a class="btn" href="DIRECTOR_MOTION_CARDS.html">33 张经验卡</a></div></div>
+<div id="featured"></div></div>
+<h2>独立验证　<small>214 条 · 88 组来源</small></h2>
+<div class="metrics">
+<div class="panel"><small>有效测量时间</small><b>92.89%</b>旧版 78.12%</div>
+<div class="panel"><small>多轴完整保留</small><b>25 / 37</b>旧版 2 / 37</div>
+<div class="panel"><small>方向命中，含漏检</small><b>79.06%</b>旧版 43.98%</div>
+<div class="panel"><small>不能生成摘要</small><b>3 / 214</b>旧版 28 / 214</div></div>
+<p class="muted">二维变化按专家标签映射核对。检出轴上的方向命中降至 89.35%，快档召回 0/15。请保留实测曲线与人工复核。</p>
+<h2>从画面进入对照</h2><div class="grid" id="features"></div>
+<h2>研究文件</h2><div class="grid">
+<div class="panel"><h3>研究与验证</h3><p><a href="FINAL_REPORT.md">结论与自评</a>　<a href="V21_V22_COMPARISON.md">版本对照</a></p><a href="V21_BASELINE_REPORT.md">V2.1 基线</a>　<a href="V22_IMPROVEMENTS.md">V2.2 方法</a></div>
+<div class="panel"><h3>样本与误差</h3><p><a href="CAMERABENCH_RESEARCH.md">数据与来源</a>　<a href="ERROR_ANALYSIS.md">15 类风险</a></p><a href="combinations.csv">标签组合</a>　<a href="cooccurrence.csv">两两共现</a></div>
+<div class="panel"><h3>结构化文件</h3><p><a href="CAMERA_MOTION_TAXONOMY.json">中英词表</a>　<a href="CAMERA_MOTION_PATTERNS.json">设计经验</a></p><a href="metrics.json">评估结果</a>　<a href="evaluation_lock.json">冻结记录</a></div>
+</div><p class="muted" style="margin-top:26px">双击 StartReview.cmd 可在本机按 GIF 帧同步播放。直接打开 HTML 可浏览 GIF 与图表，原生动画独立循环。<br>来源为 Lin、Cen 等人的 <a href="https://huggingface.co/datasets/syCen/CameraBench">CameraBench</a>，数据卡标示 CC BY 4.0。媒体仅供本地研究。</p>
+<script src="../../outputs/TASK_001/library.js"></script><script>
+for(const [i,id,title] of [[0,'ash8vDNcJBs.2.0','迎拍如何转为侧跟'],[1,'rtzeq_jtXHU.0.2','把前排放走，留下队尾'],[2,'-FGVJS3rT80.2.1','旧主轴漏掉了什么'],[3,'sguYb2y3u6w.5','等到最后再放宽画框']]){
+ const a=document.createElement('a');a.className='tile';a.href='CAMERABENCH_REVIEW.html?id='+id
+ a.innerHTML='<img alt="'+title+'" src="../../datasets/'+DB.folder+'/videos_gif/'+id+'.gif"><div><h3>'+title+'　↗</h3><span class="id">'+id+'</span></div>'
+ document.getElementById(i?'features':'featured').append(a)
+}
+</script></body></html>

@@ -1,0 +1,425 @@
+﻿count,labels,中文
+94,no-motion + regular-speed + static,无主动运动 + 常速 + 固定
+59,minimal-shaking + no-motion + regular-speed,微晃 + 无主动运动 + 常速
+30,no-motion + regular-speed + unsteady,无主动运动 + 常速 + 不稳
+19,complex-motion + dolly-in + regular-speed + unsteady,复杂运动 + 推进 + 常速 + 不稳
+14,arc-CW + complex-motion + minimal-shaking + regular-speed,顺时针环绕 + 复杂运动 + 微晃 + 常速
+14,complex-motion + dolly-in + no-shaking + regular-speed,复杂运动 + 推进 + 无晃动 + 常速
+13,complex-motion + dolly-in + minimal-shaking + regular-speed,复杂运动 + 推进 + 微晃 + 常速
+13,complex-motion + no-shaking + regular-speed + roll-CW,复杂运动 + 无晃动 + 常速 + 顺时针滚转
+12,arc-CCW + complex-motion + no-shaking + regular-speed,逆时针环绕 + 复杂运动 + 无晃动 + 常速
+12,complex-motion + no-shaking + regular-speed + zoom-in,复杂运动 + 无晃动 + 常速 + 推近变焦
+11,arc-CW + complex-motion + no-shaking + regular-speed,顺时针环绕 + 复杂运动 + 无晃动 + 常速
+11,complex-motion + no-shaking + regular-speed + side-tracking + truck-right,复杂运动 + 无晃动 + 常速 + 侧跟 + 右移
+10,complex-motion + no-shaking + regular-speed + zoom-out,复杂运动 + 无晃动 + 常速 + 拉远变焦
+9,complex-motion + no-shaking + regular-speed + truck-right,复杂运动 + 无晃动 + 常速 + 右移
+8,complex-motion + minimal-shaking + pan-right + regular-speed,复杂运动 + 微晃 + 右摇 + 常速
+8,complex-motion + dolly-out + lead-tracking + regular-speed + unsteady,复杂运动 + 后撤 + 迎面跟拍 + 常速 + 不稳
+8,complex-motion + no-shaking + regular-speed + truck-left,复杂运动 + 无晃动 + 常速 + 左移
+8,arc-CCW + complex-motion + minimal-shaking + regular-speed,逆时针环绕 + 复杂运动 + 微晃 + 常速
+7,complex-motion + minimal-shaking + regular-speed + tilt-down,复杂运动 + 微晃 + 常速 + 下俯
+7,complex-motion + minimal-shaking + regular-speed + side-tracking + truck-right,复杂运动 + 微晃 + 常速 + 侧跟 + 右移
+7,arc-CCW + complex-motion + regular-speed + unsteady,逆时针环绕 + 复杂运动 + 常速 + 不稳
+7,complex-motion + minimal-shaking + pan-left + pan-tracking + regular-speed,复杂运动 + 微晃 + 左摇 + 横摇跟踪 + 常速
+7,complex-motion + no-shaking + regular-speed + tilt-up,复杂运动 + 无晃动 + 常速 + 上仰
+7,complex-motion + dolly-in + regular-speed + tail-tracking + unsteady,复杂运动 + 推进 + 常速 + 尾随 + 不稳
+7,arc-CW + complex-motion + regular-speed + unsteady,顺时针环绕 + 复杂运动 + 常速 + 不稳
+6,complex-motion + no-shaking + regular-speed + roll-CCW,复杂运动 + 无晃动 + 常速 + 逆时针滚转
+6,complex-motion + dolly-in + regular-speed + very-unsteady,复杂运动 + 推进 + 常速 + 剧烈晃动
+6,complex-motion + no-shaking + pedestal-down + regular-speed,复杂运动 + 无晃动 + 降机 + 常速
+6,complex-motion + regular-speed + unsteady + zoom-out,复杂运动 + 常速 + 不稳 + 拉远变焦
+6,complex-motion + regular-speed + roll-CCW + unsteady,复杂运动 + 常速 + 逆时针滚转 + 不稳
+6,complex-motion + no-shaking + slow-speed + zoom-in,复杂运动 + 无晃动 + 慢速 + 推近变焦
+6,complex-motion + dolly-out + no-shaking + regular-speed,复杂运动 + 后撤 + 无晃动 + 常速
+6,complex-motion + minimal-shaking + pedestal-down + regular-speed,复杂运动 + 微晃 + 降机 + 常速
+6,complex-motion + dolly-in + pan-left + regular-speed + unsteady,复杂运动 + 推进 + 左摇 + 常速 + 不稳
+6,complex-motion + minimal-shaking + pan-right + pan-tracking + regular-speed,复杂运动 + 微晃 + 右摇 + 横摇跟踪 + 常速
+6,complex-motion + no-shaking + pan-left + regular-speed,复杂运动 + 无晃动 + 左摇 + 常速
+6,complex-motion + no-shaking + regular-speed,复杂运动 + 无晃动 + 常速
+6,complex-motion + minimal-shaking + pan-left + regular-speed,复杂运动 + 微晃 + 左摇 + 常速
+5,complex-motion + dolly-in + minimal-shaking + pan-right + regular-speed,复杂运动 + 推进 + 微晃 + 右摇 + 常速
+5,complex-motion + dolly-in + no-shaking + slow-speed,复杂运动 + 推进 + 无晃动 + 慢速
+5,arc-CW + complex-motion + no-shaking + slow-speed,顺时针环绕 + 复杂运动 + 无晃动 + 慢速
+5,complex-motion + dolly-in + minimal-shaking + regular-speed + tail-tracking,复杂运动 + 推进 + 微晃 + 常速 + 尾随
+5,complex-motion + no-shaking + pedestal-down + regular-speed + tilt-up,复杂运动 + 无晃动 + 降机 + 常速 + 上仰
+5,complex-motion + no-shaking + pedestal-up + regular-speed + tilt-down,复杂运动 + 无晃动 + 升机 + 常速 + 下俯
+5,complex-motion + pan-left + regular-speed + unsteady,复杂运动 + 左摇 + 常速 + 不稳
+5,complex-motion + minimal-shaking + regular-speed + zoom-out,复杂运动 + 微晃 + 常速 + 拉远变焦
+5,complex-motion + dolly-out + lead-tracking + minimal-shaking + regular-speed,复杂运动 + 后撤 + 迎面跟拍 + 微晃 + 常速
+4,arc-CCW + minor-motion + no-shaking + regular-speed,逆时针环绕 + 轻微运动 + 无晃动 + 常速
+4,complex-motion + pan-right + regular-speed + unsteady,复杂运动 + 右摇 + 常速 + 不稳
+4,no-motion + regular-speed + very-unsteady,无主动运动 + 常速 + 剧烈晃动
+4,complex-motion + no-shaking + pan-right + regular-speed,复杂运动 + 无晃动 + 右摇 + 常速
+4,complex-motion + no-shaking + roll-CCW + slow-speed,复杂运动 + 无晃动 + 逆时针滚转 + 慢速
+4,arc-CCW + complex-motion + no-shaking + pan-left + regular-speed + truck-right,逆时针环绕 + 复杂运动 + 无晃动 + 左摇 + 常速 + 右移
+4,complex-motion + regular-speed + truck-left + unsteady,复杂运动 + 常速 + 左移 + 不稳
+4,complex-motion + minimal-shaking + regular-speed + truck-left,复杂运动 + 微晃 + 常速 + 左移
+4,arc-CCW + complex-motion + minimal-shaking + slow-speed,逆时针环绕 + 复杂运动 + 微晃 + 慢速
+4,complex-motion + no-shaking + pedestal-up + regular-speed,复杂运动 + 无晃动 + 升机 + 常速
+4,complex-motion + dolly-in + no-shaking + regular-speed + tail-tracking,复杂运动 + 推进 + 无晃动 + 常速 + 尾随
+4,complex-motion + minimal-shaking + regular-speed,复杂运动 + 微晃 + 常速
+4,complex-motion + dolly-in + pan-right + regular-speed + unsteady,复杂运动 + 推进 + 右摇 + 常速 + 不稳
+4,complex-motion + dolly-in + minimal-shaking + slow-speed,复杂运动 + 推进 + 微晃 + 慢速
+3,complex-motion + regular-speed + side-tracking + truck-left + very-unsteady,复杂运动 + 常速 + 侧跟 + 左移 + 剧烈晃动
+3,aerial-tracking + complex-motion + no-shaking + regular-speed,航拍跟踪 + 复杂运动 + 无晃动 + 常速
+3,complex-motion + dolly-in + minimal-shaking + regular-speed + truck-left,复杂运动 + 推进 + 微晃 + 常速 + 左移
+3,complex-motion + dolly-in + no-shaking + pedestal-down + regular-speed,复杂运动 + 推进 + 无晃动 + 降机 + 常速
+3,complex-motion + no-shaking + pedestal-down + regular-speed + roll-CW,复杂运动 + 无晃动 + 降机 + 常速 + 顺时针滚转
+3,complex-motion + dolly-in + no-shaking + pan-right + regular-speed,复杂运动 + 推进 + 无晃动 + 右摇 + 常速
+3,complex-motion + no-shaking + slow-speed + zoom-out,复杂运动 + 无晃动 + 慢速 + 拉远变焦
+3,complex-motion + dolly-out + minimal-shaking + regular-speed,复杂运动 + 后撤 + 微晃 + 常速
+3,complex-motion + regular-speed + static,复杂运动 + 常速 + 固定
+3,complex-motion + dolly-in + pedestal-down + regular-speed + unsteady,复杂运动 + 推进 + 降机 + 常速 + 不稳
+3,complex-motion + pan-right + pan-tracking + regular-speed + unsteady,复杂运动 + 右摇 + 横摇跟踪 + 常速 + 不稳
+3,complex-motion + fast-speed + minimal-shaking + zoom-in,复杂运动 + 快速 + 微晃 + 推近变焦
+3,minor-motion + no-shaking + regular-speed,轻微运动 + 无晃动 + 常速
+3,complex-motion + dolly-in + regular-speed + truck-left + unsteady,复杂运动 + 推进 + 常速 + 左移 + 不稳
+3,arc-CCW + complex-motion + no-shaking + slow-speed,逆时针环绕 + 复杂运动 + 无晃动 + 慢速
+3,complex-motion + dolly-in + no-shaking + regular-speed + roll-CCW,复杂运动 + 推进 + 无晃动 + 常速 + 逆时针滚转
+3,complex-motion + no-shaking + regular-speed + side-tracking,复杂运动 + 无晃动 + 常速 + 侧跟
+3,complex-motion + minimal-shaking + regular-speed + truck-right,复杂运动 + 微晃 + 常速 + 右移
+3,complex-motion + no-shaking + regular-speed + side-tracking + truck-left,复杂运动 + 无晃动 + 常速 + 侧跟 + 左移
+3,complex-motion + regular-speed + unsteady,复杂运动 + 常速 + 不稳
+3,complex-motion + pan-right + regular-speed + very-unsteady,复杂运动 + 右摇 + 常速 + 剧烈晃动
+3,complex-motion + minimal-shaking + pan-right + regular-speed + tilt-down,复杂运动 + 微晃 + 右摇 + 常速 + 下俯
+3,complex-motion + no-shaking + pedestal-up + regular-speed + roll-CCW,复杂运动 + 无晃动 + 升机 + 常速 + 逆时针滚转
+3,complex-motion + minimal-shaking + regular-speed + tilt-up,复杂运动 + 微晃 + 常速 + 上仰
+3,complex-motion + dolly-in + fast-speed + no-shaking,复杂运动 + 推进 + 快速 + 无晃动
+3,aerial-tracking + complex-motion + no-shaking + pedestal-up + regular-speed,航拍跟踪 + 复杂运动 + 无晃动 + 升机 + 常速
+3,complex-motion + regular-speed + side-tracking + truck-left + unsteady,复杂运动 + 常速 + 侧跟 + 左移 + 不稳
+2,complex-motion + dolly-in + regular-speed + tilt-up + unsteady,复杂运动 + 推进 + 常速 + 上仰 + 不稳
+2,complex-motion + dolly-in + no-shaking + regular-speed + tilt-up,复杂运动 + 推进 + 无晃动 + 常速 + 上仰
+2,complex-motion + no-shaking + pedestal-up + regular-speed + side-tracking,复杂运动 + 无晃动 + 升机 + 常速 + 侧跟
+2,complex-motion + no-shaking + pan-left + pedestal-up + regular-speed + tilt-down + truck-right,复杂运动 + 无晃动 + 左摇 + 升机 + 常速 + 下俯 + 右移
+2,arc-CW + complex-motion + no-shaking + pan-right + regular-speed + truck-left,顺时针环绕 + 复杂运动 + 无晃动 + 右摇 + 常速 + 左移
+2,complex-motion + dolly-in + fast-speed + no-shaking + tilt-up,复杂运动 + 推进 + 快速 + 无晃动 + 上仰
+2,complex-motion + minimal-shaking + regular-speed + roll-CCW,复杂运动 + 微晃 + 常速 + 逆时针滚转
+2,complex-motion + minimal-shaking + roll-CW + slow-speed,复杂运动 + 微晃 + 顺时针滚转 + 慢速
+2,complex-motion + minimal-shaking + regular-speed + tilt-down + tilt-tracking,复杂运动 + 微晃 + 常速 + 下俯 + 俯仰跟踪
+2,complex-motion + no-shaking + regular-speed + truck-left + zoom-out,复杂运动 + 无晃动 + 常速 + 左移 + 拉远变焦
+2,complex-motion + minimal-shaking + pedestal-up + regular-speed,复杂运动 + 微晃 + 升机 + 常速
+2,arc-CCW + complex-motion + regular-speed + very-unsteady,逆时针环绕 + 复杂运动 + 常速 + 剧烈晃动
+2,complex-motion + no-shaking + pedestal-up + regular-speed + roll-CW,复杂运动 + 无晃动 + 升机 + 常速 + 顺时针滚转
+2,complex-motion + dolly-out + no-shaking + pedestal-down + regular-speed,复杂运动 + 后撤 + 无晃动 + 降机 + 常速
+2,complex-motion + minimal-shaking + slow-speed + zoom-in,复杂运动 + 微晃 + 慢速 + 推近变焦
+2,minor-motion + no-shaking + slow-speed + zoom-in,轻微运动 + 无晃动 + 慢速 + 推近变焦
+2,complex-motion + regular-speed + tilt-up + unsteady,复杂运动 + 常速 + 上仰 + 不稳
+2,arc-CCW + complex-motion + pan-left + regular-speed + truck-right + very-unsteady,逆时针环绕 + 复杂运动 + 左摇 + 常速 + 右移 + 剧烈晃动
+2,complex-motion + dolly-in + no-shaking + pedestal-up + regular-speed + tilt-down,复杂运动 + 推进 + 无晃动 + 升机 + 常速 + 下俯
+2,complex-motion + fast-speed + no-shaking + zoom-out,复杂运动 + 快速 + 无晃动 + 拉远变焦
+2,complex-motion + regular-speed + tilt-up + unsteady + zoom-out,复杂运动 + 常速 + 上仰 + 不稳 + 拉远变焦
+2,complex-motion + no-shaking + pan-left + regular-speed + truck-right,复杂运动 + 无晃动 + 左摇 + 常速 + 右移
+2,complex-motion + dolly-out + lead-tracking + regular-speed + very-unsteady,复杂运动 + 后撤 + 迎面跟拍 + 常速 + 剧烈晃动
+2,complex-motion + pan-right + pan-tracking + regular-speed + tilt-up + unsteady,复杂运动 + 右摇 + 横摇跟踪 + 常速 + 上仰 + 不稳
+2,aerial-tracking + complex-motion + no-shaking + regular-speed + side-tracking + truck-right,航拍跟踪 + 复杂运动 + 无晃动 + 常速 + 侧跟 + 右移
+2,complex-motion + dolly-in + no-shaking + pedestal-down + regular-speed + roll-CCW,复杂运动 + 推进 + 无晃动 + 降机 + 常速 + 逆时针滚转
+2,complex-motion + pan-left + regular-speed + very-unsteady,复杂运动 + 左摇 + 常速 + 剧烈晃动
+2,complex-motion + dolly-out + no-shaking + slow-speed,复杂运动 + 后撤 + 无晃动 + 慢速
+2,complex-motion + dolly-in + no-shaking + pedestal-down + regular-speed + tilt-down,复杂运动 + 推进 + 无晃动 + 降机 + 常速 + 下俯
+2,complex-motion + no-shaking + pedestal-down + regular-speed + roll-CCW,复杂运动 + 无晃动 + 降机 + 常速 + 逆时针滚转
+2,complex-motion + fast-speed + no-shaking + pan-right,复杂运动 + 快速 + 无晃动 + 右摇
+2,complex-motion + no-shaking + pan-right + regular-speed + truck-left,复杂运动 + 无晃动 + 右摇 + 常速 + 左移
+2,complex-motion + no-shaking + regular-speed + tilt-down,复杂运动 + 无晃动 + 常速 + 下俯
+2,complex-motion + dolly-out + no-shaking + pan-right + regular-speed + truck-left,复杂运动 + 后撤 + 无晃动 + 右摇 + 常速 + 左移
+2,aerial-tracking + complex-motion + no-shaking + regular-speed + truck-right,航拍跟踪 + 复杂运动 + 无晃动 + 常速 + 右移
+2,complex-motion + no-shaking + pedestal-down + regular-speed + side-tracking,复杂运动 + 无晃动 + 降机 + 常速 + 侧跟
+2,complex-motion + fast-speed + no-shaking + tilt-up,复杂运动 + 快速 + 无晃动 + 上仰
+2,aerial-tracking + complex-motion + no-shaking + pedestal-up + regular-speed + truck-right,航拍跟踪 + 复杂运动 + 无晃动 + 升机 + 常速 + 右移
+2,complex-motion + regular-speed + very-unsteady,复杂运动 + 常速 + 剧烈晃动
+2,complex-motion + pedestal-up + regular-speed + unsteady,复杂运动 + 升机 + 常速 + 不稳
+2,complex-motion + minimal-shaking + regular-speed + roll-CW,复杂运动 + 微晃 + 常速 + 顺时针滚转
+2,complex-motion + fast-speed + no-shaking,复杂运动 + 快速 + 无晃动
+2,complex-motion + no-shaking + regular-speed + roll-CW + zoom-out,复杂运动 + 无晃动 + 常速 + 顺时针滚转 + 拉远变焦
+2,complex-motion + minimal-shaking + regular-speed + roll-CW + zoom-in,复杂运动 + 微晃 + 常速 + 顺时针滚转 + 推近变焦
+2,complex-motion + minimal-shaking + regular-speed + roll-CCW + zoom-out,复杂运动 + 微晃 + 常速 + 逆时针滚转 + 拉远变焦
+2,complex-motion + regular-speed + roll-CW + unsteady,复杂运动 + 常速 + 顺时针滚转 + 不稳
+2,complex-motion + pedestal-down + regular-speed + very-unsteady,复杂运动 + 降机 + 常速 + 剧烈晃动
+2,complex-motion + dolly-in + pan-left + regular-speed + very-unsteady,复杂运动 + 推进 + 左摇 + 常速 + 剧烈晃动
+2,complex-motion + dolly-in + fast-speed + unsteady,复杂运动 + 推进 + 快速 + 不稳
+2,complex-motion + dolly-out + minimal-shaking + regular-speed + truck-right,复杂运动 + 后撤 + 微晃 + 常速 + 右移
+2,complex-motion + dolly-out + minimal-shaking + slow-speed,复杂运动 + 后撤 + 微晃 + 慢速
+2,complex-motion + dolly-in + regular-speed + tail-tracking + very-unsteady,复杂运动 + 推进 + 常速 + 尾随 + 剧烈晃动
+2,complex-motion + no-shaking + pan-left + pan-tracking + regular-speed,复杂运动 + 无晃动 + 左摇 + 横摇跟踪 + 常速
+2,arc-CW + complex-motion + minimal-shaking + pan-right + regular-speed + truck-left,顺时针环绕 + 复杂运动 + 微晃 + 右摇 + 常速 + 左移
+2,complex-motion + fast-speed + unsteady + zoom-in,复杂运动 + 快速 + 不稳 + 推近变焦
+2,complex-motion + regular-speed + very-unsteady + zoom-in,复杂运动 + 常速 + 剧烈晃动 + 推近变焦
+2,complex-motion + regular-speed + side-tracking + truck-right + very-unsteady,复杂运动 + 常速 + 侧跟 + 右移 + 剧烈晃动
+2,complex-motion + dolly-out + no-shaking + regular-speed + zoom-in,复杂运动 + 后撤 + 无晃动 + 常速 + 推近变焦
+2,complex-motion + fast-speed + minimal-shaking + zoom-out,复杂运动 + 快速 + 微晃 + 拉远变焦
+2,complex-motion + minimal-shaking + regular-speed + tilt-tracking + zoom-in,复杂运动 + 微晃 + 常速 + 俯仰跟踪 + 推近变焦
+2,complex-motion + pan-tracking + regular-speed + unsteady,复杂运动 + 横摇跟踪 + 常速 + 不稳
+2,complex-motion + no-shaking + pan-left + slow-speed,复杂运动 + 无晃动 + 左摇 + 慢速
+2,complex-motion + pedestal-down + regular-speed + unsteady,复杂运动 + 降机 + 常速 + 不稳
+2,complex-motion + minimal-shaking + pedestal-down + regular-speed + tilt-up,复杂运动 + 微晃 + 降机 + 常速 + 上仰
+2,aerial-tracking + complex-motion + no-shaking + pedestal-down + regular-speed,航拍跟踪 + 复杂运动 + 无晃动 + 降机 + 常速
+2,complex-motion + dolly-out + regular-speed + unsteady + zoom-in,复杂运动 + 后撤 + 常速 + 不稳 + 推近变焦
+2,complex-motion + dolly-in + minimal-shaking + regular-speed + zoom-out,复杂运动 + 推进 + 微晃 + 常速 + 拉远变焦
+2,complex-motion + dolly-in + no-shaking + pedestal-down + regular-speed + tilt-up,复杂运动 + 推进 + 无晃动 + 降机 + 常速 + 上仰
+2,complex-motion + fast-speed + minimal-shaking + pan-left,复杂运动 + 快速 + 微晃 + 左摇
+2,complex-motion + no-shaking + pan-right + regular-speed + tilt-up,复杂运动 + 无晃动 + 右摇 + 常速 + 上仰
+2,arc-CW + arc-tracking + complex-motion + minimal-shaking + regular-speed,顺时针环绕 + 环绕跟踪 + 复杂运动 + 微晃 + 常速
+2,complex-motion + minimal-shaking + pan-left + regular-speed + tilt-down,复杂运动 + 微晃 + 左摇 + 常速 + 下俯
+2,complex-motion + pan-right + regular-speed + truck-right + unsteady,复杂运动 + 右摇 + 常速 + 右移 + 不稳
+1,arc-CCW + complex-motion + minimal-shaking + pan-left + regular-speed + truck-right,逆时针环绕 + 复杂运动 + 微晃 + 左摇 + 常速 + 右移
+1,complex-motion + fast-speed + pan-right + unsteady,复杂运动 + 快速 + 右摇 + 不稳
+1,complex-motion + lead-tracking + regular-speed + unsteady,复杂运动 + 迎面跟拍 + 常速 + 不稳
+1,complex-motion + dolly-out + minimal-shaking + regular-speed + roll-CCW,复杂运动 + 后撤 + 微晃 + 常速 + 逆时针滚转
+1,complex-motion + no-shaking + pan-right + regular-speed + truck-left + zoom-in,复杂运动 + 无晃动 + 右摇 + 常速 + 左移 + 推近变焦
+1,complex-motion + dolly-out + no-shaking + regular-speed + tilt-up,复杂运动 + 后撤 + 无晃动 + 常速 + 上仰
+1,complex-motion + fast-speed + no-shaking + pan-left,复杂运动 + 快速 + 无晃动 + 左摇
+1,complex-motion + dolly-in + no-shaking + pan-left + regular-speed + tilt-up,复杂运动 + 推进 + 无晃动 + 左摇 + 常速 + 上仰
+1,complex-motion + no-shaking + pan-right + slow-speed,复杂运动 + 无晃动 + 右摇 + 慢速
+1,complex-motion + minimal-shaking + regular-speed + zoom-in,复杂运动 + 微晃 + 常速 + 推近变焦
+1,complex-motion + dolly-in + no-shaking + regular-speed + tilt-down,复杂运动 + 推进 + 无晃动 + 常速 + 下俯
+1,arc-CCW + complex-motion + dolly-in + minimal-shaking + pan-left + regular-speed + tail-tracking,逆时针环绕 + 复杂运动 + 推进 + 微晃 + 左摇 + 常速 + 尾随
+1,minor-motion + regular-speed + side-tracking + truck-right + unsteady,轻微运动 + 常速 + 侧跟 + 右移 + 不稳
+1,complex-motion + dolly-out + fast-speed + no-shaking + roll-CCW,复杂运动 + 后撤 + 快速 + 无晃动 + 逆时针滚转
+1,complex-motion + dolly-in + fast-speed + no-shaking + roll-CW,复杂运动 + 推进 + 快速 + 无晃动 + 顺时针滚转
+1,complex-motion + regular-speed + roll-CCW + very-unsteady,复杂运动 + 常速 + 逆时针滚转 + 剧烈晃动
+1,complex-motion + regular-speed + very-unsteady + zoom-out,复杂运动 + 常速 + 剧烈晃动 + 拉远变焦
+1,aerial-tracking + complex-motion + no-shaking + pedestal-down + regular-speed + roll-CCW,航拍跟踪 + 复杂运动 + 无晃动 + 降机 + 常速 + 逆时针滚转
+1,dolly-in + minor-motion + no-shaking + slow-speed,推进 + 轻微运动 + 无晃动 + 慢速
+1,complex-motion + dolly-in + fast-speed + minimal-shaking,复杂运动 + 推进 + 快速 + 微晃
+1,complex-motion + dolly-in + no-shaking + regular-speed + truck-left,复杂运动 + 推进 + 无晃动 + 常速 + 左移
+1,aerial-tracking + complex-motion + dolly-in + fast-speed + no-shaking,航拍跟踪 + 复杂运动 + 推进 + 快速 + 无晃动
+1,aerial-tracking + complex-motion + fast-speed + no-shaking,航拍跟踪 + 复杂运动 + 快速 + 无晃动
+1,complex-motion + dolly-in + minimal-shaking + regular-speed + roll-CCW,复杂运动 + 推进 + 微晃 + 常速 + 逆时针滚转
+1,complex-motion + dolly-in + no-shaking + slow-speed + zoom-out,复杂运动 + 推进 + 无晃动 + 慢速 + 拉远变焦
+1,complex-motion + dolly-out + pan-right + regular-speed + tail-tracking + unsteady,复杂运动 + 后撤 + 右摇 + 常速 + 尾随 + 不稳
+1,arc-CW + complex-motion + regular-speed + very-unsteady,顺时针环绕 + 复杂运动 + 常速 + 剧烈晃动
+1,complex-motion + lead-tracking + slow-speed + unsteady,复杂运动 + 迎面跟拍 + 慢速 + 不稳
+1,dolly-in + minor-motion + no-shaking + regular-speed,推进 + 轻微运动 + 无晃动 + 常速
+1,complex-motion + dolly-in + no-shaking + pan-left + regular-speed,复杂运动 + 推进 + 无晃动 + 左摇 + 常速
+1,minor-motion + no-shaking + regular-speed + tilt-down,轻微运动 + 无晃动 + 常速 + 下俯
+1,complex-motion + fast-speed + no-shaking + roll-CW,复杂运动 + 快速 + 无晃动 + 顺时针滚转
+1,aerial-tracking + complex-motion + no-shaking + regular-speed + roll-CW,航拍跟踪 + 复杂运动 + 无晃动 + 常速 + 顺时针滚转
+1,complex-motion + dolly-out + no-shaking + pedestal-up + regular-speed + roll-CW,复杂运动 + 后撤 + 无晃动 + 升机 + 常速 + 顺时针滚转
+1,complex-motion + regular-speed + tilt-down + unsteady + zoom-out,复杂运动 + 常速 + 下俯 + 不稳 + 拉远变焦
+1,arc-CCW + complex-motion + fast-speed + unsteady,逆时针环绕 + 复杂运动 + 快速 + 不稳
+1,arc-CW + arc-tracking + complex-motion + no-shaking + pan-right + regular-speed + truck-left,顺时针环绕 + 环绕跟踪 + 复杂运动 + 无晃动 + 右摇 + 常速 + 左移
+1,complex-motion + dolly-in + regular-speed + side-tracking + truck-left + unsteady,复杂运动 + 推进 + 常速 + 侧跟 + 左移 + 不稳
+1,arc-CW + complex-motion + slow-speed + unsteady,顺时针环绕 + 复杂运动 + 慢速 + 不稳
+1,complex-motion + minimal-shaking + pan-right + regular-speed + tilt-up,复杂运动 + 微晃 + 右摇 + 常速 + 上仰
+1,complex-motion + minimal-shaking + pedestal-up + regular-speed + roll-CCW,复杂运动 + 微晃 + 升机 + 常速 + 逆时针滚转
+1,complex-motion + pan-right + regular-speed + tilt-down + very-unsteady,复杂运动 + 右摇 + 常速 + 下俯 + 剧烈晃动
+1,complex-motion + minimal-shaking + pedestal-up + regular-speed + tilt-up,复杂运动 + 微晃 + 升机 + 常速 + 上仰
+1,complex-motion + pan-left + regular-speed + truck-right + unsteady,复杂运动 + 左摇 + 常速 + 右移 + 不稳
+1,complex-motion + dolly-out + no-shaking + pedestal-up + regular-speed,复杂运动 + 后撤 + 无晃动 + 升机 + 常速
+1,complex-motion + dolly-in + no-shaking + pan-right + pedestal-up + regular-speed,复杂运动 + 推进 + 无晃动 + 右摇 + 升机 + 常速
+1,complex-motion + dolly-out + no-shaking + regular-speed + truck-left + zoom-in,复杂运动 + 后撤 + 无晃动 + 常速 + 左移 + 推近变焦
+1,arc-CW + complex-motion + no-shaking + pan-right + pedestal-up + slow-speed,顺时针环绕 + 复杂运动 + 无晃动 + 右摇 + 升机 + 慢速
+1,minor-motion + no-shaking + pedestal-up + regular-speed,轻微运动 + 无晃动 + 升机 + 常速
+1,complex-motion + dolly-in + slow-speed + tail-tracking + very-unsteady,复杂运动 + 推进 + 慢速 + 尾随 + 剧烈晃动
+1,complex-motion + pedestal-down + regular-speed + roll-CCW + unsteady,复杂运动 + 降机 + 常速 + 逆时针滚转 + 不稳
+1,complex-motion + no-shaking + slow-speed + tilt-down,复杂运动 + 无晃动 + 慢速 + 下俯
+1,complex-motion + no-shaking + regular-speed + tilt-down + tilt-tracking,复杂运动 + 无晃动 + 常速 + 下俯 + 俯仰跟踪
+1,complex-motion + dolly-out + minimal-shaking + regular-speed + roll-CW,复杂运动 + 后撤 + 微晃 + 常速 + 顺时针滚转
+1,complex-motion + fast-speed + minimal-shaking + tilt-down,复杂运动 + 快速 + 微晃 + 下俯
+1,complex-motion + fast-speed + no-shaking + tilt-up + truck-left,复杂运动 + 快速 + 无晃动 + 上仰 + 左移
+1,complex-motion + dolly-in + pedestal-down + regular-speed + very-unsteady,复杂运动 + 推进 + 降机 + 常速 + 剧烈晃动
+1,complex-motion + no-shaking + pan-left + regular-speed + roll-CW,复杂运动 + 无晃动 + 左摇 + 常速 + 顺时针滚转
+1,minor-motion + no-shaking + pedestal-down + roll-CCW + slow-speed,轻微运动 + 无晃动 + 降机 + 逆时针滚转 + 慢速
+1,complex-motion + fast-speed + no-shaking + truck-right,复杂运动 + 快速 + 无晃动 + 右移
+1,aerial-tracking + arc-CCW + arc-tracking + complex-motion + no-shaking + pedestal-up + regular-speed + truck-right,航拍跟踪 + 逆时针环绕 + 环绕跟踪 + 复杂运动 + 无晃动 + 升机 + 常速 + 右移
+1,complex-motion + dolly-out + no-shaking + pan-left + pedestal-down + regular-speed + tilt-up + truck-right,复杂运动 + 后撤 + 无晃动 + 左摇 + 降机 + 常速 + 上仰 + 右移
+1,complex-motion + dolly-in + minimal-shaking + pan-right + regular-speed + truck-right,复杂运动 + 推进 + 微晃 + 右摇 + 常速 + 右移
+1,complex-motion + lead-tracking + no-shaking + regular-speed,复杂运动 + 迎面跟拍 + 无晃动 + 常速
+1,fast-speed + minimal-shaking + minor-motion + pan-left + tilt-down,快速 + 微晃 + 轻微运动 + 左摇 + 下俯
+1,complex-motion + pan-tracking + regular-speed + side-tracking + truck-right + unsteady,复杂运动 + 横摇跟踪 + 常速 + 侧跟 + 右移 + 不稳
+1,complex-motion + fast-speed + minimal-shaking + pan-right + side-tracking + tail-tracking + truck-right,复杂运动 + 快速 + 微晃 + 右摇 + 侧跟 + 尾随 + 右移
+1,complex-motion + minimal-shaking + slow-speed + truck-left,复杂运动 + 微晃 + 慢速 + 左移
+1,complex-motion + dolly-out + no-shaking + pan-left + regular-speed + tilt-down,复杂运动 + 后撤 + 无晃动 + 左摇 + 常速 + 下俯
+1,minor-motion + regular-speed + tilt-down + unsteady,轻微运动 + 常速 + 下俯 + 不稳
+1,arc-CW + minor-motion + no-shaking + regular-speed,顺时针环绕 + 轻微运动 + 无晃动 + 常速
+1,complex-motion + dolly-out + no-shaking + pedestal-up + regular-speed + tilt-down,复杂运动 + 后撤 + 无晃动 + 升机 + 常速 + 下俯
+1,complex-motion + dolly-in + pan-left + regular-speed + truck-right + unsteady,复杂运动 + 推进 + 左摇 + 常速 + 右移 + 不稳
+1,dolly-in + minimal-shaking + minor-motion + regular-speed + tail-tracking,推进 + 微晃 + 轻微运动 + 常速 + 尾随
+1,complex-motion + dolly-in + no-shaking + regular-speed + roll-CCW + tilt-down,复杂运动 + 推进 + 无晃动 + 常速 + 逆时针滚转 + 下俯
+1,complex-motion + dolly-in + pedestal-down + regular-speed + tilt-up + unsteady,复杂运动 + 推进 + 降机 + 常速 + 上仰 + 不稳
+1,aerial-tracking + arc-tracking + complex-motion + no-shaking + regular-speed,航拍跟踪 + 环绕跟踪 + 复杂运动 + 无晃动 + 常速
+1,aerial-tracking + complex-motion + dolly-in + fast-speed + no-shaking + pedestal-down + tail-tracking,航拍跟踪 + 复杂运动 + 推进 + 快速 + 无晃动 + 降机 + 尾随
+1,complex-motion + dolly-out + fast-speed + minimal-shaking,复杂运动 + 后撤 + 快速 + 微晃
+1,complex-motion + regular-speed + side-tracking + truck-right + unsteady,复杂运动 + 常速 + 侧跟 + 右移 + 不稳
+1,complex-motion + dolly-out + minimal-shaking + pedestal-down + regular-speed + tilt-up,复杂运动 + 后撤 + 微晃 + 降机 + 常速 + 上仰
+1,arc-CCW + complex-motion + dolly-in + minimal-shaking + pan-left + pedestal-down + regular-speed,逆时针环绕 + 复杂运动 + 推进 + 微晃 + 左摇 + 降机 + 常速
+1,complex-motion + dolly-out + minimal-shaking + pedestal-up + regular-speed + tilt-down,复杂运动 + 后撤 + 微晃 + 升机 + 常速 + 下俯
+1,minor-motion + pan-right + regular-speed + very-unsteady,轻微运动 + 右摇 + 常速 + 剧烈晃动
+1,complex-motion + regular-speed + tilt-down + unsteady,复杂运动 + 常速 + 下俯 + 不稳
+1,arc-CCW + complex-motion + pan-left + pedestal-down + regular-speed + tilt-up + truck-right + unsteady,逆时针环绕 + 复杂运动 + 左摇 + 降机 + 常速 + 上仰 + 右移 + 不稳
+1,aerial-tracking + complex-motion + no-shaking + regular-speed + roll-CCW,航拍跟踪 + 复杂运动 + 无晃动 + 常速 + 逆时针滚转
+1,aerial-tracking + complex-motion + dolly-in + no-shaking + pedestal-up + regular-speed,航拍跟踪 + 复杂运动 + 推进 + 无晃动 + 升机 + 常速
+1,aerial-tracking + arc-CCW + arc-tracking + complex-motion + no-shaking + pan-left + regular-speed + truck-right,航拍跟踪 + 逆时针环绕 + 环绕跟踪 + 复杂运动 + 无晃动 + 左摇 + 常速 + 右移
+1,complex-motion + fast-speed + no-shaking + pedestal-down,复杂运动 + 快速 + 无晃动 + 降机
+1,complex-motion + dolly-out + lead-tracking + no-shaking + regular-speed,复杂运动 + 后撤 + 迎面跟拍 + 无晃动 + 常速
+1,complex-motion + dolly-in + regular-speed + roll-CW + tail-tracking + very-unsteady,复杂运动 + 推进 + 常速 + 顺时针滚转 + 尾随 + 剧烈晃动
+1,complex-motion + minimal-shaking + pedestal-down + regular-speed + side-tracking,复杂运动 + 微晃 + 降机 + 常速 + 侧跟
+1,arc-CCW + complex-motion + fast-speed + minimal-shaking,逆时针环绕 + 复杂运动 + 快速 + 微晃
+1,complex-motion + no-shaking + pan-right + pan-tracking + regular-speed + tilt-down + tilt-tracking,复杂运动 + 无晃动 + 右摇 + 横摇跟踪 + 常速 + 下俯 + 俯仰跟踪
+1,complex-motion + no-shaking + pan-left + pan-tracking + regular-speed + tilt-down,复杂运动 + 无晃动 + 左摇 + 横摇跟踪 + 常速 + 下俯
+1,complex-motion + dolly-in + pan-left + regular-speed + tail-tracking + truck-right + very-unsteady,复杂运动 + 推进 + 左摇 + 常速 + 尾随 + 右移 + 剧烈晃动
+1,complex-motion + no-shaking + pan-left + regular-speed + tilt-up,复杂运动 + 无晃动 + 左摇 + 常速 + 上仰
+1,complex-motion + no-shaking + roll-CW + slow-speed + zoom-in,复杂运动 + 无晃动 + 顺时针滚转 + 慢速 + 推近变焦
+1,complex-motion + minimal-shaking + roll-CCW + slow-speed + zoom-out,复杂运动 + 微晃 + 逆时针滚转 + 慢速 + 拉远变焦
+1,complex-motion + dolly-out + no-shaking + regular-speed + roll-CCW,复杂运动 + 后撤 + 无晃动 + 常速 + 逆时针滚转
+1,arc-CW + complex-motion + no-shaking + regular-speed + roll-CW + tilt-down,顺时针环绕 + 复杂运动 + 无晃动 + 常速 + 顺时针滚转 + 下俯
+1,complex-motion + minimal-shaking + roll-CW + slow-speed + zoom-in,复杂运动 + 微晃 + 顺时针滚转 + 慢速 + 推近变焦
+1,complex-motion + no-shaking + pan-left + pan-tracking + regular-speed + side-tracking,复杂运动 + 无晃动 + 左摇 + 横摇跟踪 + 常速 + 侧跟
+1,complex-motion + pan-left + regular-speed + truck-right + very-unsteady,复杂运动 + 左摇 + 常速 + 右移 + 剧烈晃动
+1,complex-motion + dolly-in + no-shaking + pan-right + regular-speed + truck-right,复杂运动 + 推进 + 无晃动 + 右摇 + 常速 + 右移
+1,arc-CCW + complex-motion + dolly-in + pan-left + regular-speed + very-unsteady,逆时针环绕 + 复杂运动 + 推进 + 左摇 + 常速 + 剧烈晃动
+1,complex-motion + dolly-in + regular-speed + unsteady + zoom-out,复杂运动 + 推进 + 常速 + 不稳 + 拉远变焦
+1,dolly-in + minor-motion + regular-speed + tail-tracking + very-unsteady,推进 + 轻微运动 + 常速 + 尾随 + 剧烈晃动
+1,complex-motion + no-shaking + pedestal-down + regular-speed + tilt-down,复杂运动 + 无晃动 + 降机 + 常速 + 下俯
+1,complex-motion + dolly-in + no-shaking + pedestal-down + regular-speed + truck-left,复杂运动 + 推进 + 无晃动 + 降机 + 常速 + 左移
+1,complex-motion + minimal-shaking + regular-speed + tilt-up + zoom-in,复杂运动 + 微晃 + 常速 + 上仰 + 推近变焦
+1,complex-motion + dolly-in + pedestal-up + regular-speed + roll-CCW + unsteady,复杂运动 + 推进 + 升机 + 常速 + 逆时针滚转 + 不稳
+1,complex-motion + dolly-in + no-shaking + pedestal-down + regular-speed + truck-right,复杂运动 + 推进 + 无晃动 + 降机 + 常速 + 右移
+1,aerial-tracking + complex-motion + dolly-in + no-shaking + regular-speed + side-tracking + truck-right + zoom-in,航拍跟踪 + 复杂运动 + 推进 + 无晃动 + 常速 + 侧跟 + 右移 + 推近变焦
+1,complex-motion + no-shaking + pedestal-down + regular-speed + truck-right,复杂运动 + 无晃动 + 降机 + 常速 + 右移
+1,arc-CW + minor-motion + no-shaking + slow-speed,顺时针环绕 + 轻微运动 + 无晃动 + 慢速
+1,minor-motion + no-shaking + slow-speed,轻微运动 + 无晃动 + 慢速
+1,complex-motion + minimal-shaking + pan-left + regular-speed + truck-left,复杂运动 + 微晃 + 左摇 + 常速 + 左移
+1,complex-motion + minimal-shaking + regular-speed + side-tracking + tilt-tracking,复杂运动 + 微晃 + 常速 + 侧跟 + 俯仰跟踪
+1,dolly-in + minimal-shaking + minor-motion + pan-right + regular-speed,推进 + 微晃 + 轻微运动 + 右摇 + 常速
+1,complex-motion + fast-speed + pan-left + unsteady + zoom-in,复杂运动 + 快速 + 左摇 + 不稳 + 推近变焦
+1,complex-motion + fast-speed + no-shaking + pan-left + tilt-down,复杂运动 + 快速 + 无晃动 + 左摇 + 下俯
+1,complex-motion + no-shaking + pan-left + regular-speed + roll-CCW,复杂运动 + 无晃动 + 左摇 + 常速 + 逆时针滚转
+1,dolly-in + minor-motion + no-shaking + regular-speed + tail-tracking + tilt-up,推进 + 轻微运动 + 无晃动 + 常速 + 尾随 + 上仰
+1,arc-CCW + arc-tracking + complex-motion + regular-speed + unsteady,逆时针环绕 + 环绕跟踪 + 复杂运动 + 常速 + 不稳
+1,minor-motion + no-shaking + pedestal-up + slow-speed + truck-right,轻微运动 + 无晃动 + 升机 + 慢速 + 右移
+1,complex-motion + dolly-in + no-shaking + pedestal-down + regular-speed + tilt-up + truck-right,复杂运动 + 推进 + 无晃动 + 降机 + 常速 + 上仰 + 右移
+1,complex-motion + dolly-out + no-shaking + regular-speed + roll-CW,复杂运动 + 后撤 + 无晃动 + 常速 + 顺时针滚转
+1,complex-motion + dolly-in + pan-left + regular-speed + truck-left + unsteady,复杂运动 + 推进 + 左摇 + 常速 + 左移 + 不稳
+1,complex-motion + minimal-shaking + pan-left + regular-speed + tilt-up,复杂运动 + 微晃 + 左摇 + 常速 + 上仰
+1,arc-CCW + arc-tracking + complex-motion + no-shaking + pan-left + pedestal-down + regular-speed + truck-right,逆时针环绕 + 环绕跟踪 + 复杂运动 + 无晃动 + 左摇 + 降机 + 常速 + 右移
+1,complex-motion + no-shaking + regular-speed + roll-CW + truck-right,复杂运动 + 无晃动 + 常速 + 顺时针滚转 + 右移
+1,complex-motion + dolly-out + pedestal-up + regular-speed + tilt-up + unsteady,复杂运动 + 后撤 + 升机 + 常速 + 上仰 + 不稳
+1,arc-CW + complex-motion + dolly-in + no-shaking + pedestal-down + regular-speed,顺时针环绕 + 复杂运动 + 推进 + 无晃动 + 降机 + 常速
+1,complex-motion + no-shaking + pedestal-up + slow-speed,复杂运动 + 无晃动 + 升机 + 慢速
+1,complex-motion + no-shaking + slow-speed,复杂运动 + 无晃动 + 慢速
+1,complex-motion + no-shaking + regular-speed + roll-CCW + truck-right,复杂运动 + 无晃动 + 常速 + 逆时针滚转 + 右移
+1,arc-CCW + minor-motion + no-shaking + slow-speed,逆时针环绕 + 轻微运动 + 无晃动 + 慢速
+1,arc-CCW + minimal-shaking + minor-motion + regular-speed,逆时针环绕 + 微晃 + 轻微运动 + 常速
+1,complex-motion + no-shaking + pedestal-down + regular-speed + side-tracking + truck-right,复杂运动 + 无晃动 + 降机 + 常速 + 侧跟 + 右移
+1,complex-motion + dolly-in + minimal-shaking + pedestal-down + regular-speed,复杂运动 + 推进 + 微晃 + 降机 + 常速
+1,complex-motion + no-shaking + pan-right + regular-speed + truck-right,复杂运动 + 无晃动 + 右摇 + 常速 + 右移
+1,arc-CW + complex-motion + no-shaking + pedestal-down + regular-speed + tilt-up,顺时针环绕 + 复杂运动 + 无晃动 + 降机 + 常速 + 上仰
+1,complex-motion + lead-tracking + regular-speed + unsteady + zoom-in,复杂运动 + 迎面跟拍 + 常速 + 不稳 + 推近变焦
+1,complex-motion + no-shaking + pan-tracking + regular-speed + roll-CCW,复杂运动 + 无晃动 + 横摇跟踪 + 常速 + 逆时针滚转
+1,complex-motion + no-shaking + pan-right + regular-speed + zoom-in,复杂运动 + 无晃动 + 右摇 + 常速 + 推近变焦
+1,complex-motion + minimal-shaking + pan-tracking + regular-speed,复杂运动 + 微晃 + 横摇跟踪 + 常速
+1,complex-motion + regular-speed + side-tracking + tail-tracking + very-unsteady,复杂运动 + 常速 + 侧跟 + 尾随 + 剧烈晃动
+1,complex-motion + dolly-in + minimal-shaking + pedestal-down + regular-speed + tilt-down,复杂运动 + 推进 + 微晃 + 降机 + 常速 + 下俯
+1,complex-motion + dolly-in + minimal-shaking + pan-left + regular-speed,复杂运动 + 推进 + 微晃 + 左摇 + 常速
+1,complex-motion + dolly-out + lead-tracking + regular-speed + side-tracking + truck-left + unsteady,复杂运动 + 后撤 + 迎面跟拍 + 常速 + 侧跟 + 左移 + 不稳
+1,arc-CW + complex-motion + minimal-shaking + pan-right + pan-tracking + regular-speed + side-tracking,顺时针环绕 + 复杂运动 + 微晃 + 右摇 + 横摇跟踪 + 常速 + 侧跟
+1,complex-motion + minimal-shaking + pan-left + pan-tracking + regular-speed + tilt-down,复杂运动 + 微晃 + 左摇 + 横摇跟踪 + 常速 + 下俯
+1,complex-motion + dolly-in + no-shaking + regular-speed + tilt-up + truck-right,复杂运动 + 推进 + 无晃动 + 常速 + 上仰 + 右移
+1,aerial-tracking + complex-motion + no-shaking + pan-left + pan-tracking + regular-speed,航拍跟踪 + 复杂运动 + 无晃动 + 左摇 + 横摇跟踪 + 常速
+1,complex-motion + dolly-out + minimal-shaking + regular-speed + zoom-in,复杂运动 + 后撤 + 微晃 + 常速 + 推近变焦
+1,complex-motion + minimal-shaking + pan-left + pan-tracking + regular-speed + tilt-tracking + tilt-up,复杂运动 + 微晃 + 左摇 + 横摇跟踪 + 常速 + 俯仰跟踪 + 上仰
+1,complex-motion + dolly-out + lead-tracking + regular-speed + side-tracking + truck-left + very-unsteady,复杂运动 + 后撤 + 迎面跟拍 + 常速 + 侧跟 + 左移 + 剧烈晃动
+1,complex-motion + dolly-in + lead-tracking + no-shaking + regular-speed,复杂运动 + 推进 + 迎面跟拍 + 无晃动 + 常速
+1,arc-CW + complex-motion + no-shaking + regular-speed + side-tracking,顺时针环绕 + 复杂运动 + 无晃动 + 常速 + 侧跟
+1,aerial-tracking + complex-motion + dolly-in + regular-speed + unsteady,航拍跟踪 + 复杂运动 + 推进 + 常速 + 不稳
+1,complex-motion + minimal-shaking + pan-left + pan-tracking + regular-speed + tilt-tracking,复杂运动 + 微晃 + 左摇 + 横摇跟踪 + 常速 + 俯仰跟踪
+1,complex-motion + dolly-in + regular-speed + side-tracking + unsteady,复杂运动 + 推进 + 常速 + 侧跟 + 不稳
+1,arc-tracking + complex-motion + regular-speed + tail-tracking + very-unsteady,环绕跟踪 + 复杂运动 + 常速 + 尾随 + 剧烈晃动
+1,arc-tracking + complex-motion + dolly-in + regular-speed + tail-tracking + unsteady,环绕跟踪 + 复杂运动 + 推进 + 常速 + 尾随 + 不稳
+1,complex-motion + minimal-shaking + pan-right + slow-speed + tilt-down,复杂运动 + 微晃 + 右摇 + 慢速 + 下俯
+1,complex-motion + minimal-shaking + pan-right + regular-speed + zoom-out,复杂运动 + 微晃 + 右摇 + 常速 + 拉远变焦
+1,complex-motion + no-shaking + pan-right + pan-tracking + pedestal-up + regular-speed,复杂运动 + 无晃动 + 右摇 + 横摇跟踪 + 升机 + 常速
+1,minimal-shaking + minor-motion + regular-speed + tilt-up,微晃 + 轻微运动 + 常速 + 上仰
+1,complex-motion + dolly-out + minimal-shaking + pan-left + regular-speed,复杂运动 + 后撤 + 微晃 + 左摇 + 常速
+1,aerial-tracking + complex-motion + dolly-in + minimal-shaking + regular-speed + tail-tracking,航拍跟踪 + 复杂运动 + 推进 + 微晃 + 常速 + 尾随
+1,complex-motion + no-shaking + regular-speed + side-tracking + tilt-up + truck-right,复杂运动 + 无晃动 + 常速 + 侧跟 + 上仰 + 右移
+1,complex-motion + slow-speed + unsteady + zoom-in,复杂运动 + 慢速 + 不稳 + 推近变焦
+1,complex-motion + dolly-out + no-shaking + regular-speed + side-tracking + truck-right,复杂运动 + 后撤 + 无晃动 + 常速 + 侧跟 + 右移
+1,complex-motion + regular-speed + unsteady + zoom-in,复杂运动 + 常速 + 不稳 + 推近变焦
+1,arc-CW + complex-motion + dolly-in + no-shaking + regular-speed,顺时针环绕 + 复杂运动 + 推进 + 无晃动 + 常速
+1,complex-motion + dolly-in + no-shaking + pan-left + slow-speed + truck-right,复杂运动 + 推进 + 无晃动 + 左摇 + 慢速 + 右移
+1,complex-motion + fast-speed + no-shaking + pan-tracking + side-tracking + truck-left,复杂运动 + 快速 + 无晃动 + 横摇跟踪 + 侧跟 + 左移
+1,aerial-tracking + complex-motion + no-shaking + pedestal-up + regular-speed + truck-left,航拍跟踪 + 复杂运动 + 无晃动 + 升机 + 常速 + 左移
+1,aerial-tracking + complex-motion + dolly-out + no-shaking + pan-left + regular-speed + truck-left,航拍跟踪 + 复杂运动 + 后撤 + 无晃动 + 左摇 + 常速 + 左移
+1,complex-motion + minimal-shaking + regular-speed + tilt-up + truck-left,复杂运动 + 微晃 + 常速 + 上仰 + 左移
+1,dolly-in + minimal-shaking + minor-motion + regular-speed,推进 + 微晃 + 轻微运动 + 常速
+1,complex-motion + minimal-shaking + regular-speed + side-tracking + truck-left,复杂运动 + 微晃 + 常速 + 侧跟 + 左移
+1,dolly-out + minimal-shaking + minor-motion + slow-speed,后撤 + 微晃 + 轻微运动 + 慢速
+1,aerial-tracking + complex-motion + minimal-shaking + regular-speed,航拍跟踪 + 复杂运动 + 微晃 + 常速
+1,aerial-tracking + complex-motion + no-shaking + pedestal-up + regular-speed + side-tracking + truck-right,航拍跟踪 + 复杂运动 + 无晃动 + 升机 + 常速 + 侧跟 + 右移
+1,aerial-tracking + complex-motion + minimal-shaking + pedestal-up + regular-speed,航拍跟踪 + 复杂运动 + 微晃 + 升机 + 常速
+1,complex-motion + dolly-out + minimal-shaking + pan-left + pan-tracking + regular-speed,复杂运动 + 后撤 + 微晃 + 左摇 + 横摇跟踪 + 常速
+1,complex-motion + dolly-in + fast-speed + minimal-shaking + pan-left + pan-tracking + tilt-tracking + tilt-up,复杂运动 + 推进 + 快速 + 微晃 + 左摇 + 横摇跟踪 + 俯仰跟踪 + 上仰
+1,complex-motion + lead-tracking + no-shaking + regular-speed + side-tracking + truck-right,复杂运动 + 迎面跟拍 + 无晃动 + 常速 + 侧跟 + 右移
+1,complex-motion + dolly-in + no-shaking + regular-speed + roll-CW,复杂运动 + 推进 + 无晃动 + 常速 + 顺时针滚转
+1,complex-motion + minimal-shaking + pedestal-up + regular-speed + zoom-out,复杂运动 + 微晃 + 升机 + 常速 + 拉远变焦
+1,arc-CW + complex-motion + dolly-out + no-shaking + pedestal-up + slow-speed,顺时针环绕 + 复杂运动 + 后撤 + 无晃动 + 升机 + 慢速
+1,complex-motion + minimal-shaking + pan-left + pan-tracking + regular-speed + tilt-up,复杂运动 + 微晃 + 左摇 + 横摇跟踪 + 常速 + 上仰
+1,complex-motion + pan-right + regular-speed + tilt-up + unsteady,复杂运动 + 右摇 + 常速 + 上仰 + 不稳
+1,complex-motion + pan-left + pan-tracking + regular-speed + unsteady,复杂运动 + 左摇 + 横摇跟踪 + 常速 + 不稳
+1,complex-motion + minimal-shaking + pan-right + pan-tracking + regular-speed + zoom-in,复杂运动 + 微晃 + 右摇 + 横摇跟踪 + 常速 + 推近变焦
+1,complex-motion + no-shaking + pedestal-up + regular-speed + truck-left,复杂运动 + 无晃动 + 升机 + 常速 + 左移
+1,complex-motion + pedestal-down + regular-speed + tail-tracking + very-unsteady,复杂运动 + 降机 + 常速 + 尾随 + 剧烈晃动
+1,complex-motion + dolly-in + minimal-shaking + regular-speed + truck-right,复杂运动 + 推进 + 微晃 + 常速 + 右移
+1,complex-motion + dolly-in + minimal-shaking + pan-right + regular-speed + tilt-up,复杂运动 + 推进 + 微晃 + 右摇 + 常速 + 上仰
+1,complex-motion + no-shaking + regular-speed + tilt-up + truck-left,复杂运动 + 无晃动 + 常速 + 上仰 + 左移
+1,complex-motion + dolly-in + no-shaking + pan-left + pedestal-up + regular-speed,复杂运动 + 推进 + 无晃动 + 左摇 + 升机 + 常速
+1,aerial-tracking + complex-motion + no-shaking + pan-left + pan-tracking + regular-speed + side-tracking + truck-right,航拍跟踪 + 复杂运动 + 无晃动 + 左摇 + 横摇跟踪 + 常速 + 侧跟 + 右移
+1,complex-motion + minimal-shaking + pan-right + regular-speed + tilt-tracking + tilt-up,复杂运动 + 微晃 + 右摇 + 常速 + 俯仰跟踪 + 上仰
+1,arc-CW + arc-tracking + complex-motion + no-shaking + regular-speed,顺时针环绕 + 环绕跟踪 + 复杂运动 + 无晃动 + 常速
+1,complex-motion + dolly-out + no-shaking + regular-speed + tilt-down + tilt-tracking,复杂运动 + 后撤 + 无晃动 + 常速 + 下俯 + 俯仰跟踪
+1,complex-motion + pan-left + regular-speed + truck-left + unsteady,复杂运动 + 左摇 + 常速 + 左移 + 不稳
+1,complex-motion + no-shaking + pan-left + pedestal-up + regular-speed,复杂运动 + 无晃动 + 左摇 + 升机 + 常速
+1,complex-motion + dolly-in + pedestal-down + slow-speed + unsteady,复杂运动 + 推进 + 降机 + 慢速 + 不稳
+1,complex-motion + slow-speed + unsteady,复杂运动 + 慢速 + 不稳
+1,complex-motion + dolly-in + no-shaking + slow-speed + tilt-up,复杂运动 + 推进 + 无晃动 + 慢速 + 上仰
+1,complex-motion + pan-right + pan-tracking + regular-speed + tilt-tracking + unsteady,复杂运动 + 右摇 + 横摇跟踪 + 常速 + 俯仰跟踪 + 不稳
+1,complex-motion + dolly-out + no-shaking + pan-left + pedestal-up + regular-speed,复杂运动 + 后撤 + 无晃动 + 左摇 + 升机 + 常速
+1,complex-motion + dolly-in + no-shaking + pan-left + regular-speed + tilt-down,复杂运动 + 推进 + 无晃动 + 左摇 + 常速 + 下俯
+1,complex-motion + regular-speed + tilt-up + very-unsteady,复杂运动 + 常速 + 上仰 + 剧烈晃动
+1,complex-motion + fast-speed + no-shaking + zoom-in,复杂运动 + 快速 + 无晃动 + 推近变焦
+1,complex-motion + dolly-in + no-shaking + pan-right + regular-speed + tail-tracking,复杂运动 + 推进 + 无晃动 + 右摇 + 常速 + 尾随
+1,arc-CW + complex-motion + minimal-shaking + pedestal-up + regular-speed,顺时针环绕 + 复杂运动 + 微晃 + 升机 + 常速
+1,complex-motion + no-shaking + slow-speed + truck-left,复杂运动 + 无晃动 + 慢速 + 左移
+1,complex-motion + no-shaking + pedestal-down + slow-speed,复杂运动 + 无晃动 + 降机 + 慢速
+1,dolly-out + lead-tracking + minimal-shaking + minor-motion + regular-speed,后撤 + 迎面跟拍 + 微晃 + 轻微运动 + 常速
+1,complex-motion + dolly-in + regular-speed + truck-right + unsteady,复杂运动 + 推进 + 常速 + 右移 + 不稳
+1,complex-motion + regular-speed + roll-CCW + very-unsteady + zoom-out,复杂运动 + 常速 + 逆时针滚转 + 剧烈晃动 + 拉远变焦
+1,arc-CW + complex-motion + dolly-in + no-shaking + pan-right + regular-speed + truck-left,顺时针环绕 + 复杂运动 + 推进 + 无晃动 + 右摇 + 常速 + 左移
+1,complex-motion + no-shaking + pedestal-up + regular-speed + zoom-out,复杂运动 + 无晃动 + 升机 + 常速 + 拉远变焦
+1,complex-motion + no-shaking + pedestal-up + regular-speed + side-tracking + truck-left,复杂运动 + 无晃动 + 升机 + 常速 + 侧跟 + 左移
+1,complex-motion + fast-speed + no-shaking + side-tracking + truck-right + zoom-in,复杂运动 + 快速 + 无晃动 + 侧跟 + 右移 + 推近变焦
+1,complex-motion + pan-right + regular-speed + tilt-up + truck-right + very-unsteady,复杂运动 + 右摇 + 常速 + 上仰 + 右移 + 剧烈晃动
+1,complex-motion + regular-speed + truck-right + unsteady,复杂运动 + 常速 + 右移 + 不稳
+1,complex-motion + dolly-in + no-shaking + pedestal-up + regular-speed + roll-CCW,复杂运动 + 推进 + 无晃动 + 升机 + 常速 + 逆时针滚转
+1,complex-motion + dolly-in + fast-speed + minimal-shaking + pedestal-down + tilt-up,复杂运动 + 推进 + 快速 + 微晃 + 降机 + 上仰
+1,aerial-tracking + arc-CCW + arc-tracking + complex-motion + no-shaking + pan-left + regular-speed,航拍跟踪 + 逆时针环绕 + 环绕跟踪 + 复杂运动 + 无晃动 + 左摇 + 常速
+1,complex-motion + no-shaking + pan-left + regular-speed + zoom-out,复杂运动 + 无晃动 + 左摇 + 常速 + 拉远变焦
+1,complex-motion + regular-speed + side-tracking + tail-tracking + unsteady,复杂运动 + 常速 + 侧跟 + 尾随 + 不稳
+1,complex-motion + dolly-in + no-shaking + pan-right + pedestal-down + regular-speed + tilt-up,复杂运动 + 推进 + 无晃动 + 右摇 + 降机 + 常速 + 上仰
+1,complex-motion + dolly-in + pedestal-up + regular-speed + unsteady,复杂运动 + 推进 + 升机 + 常速 + 不稳
+1,arc-CCW + complex-motion + no-shaking + pedestal-up + regular-speed,逆时针环绕 + 复杂运动 + 无晃动 + 升机 + 常速
+1,aerial-tracking + complex-motion + no-shaking + regular-speed + roll-CCW + truck-right,航拍跟踪 + 复杂运动 + 无晃动 + 常速 + 逆时针滚转 + 右移
+1,complex-motion + dolly-in + no-shaking + regular-speed + roll-CW + tail-tracking,复杂运动 + 推进 + 无晃动 + 常速 + 顺时针滚转 + 尾随
+1,complex-motion + minimal-shaking + pan-right + regular-speed + truck-left,复杂运动 + 微晃 + 右摇 + 常速 + 左移
+1,arc-CCW + complex-motion + dolly-out + no-shaking + pan-left + regular-speed,逆时针环绕 + 复杂运动 + 后撤 + 无晃动 + 左摇 + 常速
+1,complex-motion + dolly-in + pan-right + regular-speed + truck-right + very-unsteady,复杂运动 + 推进 + 右摇 + 常速 + 右移 + 剧烈晃动
+1,complex-motion + no-shaking + pedestal-down + regular-speed + side-tracking + truck-left,复杂运动 + 无晃动 + 降机 + 常速 + 侧跟 + 左移
+1,complex-motion + fast-speed + no-shaking + side-tracking,复杂运动 + 快速 + 无晃动 + 侧跟
+1,complex-motion + dolly-in + no-shaking + pan-left + pedestal-down + regular-speed,复杂运动 + 推进 + 无晃动 + 左摇 + 降机 + 常速
+1,complex-motion + dolly-in + minimal-shaking + pedestal-up + regular-speed,复杂运动 + 推进 + 微晃 + 升机 + 常速
+1,complex-motion + fast-speed + minimal-shaking,复杂运动 + 快速 + 微晃
+1,complex-motion + pedestal-down + regular-speed + truck-left + unsteady,复杂运动 + 降机 + 常速 + 左移 + 不稳
+1,complex-motion + lead-tracking + regular-speed + side-tracking + truck-right + unsteady,复杂运动 + 迎面跟拍 + 常速 + 侧跟 + 右移 + 不稳
+1,complex-motion + dolly-out + slow-speed + unsteady,复杂运动 + 后撤 + 慢速 + 不稳
+1,complex-motion + regular-speed + tilt-tracking + tilt-up + unsteady,复杂运动 + 常速 + 俯仰跟踪 + 上仰 + 不稳
+1,complex-motion + fast-speed + no-shaking + pan-left + side-tracking + truck-right,复杂运动 + 快速 + 无晃动 + 左摇 + 侧跟 + 右移
+1,complex-motion + minimal-shaking + regular-speed + roll-CCW + truck-right,复杂运动 + 微晃 + 常速 + 逆时针滚转 + 右移
+1,arc-CW + complex-motion + no-shaking + pan-right + slow-speed,顺时针环绕 + 复杂运动 + 无晃动 + 右摇 + 慢速
+1,complex-motion + dolly-out + minimal-shaking + pedestal-up + regular-speed + roll-CCW,复杂运动 + 后撤 + 微晃 + 升机 + 常速 + 逆时针滚转
+1,complex-motion + no-shaking + pedestal-up + slow-speed + tilt-up,复杂运动 + 无晃动 + 升机 + 慢速 + 上仰
+1,complex-motion + no-shaking + pan-left + pan-tracking + regular-speed + zoom-in,复杂运动 + 无晃动 + 左摇 + 横摇跟踪 + 常速 + 推近变焦
+1,complex-motion + no-shaking + pan-right + pan-tracking + regular-speed,复杂运动 + 无晃动 + 右摇 + 横摇跟踪 + 常速
+1,aerial-tracking + complex-motion + no-shaking + pan-left + regular-speed + tilt-down,航拍跟踪 + 复杂运动 + 无晃动 + 左摇 + 常速 + 下俯
+1,complex-motion + minimal-shaking + pan-left + regular-speed + truck-right,复杂运动 + 微晃 + 左摇 + 常速 + 右移
+1,complex-motion + minimal-shaking + slow-speed + zoom-out,复杂运动 + 微晃 + 慢速 + 拉远变焦

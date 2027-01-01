@@ -25,6 +25,15 @@ def binary(name):
     local = HERE / (name + ('.exe' if sys.platform == 'win32' else ''))
     exe = str(local) if local.exists() else shutil.which(name)
     if not exe:
+        packaged = Path(sys.prefix)/'Lib/site-packages/ffmpeg/binaries/bin'/(name+'.exe')
+        if packaged.is_file():
+            return str(packaged)
+        if name=='ffmpeg':
+            try:
+                import imageio_ffmpeg
+                return imageio_ffmpeg.get_ffmpeg_exe()
+            except ImportError:
+                pass
         raise ValueError(f'找不到 {name}，请放入 film 目录或加入 PATH')
     return exe
 
@@ -185,6 +194,28 @@ def subtitles(src, streams, tmp, side, track):
     return sorted(rows), label
 
 
+def analyze_camera(src, pts, raw, aspect, shots, extra):
+    import optics
+    import trajectory
+    data=optics.extract(src,pts,raw,binary('ffmpeg'),aspect)
+    starts=[r[0] for r in data['rows']]
+    results=[]
+    for shot,a,b,_,lo,hi,*_ in shots:
+        left=bisect.bisect_left(starts,lo)
+        right=bisect.bisect_left(starts,hi-1)
+        rows=data['rows'][left:right]
+        result=trajectory.classify(rows)
+        result.update(shot=shot,first=left,stop=right)
+        results.append(result)
+        if result['axes']:
+            candidates=[p for p in result['phases'] if p['axes']]
+            peak=max(candidates,key=lambda p:p.get('speed',0)*(p['end']-p['start']))
+            for t in [a,peak['start'],peak['end'],pts[hi-1]]:
+                extra.setdefault(bisect.bisect_left(pts,t),set()).add('trajectory')
+    data.update(shots=results,trained=bool(trajectory.models()))
+    return data
+
+
 def prepare(src, out, tmp, args):
     info = probe(src)
     streams = info['streams']
@@ -212,6 +243,12 @@ def prepare(src, out, tmp, args):
     for start, stop, *_ in seg:
         for t in (start, (start+stop)/2, stop):
             extra.setdefault(bisect.bisect_left(pts,t),set()).add('camera')
+    analysis=None
+    if not args.legacy:
+        try:
+            analysis=analyze_camera(src,pts,raw,vid['width']/vid['height'],shots,extra)
+        except ImportError as exc:
+            print(f'V2.2 依赖未安装，保留 V2.1 输出。{exc}',flush=True)
     picks = screening.enrich(base,shots,extra)
     print(f'原始变化 {len(raw)-1}，疑似边界 {len(cuts)-1}，瞬变 {len(spikes)}，高变化秒格 {sum(r[-1] for r in profile)}', flush=True)
     print(f'2/4 提取 {len(picks)} 张代表帧，含长段补采', flush=True)
@@ -223,13 +260,15 @@ def prepare(src, out, tmp, args):
     db = levels(src, tmp, args.audio) if audio else []
     captions, label = subtitles(src, subs, tmp, args.srt, args.sub)
     stats = [[s, motion.get(s), db[s] if s < len(db) else None, *profile[s]] for s in range(math.ceil(end))]
-    meta = dict(version='2.1', camera_segments=len(seg), mode=args.mode, raw_changes=len(raw)-1, transients=len(spikes),
+    meta = dict(version='2.2' if analysis else '2.1', camera_segments=len(seg), mode=args.mode, raw_changes=len(raw)-1, transients=len(spikes),
                 active_seconds=sum(row[-1] for row in profile), name=src.name, width=vid['width'], height=vid['height'],
                 avg_fps=vid.get('avg_frame_rate'), duration=end, decoded=len(pts),
                 threshold=args.threshold, gap=args.gap, subtitles=label,
                 audio=args.audio if audio else None, candidates=len(cuts)-1, images=len(frames))
     out.mkdir(parents=True, exist_ok=True)
     dump(out/'film.json', meta)
+    if analysis:
+        dump(out/'camera_v22.json',analysis)
     write_csv(out/'camera.csv',camera.HEADER,cam)
     dump(out/'camera_segments.json',dict(columns=['start_s','end_s','image_pattern','dx_sum_pct',
          'dy_sum_pct','scale_net_pct','roll_sum_deg','max_speed_pct_s'],segments=seg))
@@ -252,16 +291,16 @@ def prepare(src, out, tmp, args):
     write_csv(out/'seconds.csv', ['second','mean_frame_change','mono_rms_dbfs','boundaries','active_frames','shift_frames','high_change'], stats)
     write_csv(out/'subtitles.csv', ['start_s','end_s','text'], captions)
     print('4/4 生成离线看片页和 AI 资料包', flush=True)
-    render(out, tmp, meta, shots, frames, stats, captions, events, cam, seg)
+    render(out, tmp, meta, shots, frames, stats, captions, events, cam, seg,analysis)
     print(out/'index.html', flush=True)
 
 
-def render(out, tmp, meta, shots, frames, stats, captions, events, cam, seg):
+def render(out, tmp, meta, shots, frames, stats, captions, events, cam, seg,analysis=None):
     # Large inline galleries exhaust browser memory before the first page.
     external = len(frames)>2400
     if external:
         (out/'thumbs').mkdir(exist_ok=True)
-    data = dict(external=external, meta=meta, shots=shots, frames=frames, stats=stats, captions=captions, events=events, cam=cam, seg=seg)
+    data = dict(external=external, meta=meta, shots=shots, frames=frames, stats=stats, captions=captions, events=events, cam=cam, seg=seg, trajectory=analysis)
     head, tail = (HERE/'viewer.html').read_text(encoding='utf8').split('/*DATA*/')
     with (out/'index.html').open('w', encoding='utf8') as page:
         page.write(head)
@@ -275,6 +314,8 @@ def render(out, tmp, meta, shots, frames, stats, captions, events, cam, seg):
             page.write('"' + base64.b64encode(jpg).decode() + '",\n')
         page.write('];\n' + tail)
     with zipfile.ZipFile(out/'review.zip', 'w', zipfile.ZIP_DEFLATED) as z:
+        if analysis:
+            z.write(out/'camera_v22.json','camera_v22.json')
         for name in ['film.json','shots.csv','frames.csv','seconds.csv','subtitles.csv','motion.csv','changes.csv','events.csv','camera.csv','camera_segments.json','action_ranges.json']:
             z.write(out/name, name)
         z.write(HERE/'REVIEW.md', 'REVIEW.md')
@@ -310,6 +351,7 @@ def main():
     p.add_argument('--threshold', type=float, default=8)
     p.add_argument('--gap', type=float, default=5)
     p.add_argument('--audio', type=int, default=0)
+    p.add_argument('--legacy', action='store_true', help='仅运行 V2.1')
     sub = p.add_mutually_exclusive_group()
     sub.add_argument('--srt', type=Path)
     sub.add_argument('--sub', type=int)
@@ -341,7 +383,7 @@ def main():
         p.error('阈值取 (0,100]，补采间隔取 0.1 至 3600 秒')
     if args.srt:
         args.srt = args.srt.resolve(strict=True)
-    out = (args.out or src.with_name(src.stem + '_AtlasV2_1')).resolve()
+    out = (args.out or src.with_name(src.stem + ('_AtlasV2_1' if args.legacy else '_AtlasV2_2'))).resolve()
     if args.ranges:
         request = json.loads(args.ranges.read_text(encoding='utf-8-sig'))
         args.clip = request['ranges']

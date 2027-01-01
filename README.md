@@ -4,13 +4,15 @@
 
 **给出素材，说「拆解这段视频」即可。** 默认只研究当前作品。分析者自行判断哪些段落值得细看、哪些手法值得保存。只有明确指定改编任务时，才把结论应用到其他项目。
 
-[通用拆解方法 1.2](METHOD.md) 先沿全片寻找变化，再分别挑出值得暂停、值得连看和值得细听的地方，最后结合剧情判断哪种设计最值得学。
+[通用拆解方法 1.3](METHOD.md) 先沿全片寻找变化，再分别挑出值得暂停、值得连看和值得细听的地方，最后结合剧情判断哪种设计最值得学。
 
 ## 拆解整部电影
 
 [整片拆解方法](FILM.md) · [Windows 本地预处理工具](film/README.md) · [场次与表演模板](templates/film.md)
 
-**Film V2.1**　把电影拖到 film/Start.cmd，默认混合模式会为动作密集段补连续帧，也为长时间少动的场面留图。用 review.zip 做全片初读，再按时间单批量导出带声片段。[实测对照](film/TESTS.md)
+**Film V2.2**　把电影拖到 film/Start.cmd。看片页并列展示分阶段轨迹与 V2.1 连续段。用 review.zip 做全片初读，再按时间单批量导出带声片段。[安装与使用](film/README.md) · [实测对照](film/TESTS.md)
+
+[CameraBench 研究结论](reports/TASK_001/FINAL_REPORT.md) · [本地入口](reports/TASK_001/index.html) · [复现说明](research/camerabench/README.md)。浏览器数据、模型与原媒体需在本地生成或提供。
 
 ## 运镜怎样改变构图
 
