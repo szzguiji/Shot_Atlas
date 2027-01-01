@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shot Atlas · 全片浏览</title>
+<style>
+:root{color-scheme:dark;--ink:#efede7;--teal:#70dfc6;--muted:#a9b1ba;--base:#0f1216;--line:#323943;--gold:#f1ba71}
+*{box-sizing:border-box}body{background:var(--base);color:var(--ink);font:15px/1.6 system-ui;margin:auto;max-width:1550px;padding:22px 4vw 60px}
+header,.line,nav,footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:14px}
+b{color:var(--teal);letter-spacing:.12em}h1{font-size:clamp(22px,3vw,38px);margin:24px 0 0;overflow-wrap:anywhere}
+small,.muted,footer{color:var(--muted)}button,input,select,.file{font:inherit;border:1px solid var(--line);color:inherit;background:#191e25;border-radius:7px;padding:7px 12px;cursor:pointer}
+button:hover,button:focus,.file:hover{border-color:var(--teal)}button:disabled{opacity:.4;cursor:default}button.active{background:var(--teal);color:#10231f;font-weight:600}input[type=number]{width:105px}
+section{background:#161b21;border:1px solid var(--line);border-radius:12px;padding:14px;margin:18px 0}
+canvas{width:100%;height:94px;display:block;cursor:crosshair;margin:10px 0 0}
+.spread{justify-content:space-between}.gold{color:var(--gold)}.teal{color:var(--teal)}
+nav{margin:12px 0}#query{max-width:100%;width:235px}
+main{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(225px,100%),1fr));gap:15px 12px}
+.card{padding:0;overflow:hidden;text-align:left;position:relative;align-self:start}.card img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#090b0e}
+.card div{padding:9px;font-variant-numeric:tabular-nums}.card small{float:right}.card em{position:absolute;background:#090b0edd;top:6px;left:6px;padding:1px 6px;font:12px/1.7 monospace;border-radius:4px}
+.card p{font-size:13px;margin:0 10px 9px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+footer{justify-content:center;margin-top:20px}dialog{width:min(780px,96vw);background:#161b21;border:1px solid var(--line);border-radius:12px;color:inherit}dialog::backdrop{background:#000c}
+#still,video{width:100%;object-fit:contain;max-height:44vh;background:#090b0e;margin:8px auto}#note{width:min(100%,300px)}#list button{font-size:13px;margin:4px;max-width:100%;overflow-wrap:anywhere}#status{color:var(--gold)}
+@media(max-width:600px){body{font-size:13px}main{grid-template-columns:1fr 1fr;gap:8px}.card div{padding:6px}.card small{float:none;display:block}button,input,select,.file{padding:6px 8px}section{padding:10px}}
+</style>
+<header><b>SHOT ATLAS　/　全片浏览</b><label class="file">关联本地原片<input hidden id="source" type="file" accept="video/*,.mkv"></label></header>
+<h1 id="name"></h1><div id="info" class="muted"></div>
+<section>
+<div class="line spread"><span><span class="teal">画面变化</span>　<span class="gold">声音电平</span>　代表帧平均色</span><small id="hover">点时间轴跳转</small></div>
+<canvas id="chart" height="150" width="1400"></canvas><div class="line spread"><small>00:00:00</small><small id="end"></small></div>
+</section>
+<div class="line spread"><nav id="filters"></nav><div class="line"><select id="block"><option value="-1">全片</option></select><input id="query" placeholder="搜字幕或输入时间 01:23:45" type="search"></div></div>
+<div class="line spread"><span id="total"></span><small>候选由画面差异生成，需回看确认。点图选段，下载时间单后可批量导出。</small></div>
+<details style="margin:14px 0" id="basket"><summary id="count">待回看</summary><div id="list"></div><button id="save">下载时间单 JSON</button> <small>关闭页面前请下载，已选内容仅留在本页。</small></details>
+<main id="grid"></main>
+<footer><button id="prev">上一页</button><span id="page"></span><button id="next">下一页</button></footer>
+<dialog id="detail">
+<div class="line spread"><b id="stamp"></b><button id="close">关闭</button></div>
+<img id="still" alt="代表帧"><video id="player" controls playsinline hidden></video>
+<div id="status"></div><div id="caption"></div>
+<p id="desc" class="muted"></p><div class="line">起止秒 <input type="number" id="startS" step="0.001" min="0"> 至 <input type="number" id="endS" step="0.001" min="0"><button id="play">回放选段</button><select id="speed"><option value="1">原速</option><option value="0.5">½ 速</option><option value="0.25">¼ 速</option></select></div>
+<p class="line"><input id="note" placeholder="选填 · 这段想看什么？"><button id="add" class="active">加入待回看</button></p>
+<div class="line spread"><button id="back">← 上一张</button><button id="forward">下一张 →</button></div>
+</dialog>
+<script>
+/*DATA*/
+const $=id=>document.getElementById(id), {meta:m,shots,frames,stats,captions}=data;
+const player=$('player'),dlg=$('detail'), pageSize=48, queue=[];
+let page=0, mode=0, filtered=[], pos=0, movie='', stopAt=Infinity;
+const clock=s=>[Math.floor(s/3600),Math.floor(s/60)%60,Math.floor(s)%60].map(n=>String(n).padStart(2,'0')).join(':');
+const time=s=>clock(s)+' .' +String(Math.floor(s*1000+1e-6)%1000).padStart(3,'0');
+const photo=r=>'data:image/jpeg;base64,'+photos[r[0]-1];
+function button(label,fn){let b=document.createElement('button');b.textContent=label;b.onclick=fn;return b}
+$('name').textContent=m.name;
+$('info').textContent=[clock(m.duration),m.width+' × '+m.height,m.candidates+' 个变化候选',frames.length+' 张代表帧',m.subtitles,m.audio===null?'无音轨':'音轨 '+m.audio].join('　/　');
+$('end').textContent=clock(m.duration);
+for(let s=0;s<m.duration;s+=600)$('block').add(new Option(clock(s)+' – '+clock(Math.min(s+600,m.duration)),s));
+const pct=(values,p)=>values.sort((a,b)=>a-b)[Math.floor((values.length-1)*p)]??0;
+const low=pct(stats.filter(r=>r[1]!=null).map(r=>r[1]),.25), quiet=pct(stats.filter(r=>r[2]!=null).map(r=>r[2]),.25);
+function draw(){
+ const ctx=$('chart').getContext('2d'),w=1400,dx=w/m.duration;
+ ctx.clearRect(0,0,w,150);
+ for(const [s,v,a] of stats){
+  ctx.fillStyle='#70dfc6';ctx.fillRect(s*dx,65,Math.max(1,dx),-Math.min(63,Math.sqrt(v||0)*12));
+  if(a!=null){ctx.fillStyle='#f1ba71';ctx.fillRect(s*dx,122,Math.max(1,dx),-Math.max(0,54+a*.86))}
+ }
+ let x=0;
+ frames.forEach((r,i)=>{
+  let y=1.164*(r[4]-16),u=r[5]-128,v=r[6]-128;
+  let end=i===frames.length-1?w:(r[2]+frames[i+1][2])*dx/2;
+  ctx.fillStyle='rgb('+[y+1.596*v,y-.392*u-.813*v,y+2.017*u].map(Math.round).join(',')+')';
+  ctx.fillRect(x,130,Math.max(1,end-x),18);x=end
+ });
+}
+draw();
+const filters=['全部','长段 ≥ 8 秒','少动','低声','短促 ≤ 0.4 秒','有字幕'];
+filters.forEach((q,i)=>$('filters').append(button(q,()=>{mode=i;refresh()})));
+const texts=frames.map(()=>[]);
+let j=0;
+for(const [a,b,text] of captions){
+ while(j<frames.length && shots[frames[j][1]-1][2]<=a)j++;
+ for(let k=j;k<frames.length && shots[frames[k][1]-1][1]<b;k++){
+  const f=frames[k],s=shots[f[1]-1];
+  if(s[7]===1 || (a<(frames[k+1]?.[1]===f[1]?(f[2]+frames[k+1][2])/2:s[2]) && b>(frames[k-1]?.[1]===f[1]?(f[2]+frames[k-1][2])/2:s[1]))) texts[k].push(text)
+ }
+}
+function refresh(){
+ const q=$('query').value.trim().toLowerCase(),start=Number($('block').value);
+ if(/^\d+:\d\d:\d\d$/.test(q))return jump(q.split(':').reduce((a,b)=>60*a+Number(b),0));
+ filtered=frames.filter(r=>{
+  const s=shots[r[1]-1],stat=stats[Math.floor(r[2])],cap=texts[r[0]-1].join(' ');
+  if(start>=0 && (r[2]<start || r[2]>=start+600))return false;
+  return [true,s[3]>=8,stat?.[1]!=null&&stat[1]<=low,stat?.[2]!=null&&stat[2]<=quiet,s[3]<=.4,!!cap][mode]&&cap.toLowerCase().includes(q)
+ });
+ page=0;render()
+}
+function render(){
+ [...$('filters').children].forEach((el,i)=>el.classList.toggle('active',i===mode));
+ const grid=$('grid');grid.replaceChildren();
+ $('total').textContent=filtered.length+' 张　'+['','按候选区间时长','每秒画面变化最低四分位','每秒声音电平最低四分位','按候选区间时长','字幕与取样区间重叠'][mode];
+ filtered.slice(page*pageSize,(page+1)*pageSize).forEach((r,i)=>{
+  const s=shots[r[1]-1],b=button('',()=>detail(page*pageSize+i));
+  b.className='card';
+  let img=new Image();img.src=photo(r);img.alt=time(r[2]);b.append(img);
+  const tag=document.createElement('em');tag.textContent='#'+s[0];b.append(tag);
+  let line=document.createElement('div');line.textContent=time(r[2]);
+  let small=document.createElement('small');small.textContent=s[3].toFixed(2)+' s';line.append(small);b.append(line);
+  if(texts[r[0]-1].length){let p=document.createElement('p');p.textContent=texts[r[0]-1].join(' ');b.append(p)}
+  grid.append(b)
+ });
+ if(!filtered.length)grid.textContent='没有匹配的代表帧。可清空搜索或切换到全部。';
+ $('prev').disabled=page===0;$('next').disabled=(page+1)*pageSize>=filtered.length;
+ $('page').textContent=(filtered.length?page+1:0)+' / '+Math.ceil(filtered.length/pageSize)
+}
+function jump(t){
+ $('query').value='';$('block').value='-1';mode=0;filtered=frames;
+ const i=frames.reduce((a,r,k)=>Math.abs(r[2]-t)<Math.abs(frames[a][2]-t)?k:a,0);
+ page=Math.floor(i/pageSize);render();detail(i)
+}
+const seekTime=e=>e.offsetX/$('chart').clientWidth*m.duration;
+$('chart').onclick=e=>jump(seekTime(e));$('chart').onmousemove=e=>$('hover').textContent=clock(seekTime(e));
+$('query').oninput=$('block').onchange=refresh;
+function move(n){page+=n;render();$('filters').scrollIntoView()}
+$('prev').onclick=()=>move(-1);$('next').onclick=()=>move(1);
+$('source').onchange=e=>{
+ const f=e.target.files[0];if(!f)return;
+ if(movie)URL.revokeObjectURL(movie);
+ movie=URL.createObjectURL(f);player.src=movie;
+ $('info').textContent+='　已关联 '+f.name+(f.name!==m.name?'（请确认版本）':'')
+};
+function detail(i){
+ pos=i;player.pause();stopAt=Infinity;
+ let r=filtered[i],s=shots[r[1]-1],stat=stats[Math.floor(r[2])];
+ $('still').src=photo(r);$('still').hidden=!!movie;player.hidden=!movie;$('play').disabled=!movie;
+ $('status').textContent=movie?'':'需要播放时，请先在页首关联本地原片。';
+ if(movie){player.currentTime=r[2];if(player.error)errorVideo()}
+ $('stamp').textContent='#'+s[0]+'　'+time(r[2]);$('caption').textContent=texts[r[0]-1].join(' ');
+ $('desc').textContent='候选区间 '+s[1].toFixed(3)+' – '+s[2].toFixed(3)+' 秒　·　亮度 Y '+r[4]+'　·　声音 '+(stat?.[2]==null?'—':stat[2]+' dBFS');
+ $('startS').value=Math.max(0,s[1]-2).toFixed(3);$('endS').value=Math.min(m.duration,s[2]+2).toFixed(3);$('note').value='';
+ $('back').disabled=i===0;$('forward').disabled=i+1===filtered.length;
+ if(!dlg.open)dlg.showModal()
+}
+function errorVideo(){player.hidden=true;$('still').hidden=false;$('status').textContent='浏览器无法播放该编码，仍可导出时间单。';$('play').disabled=true}
+player.onerror=errorVideo;
+function bounds(){
+ const a=$('startS').valueAsNumber,b=$('endS').valueAsNumber;
+ if(!(a>=0&&b>a&&b<=m.duration+.001)){ $('status').textContent='请检查起止时间。';return null }
+ return [a,b]
+}
+$('play').onclick=()=>{const pair=bounds();if(!pair)return;stopAt=pair[1];player.currentTime=pair[0];player.playbackRate=Number($('speed').value);player.play().catch(errorVideo)};
+$('speed').onchange=()=>player.playbackRate=Number($('speed').value);
+player.ontimeupdate=()=>{if(player.currentTime>=stopAt){player.pause();stopAt=Infinity}};
+$('back').onclick=()=>detail(pos-1);$('forward').onclick=()=>detail(pos+1);
+$('close').onclick=()=>dlg.close();dlg.onclose=()=>player.pause();
+function list(){
+ $('count').textContent='待回看 · '+queue.length+' 段';$('list').replaceChildren();
+ queue.forEach(([a,b,n],i)=>$('list').append(button(a+'–'+b+' '+n+' ×',()=>{queue.splice(i,1);list()})));
+ $('save').disabled=!queue.length
+}
+$('add').onclick=()=>{const pair=bounds();if(!pair)return;queue.push([...pair,$('note').value]);list();$('basket').open=true;dlg.close()};
+$('save').onclick=()=>{
+ let a=document.createElement('a');a.download='ranges.json';
+ const body={name:m.name,audio:m.audio,ranges:queue.map(r=>r.slice(0,2)),notes:queue.map(r=>r[2])};
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(body,null,2)],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
+};
+list();refresh()
+</script></html>
