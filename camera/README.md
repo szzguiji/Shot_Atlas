@@ -4,7 +4,7 @@
 
 先问要让观众多看见什么，再选取景方式。想拆开重叠的动作看 002，想让两个物体重合看 007。想看人物运动与取景何时交接，对照 006 与 008。
 
-[通用方法](../METHOD.md)　·　[Film V2.1](../film/README.md)　·　[结构化十例](index.json)
+[通用方法](../METHOD.md)　·　[Film V2.2](../film/README.md)　·　[结构化十例](index.json)　·　[由创作问题查手法](../knowledge/camera/README.md)
 
 | 案例 | 创作问题 | 回看区间 |
 |---|---|---|

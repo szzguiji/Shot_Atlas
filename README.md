@@ -10,7 +10,7 @@
 
 [整片拆解方法](FILM.md) · [Windows 本地预处理工具](film/README.md) · [场次与表演模板](templates/film.md)
 
-**Film V2.2**　把电影拖到 film/Start.cmd。看片页并列展示分阶段轨迹与 V2.1 连续段。用 review.zip 做全片初读，再按时间单批量导出带声片段。[安装与使用](film/README.md) · [实测对照](film/TESTS.md)
+**Film V2.2**　把电影拖到 film/Start.cmd。看片页并列展示分阶段轨迹与基础连续段。用 review.zip 做全片初读，再按时间单批量导出带声片段。[安装与使用](film/README.md) · [实测对照](film/TESTS.md) · [历史标签与离线模式](reports/TASK_002/VERSION_CONSOLIDATION.md)
 
 [CameraBench 研究结论](reports/TASK_001/FINAL_REPORT.md) · [本地入口](reports/TASK_001/index.html) · [复现说明](research/camerabench/README.md)。浏览器数据、模型与原媒体需在本地生成或提供。
 
@@ -21,6 +21,8 @@
 看片页可对照起中落三帧、平移轨迹和速率。想看摄影机何时开始接替主体的动作，先看 [008《阿基拉》](cases/008/camera.md)。想看构图怎样把接触点从人影中分开，先看 [002《仙剑奇侠传》](cases/002/camera.md)。
 
 ## 从创意选择镜头
+
+[运镜知识库与研究入口](reports/TASK_002/index.html) · [按创作目的查拍法](reports/TASK_002/CAMERA_KNOWLEDGE_LIBRARY.html) · [12 组原创分镜对照](reports/TASK_002/CREATIVE_APPLICATION_TEST.html)。35 条原则对应具体画面变化、时机和风险。没有本地素材也可查[结构化知识与命令行检索](knowledge/camera/README.md)。
 
 [导演经验索引 · 第一阶段](atlas/README.md)　前 10 个案例的 96 张卡，按 12 类创作目的、36 种情境查找。可直接对照 [怎样转场](atlas/04.md)、[如何制造危险](atlas/08.md) 或 [怎样让动作表达潜台词](atlas/10.md)。[机器可读索引](atlas/index.json)
 
