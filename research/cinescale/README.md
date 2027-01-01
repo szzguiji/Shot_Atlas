@@ -1,5 +1,7 @@
 # CineScale 整合与复现
 
+收尾更新只需运行 build.py（不加 --stats）、package.py 和 check.cjs。direction.js 记录八组 C 方案的绝对秒、动作姿态、构图放大系数、视框中心、镜内累计进度和节拍说明。A、B 从镜时和动作节点生成示意时点。check.cjs 覆盖 15 条查询、双向索引、时点范围和方案切换。
+
 数据来自 Savardi 等，CineScale: Recognising Cinematic Shot Scales，Mendeley Data V1，2021，[DOI](https://doi.org/10.17632/th46h4vdwd.1)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。沿用用户提供研究包的 study.py、timing.py 和 plans.txt。新增独立工作目录复算、统计核验、声明式关联、绘图与交付编译。没有引入外部服务。完整研究表与原包保留在本地。
 
 日常使用只需打开 reports/TASK_003/index.html。开发重建使用 Python 3.10+，在仓库根目录运行下列命令。无原始数据时使用已提交的证据摘要，省略前两步。最后一项为可选 DOM 回归，需要 Node 24 和安装在 outputs/TASK_001/node_modules 的 jsdom 31.3.0。

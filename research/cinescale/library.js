@@ -1,12 +1,12 @@
-const list=[...D.patterns,...D.principles,...D.camera,...D.taxonomy,...D.motion,...D.combinations]
+const list=[...D.patterns,...D.principles,...D.camera,...D.taxonomy,...D.motion,...D.combinations,...D.methods]
 const all=Object.fromEntries(list.map(x=>[x.id,x]))
 const links=Object.fromEntries(D.links.map(x=>[x.id,x]))
-const title=x=>x.title||x.zh||x.name
+const title=x=>x.title||x.zh||x.name||x.id
 const idLink=id=>`<a href="#${id}">${id} · ${title(all[id])}</a>`
 const join=ids=>ids.map(idLink).join('　')
 const table=(cols,rows)=>`<div class="scroll"><table><thead><tr>${cols.map(c=>`<th>${c}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(x=>`<td>${x}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`
 const E=D.evidence
-const group={'景别组合':D.patterns,'设计原则':D.principles,'运镜设计':D.camera,'景别词典':D.taxonomy,'运镜词典':D.motion,'运镜组合':D.combinations}
+const group={'景别组合':D.patterns,'设计原则':D.principles,'运镜设计':D.camera,'景别词典':D.taxonomy,'运镜词典':D.motion,'运镜组合':D.combinations,'实现方式':D.methods}
 const options=xs=>xs.map(x=>`<option value="${x.id}">${x.id} ${title(x)}</option>`).join('')
 function detail(x){
  let k=x.id
@@ -21,6 +21,7 @@ function detail(x){
    return `<p><b>${m}</b>　${v.when}。${v.effect}。${v.cost}。${v.failure}。</p>`
   }).join('')}</details><p>试配　${join(D.index[k])}</p>`
  }
+ if(x.when)return text+`<b>${x.when}</b><p>${x.effect}</p><p>代价　${x.cost}</p><strong>${x.failure}</strong><p>${join(D.patterns.filter(p=>p.methods.includes(k)).map(p=>p.id))}</p>`
  if(x.goal)return text+`<b>${x.goal}</b><p>${x.rule}</p><p>核对　${x.check}</p><strong>${x.failure}</strong><p>替代　${x.fallback}</p>${join(D.index[k])}`
  if(x.en)return text+`<p>${x.en}　${x.method}</p>${x.appearance}<p>复核　${x.test}</p>易混　${join(x.confuse)}`
  if(x.sequence)return text+`<b>${x.relation}</b><p>${x.sequence}</p><strong>${x.caution}</strong><p>${join(x.methods)}</p>`
@@ -50,12 +51,9 @@ function render(){
   return
  }
  if(tab==='研究统计'){$('cards').innerHTML=stats();return}
- const q=$('q').value.replace(/我想|观众|如何|怎样|[ 。，]/g,'').toLowerCase()
- const scored=(group[tab]||list).map(a=>{
-  let s=JSON.stringify(Object.values(a)).toLowerCase()
-  return [a,!q||s.includes(q)?100:[...new Set([...q].slice(1).map((_,i)=>q.slice(i,i+2)))].filter(t=>s.includes(t)).length]
- }).filter(a=>a[1]).sort((a,b)=>b[1]-a[1])
- $('cards').innerHTML=`<small>${scored.length} 条 · 点击标题查看证据和替代方案</small><div class="grid">${scored.map(([a])=>`<article><h3>${idLink(a.id)}</h3>${a.code?(a.en?scaleFrame(a.code):curve(a.code)):''}<p>${a.question||a.rule||a.use||a.definition||a.method||a.sequence}</p><small>${a.goal||a.purpose||a.relation||a.test||a.risk}</small></article>`).join('')}</div>`
+ const scored=rankLibrary(D,group[tab]||list,$('q').value)
+ const stop=scored[0]?.[0].id==='SP-11'&&tab==='全部'&&cameraIntent($('q').value).has('SP-11')
+ $('cards').innerHTML=(stop?'<p><a href="CREATIVE_APPLICATION_TEST.html#5">查看《行李带》C2</a>　先让取景停在弯角，留空等旅客追入。属于试排建议。</p>':'')+`<small>${scored.length} 条 · 点击标题查看证据和替代方案</small><div class="grid">${scored.map(([a])=>`<article><h3>${idLink(a.id)}</h3>${a.code?(a.en?scaleFrame(a.code):curve(a.code)):''}<p>${a.question||a.rule||a.use||a.definition||a.method||a.sequence||a.when}</p><small>${a.goal||a.purpose||a.relation||a.test||a.risk||a.effect}</small></article>`).join('')}</div>`
 }
 function home(){if(location.hash)location.hash='';render()}
 $('tabs').onclick=e=>{if(e.target.tagName==='BUTTON'){tab=e.target.textContent;$('q').value='';home()}}

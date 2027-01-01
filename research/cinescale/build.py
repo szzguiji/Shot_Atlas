@@ -119,4 +119,6 @@ for view,name in [('library','KNOWLEDGE_LIBRARY'),('boards','CREATIVE_APPLICATIO
         subset['camera']=[dict(id=c['id'],title=c['title']) for c in db['camera']]
         subset['sp']={c['id']:c['name'] for c in db['principles']}
     html=read(here/'shell.html').replace('STYLE',read(here/'style.css')).replace('PAYLOAD',dump(subset)).replace('DRAW',read(here/'draw.js')).replace('APP_CODE',read(here/(view+'.js')))
+    if view=='boards':html=html.replace('<script>', '<script>'+read(here/'direction.js')+'\n',1)
+    if view=='library':html=html.replace('<script>', '<script>'+read(root/'knowledge/camera/search.js')+'\n',1)
     (book/(name+'.html')).write_text(html,encoding='utf8')

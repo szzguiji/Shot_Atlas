@@ -1,5 +1,7 @@
 # 按创作目的找运镜
 
+统一页与本地命令共用 search.js 的意图权重。高速和可辨性同时出现时优先考虑前景计速，人物离开和痕迹同时出现时优先考虑方向接力。精确 CP 编号可直接定位。只查运镜返回 CP，联合页还会列出实现路径和景别。词组规则不能可靠处理多重否定或相互冲突的要求。
+
 [无需素材的统一浏览页](../../reports/TASK_003/KNOWLEDGE_LIBRARY.html)按原 CP 编号双向查询景别和运镜。试配条件单独维护在 [scale/links.json](../scale/links.json)，不覆盖本库原片证据。
 
 [打开本地浏览器](../../reports/TASK_002/CAMERA_KNOWLEDGE_LIBRARY.html) · [原创分镜测试](../../reports/TASK_002/CREATIVE_APPLICATION_TEST.html) · [全部结论](../../reports/TASK_002/index.html)

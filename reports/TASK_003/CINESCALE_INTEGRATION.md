@@ -6,6 +6,8 @@
 
 ## 谁进入样本
 
+本轮收尾沿用上次复算的 Savardi、Kovács、Signoroni、Benini 数据摘要及 CC BY 4.0 署名，未改动原始统计。字段计数属于数据事实，跨组趋势属于描述性归纳，CP 和 SQ 的配对由 Shot Atlas 提议。具体停机时间、光路和情绪效果仍需原片或试拍验证。
+
 124 部片单与 123 份文件按年份及导演比对，缺 Tarr 2000 年 Werckmeister Harmonies。五个空表、四个全为 9 的文件不计。主样本再剔除四个时间不连续文件，得到 110 部、725,106 行，含 5,353 个缺失点。其余 719,753 行含 FS 125,463、IS 18,093。剔除清单和具体异常位置保存在 evidence.json。
 
 - I vitelloni 在 3023 秒后归零。The King of Comedy 重复 1203 秒，1408 后跳至 1410。Kundun 从 4079 跳至 4090。The Wolf of Wall Street 重复 5397。

@@ -22,6 +22,8 @@
 
 ## 从创意选择镜头
 
+在统一知识库中可以输入“高速但脸要清楚”“机位别动，让演员走近”或精确编号 CP-03、SQ-14。看《巨鸟》时选 C，再比较 3–9 秒内哪一格先出现幕边、孩子和光源。[来源与统计口径](reports/TASK_003/CINESCALE_INTEGRATION.md)
+
 [景别、节奏与运镜统一入口](reports/TASK_003/index.html) · [离线知识库](reports/TASK_003/KNOWLEDGE_LIBRARY.html) · [13 组分镜比较](reports/TASK_003/CREATIVE_APPLICATION_TEST.html) · [多镜头设计步骤](reports/TASK_003/MULTI_SHOT_DESIGN_METHOD.md)。下载后用浏览器打开，基础知识、证据摘要和原创分镜均已内嵌，无需数据集。Film 仍为 V2.2。
 
 [运镜知识库与研究入口](reports/TASK_002/index.html) · [按创作目的查拍法](reports/TASK_002/CAMERA_KNOWLEDGE_LIBRARY.html) · [12 组原创分镜对照](reports/TASK_002/CREATIVE_APPLICATION_TEST.html)。35 条原则对应具体画面变化、时机和风险。没有本地素材也可查[结构化知识与命令行检索](knowledge/camera/README.md)。

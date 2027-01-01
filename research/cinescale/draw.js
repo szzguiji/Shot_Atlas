@@ -10,7 +10,7 @@ function person(x,y,s=1,pose=0,dir=1,c=mint,angle=0){
   const arms=['M-7 -66L-13 -49L-9 -34M7 -66L13 -46L22 -39','M-6 -65L7 -50L28 -52M7 -65L23 -65L41 -60','M-7 -66L-24 -55L-7 -42M7 -65L23 -57L38 -74','M-7 -66L-24 -78L-18 -96M7 -66L26 -81L39 -96','M-7 -65L-23 -55L-31 -39M7 -66L26 -59L43 -48','M-6 -65L9 -51L29 -42M7 -65L30 -53L46 -42']
   arms.push('M-6 -65L7 -52L27 -52')
   const legs=pose===2||pose===4?'M-5 -38L-14 -14L-39 -20M6 -38L28 -30L38 -3H47':'M-5 -38L-10 -16L-12 0H-5M6 -38L12 -20L15 0H22'
-  return move(x,y,s,line(legs,c,8)+fill('M-7 -72Q0 -76 9 -70L12 -38L-10 -36L-12 -61Z',c)+line('M0 -72V-80',c,8)+dot(1,-84,11,c)+fill('M10 -88L15 -82L9 -81Z',c)+dot(7,-86,1.6,dark)+line(arms[pose],c,6)+line('M-8 -42L10 -44',dark,2),dir,angle)
+  return move(x,y,s,line(legs,c,8)+fill('M-7 -72Q0 -76 9 -70L12 -38L-10 -36L-12 -61Z',c)+line('M0 -72V-80',c,8)+dot(1,-84,11,c)+fill('M10 -88L15 -82L9 -81Z',c)+dot(7,-86,1.6,dark)+(pose===7?'':line(arms[pose],c,6))+line('M-8 -42L10 -44',dark,2),dir,angle)
 }
 function room(){
  return rect(0,0,320,100,sky)+fill('M0 0H320L224 44H96Z','#243942')+rect(96,44,128,56,'#456170')+[-180,-60,60,160,260,380,500].map(x=>line(`M${x} 180L${160+(x-160)*.26} 100`,sky,1)).join('')+line('M0 149H320M0 118H320M0 100H320',sky,1)
