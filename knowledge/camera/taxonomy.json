@@ -1,0 +1,148 @@
+[
+  {
+    "id": "static",
+    "zh": "固定机位",
+    "en": "Static",
+    "method": "机位与取景方向保持",
+    "appearance": "环境锚点稳定，主体可移动",
+    "test": "两处远隔边线相对画框是否固定",
+    "confuse": [
+      "hold",
+      "tracking"
+    ]
+  },
+  {
+    "id": "hold",
+    "zh": "近固定与停留",
+    "en": "Hold",
+    "method": "暂停主动重构图，允许微晃",
+    "appearance": "主体动作继续，环境有微小游移",
+    "test": "看停顿两侧是否为同一组地标",
+    "confuse": [
+      "static",
+      "pan"
+    ]
+  },
+  {
+    "id": "pan",
+    "zh": "水平摇摄",
+    "en": "Pan",
+    "method": "机位附近改变水平取景",
+    "appearance": "背景多向反侧滑动",
+    "test": "检查相隔深度的轮廓是否相对换位",
+    "confuse": [
+      "truck",
+      "arc"
+    ]
+  },
+  {
+    "id": "truck",
+    "zh": "横移",
+    "en": "Truck",
+    "method": "机位向侧面平移",
+    "appearance": "近层和远层可有不同滑速",
+    "test": "找前景扫边及新露出的背面",
+    "confuse": [
+      "pan",
+      "arc"
+    ]
+  },
+  {
+    "id": "tilt",
+    "zh": "俯仰摇摄",
+    "en": "Tilt",
+    "method": "以机位附近为轴改变俯角或仰角",
+    "appearance": "视野上下转动",
+    "test": "看地平线和上下边缘，核对近远重叠",
+    "confuse": [
+      "pedestal"
+    ]
+  },
+  {
+    "id": "pedestal",
+    "zh": "升降",
+    "en": "Pedestal",
+    "method": "机位沿竖直方向变高或变低",
+    "appearance": "平台表面显露或被挡",
+    "test": "比较桌面、后排与栏杆的遮挡顺序",
+    "confuse": [
+      "tilt",
+      "dolly"
+    ]
+  },
+  {
+    "id": "dolly",
+    "zh": "推进与后撤",
+    "en": "Dolly",
+    "method": "机位相对场景前进或退后",
+    "appearance": "尺度和透视可能同时变",
+    "test": "比较不同深度的相对放大率，另查俯拍方位",
+    "confuse": [
+      "zoom",
+      "pedestal"
+    ]
+  },
+  {
+    "id": "zoom",
+    "zh": "变焦",
+    "en": "Zoom",
+    "method": "改变视角大小，可能由数字裁切模拟",
+    "appearance": "近远常共同放大缩小",
+    "test": "检查轮廓比例及遮挡是否保留，无法仅凭放大确认光学焦距",
+    "confuse": [
+      "dolly",
+      "layers"
+    ]
+  },
+  {
+    "id": "roll",
+    "zh": "滚转",
+    "en": "Roll",
+    "method": "围绕视轴转动",
+    "appearance": "画面旋转，地平线倾斜",
+    "test": "核对多条远隔直线的角变，画面与相机旋向要分开",
+    "confuse": [
+      "arc",
+      "layers"
+    ]
+  },
+  {
+    "id": "arc",
+    "zh": "环绕",
+    "en": "Arc",
+    "method": "沿目标周围移动并重定向",
+    "appearance": "目标相对稳定，前后关系换面",
+    "test": "方向须有锚点及目标朝向，排除对象自转",
+    "confuse": [
+      "truck",
+      "pan",
+      "roll"
+    ]
+  },
+  {
+    "id": "tracking",
+    "zh": "主体跟踪",
+    "en": "Tracking",
+    "method": "取景随目标调整，可迎拍、尾随、平行或空中跟随",
+    "appearance": "轮廓在一段时间保留位置或大小",
+    "test": "核对主体身份与背景的相对运动，单次居中不够",
+    "confuse": [
+      "static",
+      "pan",
+      "truck"
+    ]
+  },
+  {
+    "id": "layers",
+    "zh": "分层取景",
+    "en": "Layered motion",
+    "method": "图形或合成层分别改变位置与比例",
+    "appearance": "固定界面与移动内容共存",
+    "test": "分查界面角点、背景与图标，看哪层先动",
+    "confuse": [
+      "zoom",
+      "roll",
+      "static"
+    ]
+  }
+]

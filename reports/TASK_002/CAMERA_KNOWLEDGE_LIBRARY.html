@@ -1,0 +1,27 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>运镜设计库 · Shot Atlas</title><link rel="stylesheet" href="../TASK_001/atlas.css">
+<style>
+#tools{margin:22px 0}#tools .row{margin:9px 0}select{flex:1;min-width:130px}
+#listing a{color:inherit}#listing img,#compare img{width:100%;height:178px;object-fit:contain;background:#090c10}
+.pad{padding:16px}.split{display:grid;grid-template-columns:1.2fr 1fr;gap:24px}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:16px 0}
+.strip img{width:100%;height:clamp(100px,11vw,190px);object-fit:contain;background:black}
+#gif{width:100%;height:min(47vh,470px);background:black;object-fit:contain}
+#curve{background:#0b0d11;width:100%;display:block}details{margin:14px 0}summary{cursor:pointer;color:var(--mint)}
+h1{font-size:clamp(26px,3vw,44px)}#view{overflow-wrap:anywhere}
+#view h2{margin:16px 0 6px}#view nav{margin:15px 0}#phases p{border-bottom:1px solid var(--line);padding:6px 0}
+#compare{display:grid;grid-template-columns:1fr 1fr;gap:12px}#compare:empty{display:none}
+@media(max-width:830px){.split,#compare{grid-template-columns:1fr}.strip{font-size:13px}.strip img{height:110px}dl{grid-template-columns:5em 1fr}}
+</style>
+<header><b>SHOT ATLAS / MOTION</b><nav><a href="index.html">研究首页</a><a href="CREATIVE_APPLICATION_TEST.html">分镜实验</a><a href="../TASK_001/CAMERABENCH_REVIEW.html">全库复核 ↗</a></nav></header>
+<main id="home">
+<h1>下一拍，要让观众看见什么？</h1>
+<p class="muted">从目的选手法，回到画面核对成立条件。片中可见的变化与新分镜建议分栏展示。</p>
+<div id="tools"><div class="row"><input id="q" type="search" placeholder="输入想达到的效果、手法或原始 ID" aria-label="创作目的"><button id="clear">重置</button><button id="export">导出筛选 JSON</button></div>
+<div id="facets" class="row"></div>
+<div class="row" id="samples"></div>
+<details><summary>查词典、易混手法与所有组合</summary><div class="row" id="terms"></div><div id="gloss"></div></details>
+<details><summary>查全部 73 份画面笔记，含反例和未入选样本</summary><select id="raw" aria-label="证据编号"></select><button id="go">查看证据</button></details></div>
+<div id="results" class="row"></div><div class="grid" id="listing">正在读取本地索引。若未生成，请按 research/camerabench/README.md 运行 publish.py。</div></main>
+<section id="view" hidden></section>
+<script src="../../outputs/TASK_002/library.js"></script><script src="../../knowledge/camera/search.js"></script><script src="library.js"></script></html>

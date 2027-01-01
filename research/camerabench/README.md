@@ -1,4 +1,25 @@
-# CameraBench · TASK_001 本地运行
+# CameraBench · 本地研究与复现
+
+## TASK_002 复看与知识库
+
+已在本机生成[统一入口](../../reports/TASK_002/index.html)。直接双击即可。页面复用 TASK_001 的样式、原始 GIF 和轨迹详情。逐帧联动仍通过下方 StartReview.cmd 打开全量复核页，在其中搜索原始 ID。独立知识库的三帧按 GIF 帧号提取，速度图标出选帧，原生 GIF 自行循环。
+
+已有完整 TASK_001 缓存时只运行以下步骤。全新环境先按后文生成全量缓存。采用 Windows PowerShell、研究 Python 环境和 Node 24。最后一步依赖下方本地 jsdom 测试包。
+
+~~~powershell
+$env:PYTHONUTF8='1'
+$py='.venv/Scripts/python.exe'
+& $py research/camerabench/mine.py
+& $py research/camerabench/inspect_frames.py
+& $py research/camerabench/bursts.py
+& $py research/camerabench/publish.py
+node research/camerabench/apply.cjs
+node research/camerabench/check_library.cjs
+~~~
+
+mine.py 只读已有 catalog、v22、predictions，重建聚类和事件表。inspect_frames.py、bursts.py 从原 GIF 取样。review_ids.json 锁定人工观察的原始 ID，editorial.py 保存实际复看笔记。publish.py 校验样本与时间，写出 evidence、index、旧卡审查、缩略图和离线数据。基础词典、组合、原则、研究解读和 HTML 界面手工维护。applications.txt 按行保存原创问题、预选原则、调度和图示，apply.cjs 生成 A/B 页面与检索回归。换数据需重新观察和登记 ID，不能自动沿用旧判断。只更新设计问题时无需解码。
+
+## TASK_001 全量基线
 
 当前工作区已生成全量结果。双击 [StartReview.cmd](../../reports/TASK_001/StartReview.cmd)，保持控制台开启，用新版 Chrome 或 Edge 按原 GIF 帧同步拖动。服务器只绑定 127.0.0.1，端口自动选择，仅允许清单内资源，Ctrl+C 退出。[index.html](../../reports/TASK_001/index.html) 可直接打开，受 file 协议限制，原生 GIF 独立循环，逐帧控制只影响图表。电影拖入 [Film](../../film/Start.cmd)。
 
