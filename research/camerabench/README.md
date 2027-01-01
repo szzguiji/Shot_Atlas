@@ -29,11 +29,9 @@ split.json 固定来源分组，evaluate.py dev 写入摘要，val 要求摘要�
 
 ~~~powershell
 & $py film/tests_camera.py
-& $py film/tests_v2.py
-& $py film/tests_v22.py
+& $py film/tests_screening.py
 & $py film/smoke.py
 & $py film/film.py datasets/CameraBench_data/videos_gif/ash8vDNcJBs.2.0.gif -o outputs/TASK_001/film_demo
-& $py film/film.py datasets/CameraBench_data/videos_gif/ash8vDNcJBs.2.0.gif --legacy -o outputs/TASK_001/legacy_demo
 & $py research/camerabench/verify.py
 pnpm --dir outputs/TASK_001 add jsdom@31.3.0 --ignore-scripts
 node research/camerabench/check_ui.cjs

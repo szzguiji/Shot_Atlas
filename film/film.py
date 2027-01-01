@@ -194,9 +194,15 @@ def subtitles(src, streams, tmp, side, track):
     return sorted(rows), label
 
 
-def analyze_camera(src, pts, raw, aspect, shots, extra):
+def analyze_camera(src, pts, raw, aspect, shots, extra, rules=False):
     import optics
     import trajectory
+    trained={}
+    if not rules:
+        try:
+            trained=trajectory.models()
+        except (ImportError, OSError, ValueError, AttributeError, EOFError) as exc:
+            print(f'本地分类器不可用，改用规则。{exc}',flush=True)
     data=optics.extract(src,pts,raw,binary('ffmpeg'),aspect)
     starts=[r[0] for r in data['rows']]
     results=[]
@@ -204,7 +210,7 @@ def analyze_camera(src, pts, raw, aspect, shots, extra):
         left=bisect.bisect_left(starts,lo)
         right=bisect.bisect_left(starts,hi-1)
         rows=data['rows'][left:right]
-        result=trajectory.classify(rows)
+        result=trajectory.classify(rows,trained)
         result.update(shot=shot,first=left,stop=right)
         results.append(result)
         if result['axes']:
@@ -212,7 +218,7 @@ def analyze_camera(src, pts, raw, aspect, shots, extra):
             peak=max(candidates,key=lambda p:p.get('speed',0)*(p['end']-p['start']))
             for t in [a,peak['start'],peak['end'],pts[hi-1]]:
                 extra.setdefault(bisect.bisect_left(pts,t),set()).add('trajectory')
-    data.update(shots=results,trained=bool(trajectory.models()))
+    data.update(shots=results,trained=bool(trained))
     return data
 
 
@@ -244,11 +250,10 @@ def prepare(src, out, tmp, args):
         for t in (start, (start+stop)/2, stop):
             extra.setdefault(bisect.bisect_left(pts,t),set()).add('camera')
     analysis=None
-    if not args.legacy:
-        try:
-            analysis=analyze_camera(src,pts,raw,vid['width']/vid['height'],shots,extra)
-        except ImportError as exc:
-            print(f'V2.2 依赖未安装，保留 V2.1 输出。{exc}',flush=True)
+    try:
+        analysis=analyze_camera(src,pts,raw,vid['width']/vid['height'],shots,extra,args.rules)
+    except ImportError as exc:
+        print(f'缺少图像依赖，仅输出基础轨迹。{exc}',flush=True)
     picks = screening.enrich(base,shots,extra)
     print(f'原始变化 {len(raw)-1}，疑似边界 {len(cuts)-1}，瞬变 {len(spikes)}，高变化秒格 {sum(r[-1] for r in profile)}', flush=True)
     print(f'2/4 提取 {len(picks)} 张代表帧，含长段补采', flush=True)
@@ -260,7 +265,8 @@ def prepare(src, out, tmp, args):
     db = levels(src, tmp, args.audio) if audio else []
     captions, label = subtitles(src, subs, tmp, args.srt, args.sub)
     stats = [[s, motion.get(s), db[s] if s < len(db) else None, *profile[s]] for s in range(math.ceil(end))]
-    meta = dict(version='2.2' if analysis else '2.1', camera_segments=len(seg), mode=args.mode, raw_changes=len(raw)-1, transients=len(spikes),
+    meta = dict(version='2.2', camera_mode=('local' if analysis['trained'] else 'rules') if analysis else 'basic',
+                camera_segments=len(seg), mode=args.mode, raw_changes=len(raw)-1, transients=len(spikes),
                 active_seconds=sum(row[-1] for row in profile), name=src.name, width=vid['width'], height=vid['height'],
                 avg_fps=vid.get('avg_frame_rate'), duration=end, decoded=len(pts),
                 threshold=args.threshold, gap=args.gap, subtitles=label,
@@ -351,7 +357,7 @@ def main():
     p.add_argument('--threshold', type=float, default=8)
     p.add_argument('--gap', type=float, default=5)
     p.add_argument('--audio', type=int, default=0)
-    p.add_argument('--legacy', action='store_true', help='仅运行 V2.1')
+    p.add_argument('--rules',action='store_true',help='不加载分类器，使用本地几何规则')
     sub = p.add_mutually_exclusive_group()
     sub.add_argument('--srt', type=Path)
     sub.add_argument('--sub', type=int)
@@ -383,7 +389,7 @@ def main():
         p.error('阈值取 (0,100]，补采间隔取 0.1 至 3600 秒')
     if args.srt:
         args.srt = args.srt.resolve(strict=True)
-    out = (args.out or src.with_name(src.stem + ('_AtlasV2_1' if args.legacy else '_AtlasV2_2'))).resolve()
+    out = (args.out or src.with_name(src.stem + '_AtlasV2_2')).resolve()
     if args.ranges:
         request = json.loads(args.ranges.read_text(encoding='utf-8-sig'))
         args.clip = request['ranges']
