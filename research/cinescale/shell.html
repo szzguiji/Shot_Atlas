@@ -1,0 +1,8 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Shot Atlas · 景别与调度</title>
+<style>STYLE</style><header><b>SHOT ATLAS　 /　 03</b><nav><a href="index.html">研究首页</a><a href="KNOWLEDGE_LIBRARY.html">统一知识库</a><a href="CREATIVE_APPLICATION_TEST.html">分镜对照</a><button id="export">导出 JSON ↓</button></nav></header><main id="root"></main><footer>CineScale V1 · Savardi 等 · CC BY 4.0　/　Shot Atlas 原创推演　/　图示比例仅供试排</footer>
+<script>const D=PAYLOAD;
+const $=s=>document.getElementById(s), root=$('root'), tax=Object.fromEntries(D.taxonomy.map(x=>[x.code,x])), cp=Object.fromEntries(D.camera.map(c=>[c.id,c]))
+$('export').onclick=()=>{const a=document.createElement('a');a.download='shot-atlas.json';a.href=URL.createObjectURL(new Blob([JSON.stringify(D,null,2)],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+DRAW
+APP_CODE
+</script></html>

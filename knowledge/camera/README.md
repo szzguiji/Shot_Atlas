@@ -1,5 +1,7 @@
 # 按创作目的找运镜
 
+[无需素材的统一浏览页](../../reports/TASK_003/KNOWLEDGE_LIBRARY.html)按原 CP 编号双向查询景别和运镜。试配条件单独维护在 [scale/links.json](../scale/links.json)，不覆盖本库原片证据。
+
 [打开本地浏览器](../../reports/TASK_002/CAMERA_KNOWLEDGE_LIBRARY.html) · [原创分镜测试](../../reports/TASK_002/CREATIVE_APPLICATION_TEST.html) · [全部结论](../../reports/TASK_002/index.html)
 
 先写一句希望观众何时知道什么。例如搜索“危险正在接近”，看 CP-14 能否让人和身后威胁同时可读。若威胁在画外而光源单一，比较 CP-25 的影子预告。选一个最容易被遮掉的参照，试提前一拍停和晚一拍停。若关键关系已经清楚，保留固定取景。

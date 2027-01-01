@@ -1,0 +1,842 @@
+{
+  "source": "CineScale V1 · 10.17632/th46h4vdwd.1 · CC BY 4.0",
+  "sha256": "d76becd87c30a75b18d700f929c2b51ffd9812db055848c35ca1a9ac0f07b9a5",
+  "excluded": {
+    "empty": [
+      "1957_antonioni_-_il_grido",
+      "1950_bergman_-_till_gladje",
+      "1969_bergman_-_en_passion",
+      "1973_bergman_-_scener_ur_ett_aktenskap",
+      "1964_godard_-_une_femme_mariee"
+    ],
+    "na": [
+      "1982_antonioni_-_identificazione_di_una_donna",
+      "1954_bergman_-_en_lektion_i_karlek",
+      "1985_tarr_-_oszi_almanach",
+      "1988_tarr_-_karhozat"
+    ],
+    "flags": [
+      [
+        "1953_fellini_-_i_vitelloni",
+        6466,
+        [
+          [
+            3023,
+            3023,
+            0
+          ]
+        ]
+      ],
+      [
+        "1983_scorsese_-_the_king_of_comedy",
+        6540,
+        [
+          [
+            1203,
+            1203,
+            1203
+          ],
+          [
+            1409,
+            1408,
+            1410
+          ]
+        ]
+      ],
+      [
+        "1997_scorsese_-_kundun",
+        8036,
+        [
+          [
+            4079,
+            4079,
+            4090
+          ]
+        ]
+      ],
+      [
+        "2013_scorsese_-_the_wolf_of_wall_street",
+        10794,
+        [
+          [
+            5397,
+            5397,
+            5397
+          ]
+        ]
+      ]
+    ]
+  },
+  "codes": {
+    "643": {
+      "scope": "主窗口中该确切序列",
+      "count": 181,
+      "film": "1950_antonioni_-_cronaca_di_un_amore",
+      "start": 3093,
+      "samples": [
+        5,
+        5,
+        2
+      ]
+    },
+    "246": {
+      "scope": "主窗口中该确切序列",
+      "count": 19,
+      "film": "1970_antonioni_-_zabriskie_point",
+      "start": 1534,
+      "samples": [
+        3,
+        2,
+        2
+      ]
+    },
+    "6543": {
+      "scope": "主窗口中该确切序列",
+      "count": 251,
+      "film": "1950_antonioni_-_cronaca_di_un_amore",
+      "start": 1132,
+      "samples": [
+        4,
+        31,
+        6,
+        16
+      ]
+    },
+    "632": {
+      "scope": "主窗口中该确切序列",
+      "count": 146,
+      "film": "1950_antonioni_-_cronaca_di_un_amore",
+      "start": 5168,
+      "samples": [
+        14,
+        5,
+        8
+      ]
+    },
+    "434": {
+      "scope": "主窗口中该确切序列",
+      "count": 1563,
+      "film": "1950_antonioni_-_cronaca_di_un_amore",
+      "start": 900,
+      "samples": [
+        14,
+        3,
+        2
+      ]
+    },
+    "3434": {
+      "scope": "主窗口中该确切序列",
+      "count": 761,
+      "film": "1950_antonioni_-_cronaca_di_un_amore",
+      "start": 2842,
+      "samples": [
+        2,
+        16,
+        9,
+        2
+      ]
+    },
+    "32323": {
+      "scope": "主窗口中该确切序列",
+      "count": 736,
+      "film": "1960_antonioni_-_lavventura",
+      "start": 1099,
+      "samples": [
+        63,
+        10,
+        8,
+        2,
+        73
+      ]
+    },
+    "34643": {
+      "scope": "主窗口中该确切序列",
+      "count": 10,
+      "film": "1955_bergman_-_sommarnattens_leende",
+      "start": 4161,
+      "samples": [
+        25,
+        4,
+        4,
+        13,
+        59
+      ]
+    },
+    "54345": {
+      "scope": "主窗口中该确切序列",
+      "count": 189,
+      "film": "1950_antonioni_-_cronaca_di_un_amore",
+      "start": 866,
+      "samples": [
+        34,
+        14,
+        3,
+        2,
+        5
+      ]
+    },
+    "64345": {
+      "scope": "主窗口中该确切序列",
+      "count": 11,
+      "film": "1960_antonioni_-_lavventura",
+      "start": 4120,
+      "samples": [
+        10,
+        11,
+        113,
+        4,
+        5
+      ]
+    },
+    "636": {
+      "scope": "主窗口中该确切序列",
+      "count": 342,
+      "film": "1950_antonioni_-_cronaca_di_un_amore",
+      "start": 780,
+      "samples": [
+        29,
+        11,
+        15
+      ]
+    },
+    "363": {
+      "scope": "主窗口中该确切序列",
+      "count": 526,
+      "film": "1950_antonioni_-_cronaca_di_un_amore",
+      "start": 2742,
+      "samples": [
+        2,
+        1,
+        4
+      ]
+    },
+    "642": {
+      "scope": "主窗口中该确切序列",
+      "count": 10,
+      "film": "1957_bergman_-_smultronstallet",
+      "start": 4017,
+      "samples": [
+        12,
+        1,
+        4
+      ]
+    },
+    "3456": {
+      "scope": "主窗口中该确切序列",
+      "count": 212,
+      "film": "1950_antonioni_-_cronaca_di_un_amore",
+      "start": 771,
+      "samples": [
+        1,
+        1,
+        7,
+        29
+      ]
+    },
+    "484": {
+      "scope": "特殊标签独立扫描，不进主统计",
+      "count": 20,
+      "film": "1953_bergman_-_sommaren_med_monika",
+      "start": 3623,
+      "samples": [
+        3,
+        1,
+        1
+      ]
+    },
+    "44": {
+      "scope": "同档压缩后无法识别，参见自主案例 002 的投影分离假设"
+    },
+    "5434": {
+      "scope": "主窗口中该确切序列",
+      "count": 473,
+      "film": "1950_antonioni_-_cronaca_di_un_amore",
+      "start": 866,
+      "samples": [
+        34,
+        14,
+        3,
+        2
+      ]
+    },
+    "604": {
+      "scope": "特殊标签独立扫描，不进主统计",
+      "count": 118,
+      "film": "1950_antonioni_-_cronaca_di_un_amore",
+      "start": 820,
+      "samples": [
+        15,
+        24,
+        7
+      ]
+    }
+  },
+  "directors": {
+    "Antonioni": [
+      11,
+      7.0,
+      66.29,
+      9.47,
+      40.48,
+      15.43
+    ],
+    "Bergman": [
+      28,
+      6.5,
+      68.94,
+      14.03,
+      47.01,
+      25.92
+    ],
+    "Fellini": [
+      17,
+      5,
+      60.51,
+      19.28,
+      44.75,
+      25.68
+    ],
+    "Godard": [
+      27,
+      10,
+      61.82,
+      18.39,
+      43.14,
+      19.7
+    ],
+    "Scorsese": [
+      20,
+      4.5,
+      58.86,
+      14.52,
+      46.66,
+      24.46
+    ],
+    "Tarr": [
+      7,
+      10.0,
+      89.83,
+      5.08,
+      47.97,
+      29.13
+    ]
+  },
+  "summary": [
+    {
+      "n": "3",
+      "pattern": "双档交替",
+      "windows": "30059",
+      "matches": "13443",
+      "percent": "44.722",
+      "baseline_pct": "37.726",
+      "films_with_match": "110",
+      "films_above": "96"
+    },
+    {
+      "n": "3",
+      "pattern": "反复换向",
+      "windows": "30059",
+      "matches": "22169",
+      "percent": "73.752",
+      "baseline_pct": "70.766",
+      "films_with_match": "110",
+      "films_above": "86"
+    },
+    {
+      "n": "3",
+      "pattern": "含大跨度",
+      "windows": "30059",
+      "matches": "6992",
+      "percent": "23.261",
+      "baseline_pct": "25.069",
+      "films_with_match": "110",
+      "films_above": "13"
+    },
+    {
+      "n": "3",
+      "pattern": "大跨后回原级",
+      "windows": "30059",
+      "matches": "1481",
+      "percent": "4.927",
+      "baseline_pct": "3.145",
+      "films_with_match": "99",
+      "films_above": "92"
+    },
+    {
+      "n": "3",
+      "pattern": "连续收紧",
+      "windows": "30059",
+      "matches": "4265",
+      "percent": "14.189",
+      "baseline_pct": "15.681",
+      "films_with_match": "110",
+      "films_above": "24"
+    },
+    {
+      "n": "3",
+      "pattern": "连续放宽",
+      "windows": "30059",
+      "matches": "3625",
+      "percent": "12.06",
+      "baseline_pct": "13.552",
+      "films_with_match": "110",
+      "films_above": "24"
+    },
+    {
+      "n": "3",
+      "pattern": "镜像",
+      "windows": "30059",
+      "matches": "13443",
+      "percent": "44.722",
+      "baseline_pct": "37.726",
+      "films_with_match": "110",
+      "films_above": "96"
+    },
+    {
+      "n": "3",
+      "pattern": "首尾同级",
+      "windows": "30059",
+      "matches": "13443",
+      "percent": "44.722",
+      "baseline_pct": "37.726",
+      "films_with_match": "110",
+      "films_above": "96"
+    },
+    {
+      "n": "4",
+      "pattern": "双档交替",
+      "windows": "25137",
+      "matches": "5892",
+      "percent": "23.44",
+      "baseline_pct": "18.355",
+      "films_with_match": "110",
+      "films_above": "95"
+    },
+    {
+      "n": "4",
+      "pattern": "反复换向",
+      "windows": "25137",
+      "matches": "13219",
+      "percent": "52.588",
+      "baseline_pct": "49.69",
+      "films_with_match": "110",
+      "films_above": "84"
+    },
+    {
+      "n": "4",
+      "pattern": "含大跨度",
+      "windows": "25137",
+      "matches": "7836",
+      "percent": "31.173",
+      "baseline_pct": "32.91",
+      "films_with_match": "110",
+      "films_above": "15"
+    },
+    {
+      "n": "4",
+      "pattern": "连续收紧",
+      "windows": "25137",
+      "matches": "675",
+      "percent": "2.685",
+      "baseline_pct": "3.092",
+      "films_with_match": "101",
+      "films_above": "34"
+    },
+    {
+      "n": "4",
+      "pattern": "连续放宽",
+      "windows": "25137",
+      "matches": "535",
+      "percent": "2.128",
+      "baseline_pct": "2.092",
+      "films_with_match": "100",
+      "films_above": "53"
+    },
+    {
+      "n": "4",
+      "pattern": "首尾同级",
+      "windows": "25137",
+      "matches": "3748",
+      "percent": "14.91",
+      "baseline_pct": "14.323",
+      "films_with_match": "110",
+      "films_above": "67"
+    },
+    {
+      "n": "5",
+      "pattern": "单次折返",
+      "windows": "21402",
+      "matches": "1731",
+      "percent": "8.088",
+      "baseline_pct": "8.482",
+      "films_with_match": "109",
+      "films_above": "41"
+    },
+    {
+      "n": "5",
+      "pattern": "双档交替",
+      "windows": "21402",
+      "matches": "3193",
+      "percent": "14.919",
+      "baseline_pct": "11.29",
+      "films_with_match": "107",
+      "films_above": "96"
+    },
+    {
+      "n": "5",
+      "pattern": "反复换向",
+      "windows": "21402",
+      "matches": "8579",
+      "percent": "40.085",
+      "baseline_pct": "37.647",
+      "films_with_match": "110",
+      "films_above": "82"
+    },
+    {
+      "n": "5",
+      "pattern": "含大跨度",
+      "windows": "21402",
+      "matches": "8086",
+      "percent": "37.782",
+      "baseline_pct": "39.61",
+      "films_with_match": "109",
+      "films_above": "15"
+    },
+    {
+      "n": "5",
+      "pattern": "连续收紧",
+      "windows": "21402",
+      "matches": "74",
+      "percent": "0.346",
+      "baseline_pct": "0.405",
+      "films_with_match": "43",
+      "films_above": "28"
+    },
+    {
+      "n": "5",
+      "pattern": "连续放宽",
+      "windows": "21402",
+      "matches": "53",
+      "percent": "0.248",
+      "baseline_pct": "0.223",
+      "films_with_match": "32",
+      "films_above": "27"
+    },
+    {
+      "n": "5",
+      "pattern": "逐层折返",
+      "windows": "21402",
+      "matches": "894",
+      "percent": "4.177",
+      "baseline_pct": "3.745",
+      "films_with_match": "107",
+      "films_above": "66"
+    },
+    {
+      "n": "5",
+      "pattern": "镜像",
+      "windows": "21402",
+      "matches": "4620",
+      "percent": "21.587",
+      "baseline_pct": "17.629",
+      "films_with_match": "110",
+      "films_above": "99"
+    },
+    {
+      "n": "5",
+      "pattern": "首尾同级",
+      "windows": "21402",
+      "matches": "7557",
+      "percent": "35.31",
+      "baseline_pct": "30.399",
+      "films_with_match": "110",
+      "films_above": "98"
+    },
+    {
+      "n": "6",
+      "pattern": "双档交替",
+      "windows": "18449",
+      "matches": "1820",
+      "percent": "9.865",
+      "baseline_pct": "7.35",
+      "films_with_match": "102",
+      "films_above": "84"
+    },
+    {
+      "n": "6",
+      "pattern": "反复换向",
+      "windows": "18449",
+      "matches": "5636",
+      "percent": "30.549",
+      "baseline_pct": "28.25",
+      "films_with_match": "108",
+      "films_above": "83"
+    },
+    {
+      "n": "6",
+      "pattern": "含大跨度",
+      "windows": "18449",
+      "matches": "8059",
+      "percent": "43.683",
+      "baseline_pct": "45.463",
+      "films_with_match": "109",
+      "films_above": "16"
+    },
+    {
+      "n": "6",
+      "pattern": "连续收紧",
+      "windows": "18449",
+      "matches": "2",
+      "percent": "0.011",
+      "baseline_pct": "0.032",
+      "films_with_match": "2",
+      "films_above": "2"
+    },
+    {
+      "n": "6",
+      "pattern": "连续放宽",
+      "windows": "18449",
+      "matches": "2",
+      "percent": "0.011",
+      "baseline_pct": "0.013",
+      "films_with_match": "2",
+      "films_above": "2"
+    },
+    {
+      "n": "6",
+      "pattern": "首尾同级",
+      "windows": "18449",
+      "matches": "3410",
+      "percent": "18.483",
+      "baseline_pct": "18.294",
+      "films_with_match": "110",
+      "films_above": "52"
+    },
+    {
+      "n": "7",
+      "pattern": "双档交替",
+      "windows": "16048",
+      "matches": "1157",
+      "percent": "7.21",
+      "baseline_pct": "5.341",
+      "films_with_match": "93",
+      "films_above": "79"
+    },
+    {
+      "n": "7",
+      "pattern": "反复换向",
+      "windows": "16048",
+      "matches": "3863",
+      "percent": "24.072",
+      "baseline_pct": "22.183",
+      "films_with_match": "105",
+      "films_above": "79"
+    },
+    {
+      "n": "7",
+      "pattern": "含大跨度",
+      "windows": "16048",
+      "matches": "7858",
+      "percent": "48.966",
+      "baseline_pct": "50.567",
+      "films_with_match": "106",
+      "films_above": "16"
+    },
+    {
+      "n": "7",
+      "pattern": "连续收紧",
+      "windows": "16048",
+      "matches": "0",
+      "percent": "0.0",
+      "baseline_pct": "0.0",
+      "films_with_match": "0",
+      "films_above": "0"
+    },
+    {
+      "n": "7",
+      "pattern": "镜像",
+      "windows": "16048",
+      "matches": "1799",
+      "percent": "11.21",
+      "baseline_pct": "9.032",
+      "films_with_match": "106",
+      "films_above": "89"
+    },
+    {
+      "n": "7",
+      "pattern": "首尾同级",
+      "windows": "16048",
+      "matches": "5000",
+      "percent": "31.157",
+      "baseline_pct": "27.866",
+      "films_with_match": "108",
+      "films_above": "87"
+    },
+    {
+      "n": "8",
+      "pattern": "双档交替",
+      "windows": "14056",
+      "matches": "782",
+      "percent": "5.563",
+      "baseline_pct": "4.008",
+      "films_with_match": "77",
+      "films_above": "70"
+    },
+    {
+      "n": "8",
+      "pattern": "反复换向",
+      "windows": "14056",
+      "matches": "2645",
+      "percent": "18.818",
+      "baseline_pct": "17.196",
+      "films_with_match": "97",
+      "films_above": "73"
+    },
+    {
+      "n": "8",
+      "pattern": "含大跨度",
+      "windows": "14056",
+      "matches": "7502",
+      "percent": "53.372",
+      "baseline_pct": "54.861",
+      "films_with_match": "105",
+      "films_above": "19"
+    },
+    {
+      "n": "8",
+      "pattern": "首尾同级",
+      "windows": "14056",
+      "matches": "2963",
+      "percent": "21.08",
+      "baseline_pct": "20.256",
+      "films_with_match": "106",
+      "films_above": "61"
+    }
+  ],
+  "timing": [
+    {
+      "pattern": "ABC",
+      "count": "16616",
+      "first_med": "5.0",
+      "middle_med": "5.0",
+      "last_med": "5.0",
+      "shorter": "4326",
+      "both_equal": "284",
+      "longer": "5183"
+    },
+    {
+      "pattern": "ABA",
+      "count": "13443",
+      "first_med": "6",
+      "middle_med": "5",
+      "last_med": "6",
+      "shorter": "4110",
+      "both_equal": "232",
+      "longer": "3962"
+    },
+    {
+      "pattern": "far",
+      "count": "6920",
+      "first_med": "6.0",
+      "middle_med": "5.0",
+      "last_med": "6.0",
+      "shorter": "2102",
+      "both_equal": "109",
+      "longer": "1963"
+    },
+    {
+      "pattern": "near",
+      "count": "6523",
+      "first_med": "6",
+      "middle_med": "5",
+      "last_med": "6",
+      "shorter": "2008",
+      "both_equal": "123",
+      "longer": "1999"
+    },
+    {
+      "pattern": "323",
+      "count": "2107",
+      "first_med": "7",
+      "middle_med": "4",
+      "last_med": "7",
+      "shorter": "834",
+      "both_equal": "33",
+      "longer": "440"
+    },
+    {
+      "pattern": "343",
+      "count": "1801",
+      "first_med": "7",
+      "middle_med": "5",
+      "last_med": "7",
+      "shorter": "688",
+      "both_equal": "21",
+      "longer": "319"
+    },
+    {
+      "pattern": "434",
+      "count": "1563",
+      "first_med": "4",
+      "middle_med": "6",
+      "last_med": "4",
+      "shorter": "305",
+      "both_equal": "33",
+      "longer": "685"
+    },
+    {
+      "pattern": "232",
+      "count": "1450",
+      "first_med": "5.0",
+      "middle_med": "7.0",
+      "last_med": "5.0",
+      "shorter": "336",
+      "both_equal": "23",
+      "longer": "571"
+    }
+  ],
+  "robust": [
+    {
+      "n": "3",
+      "chains": "7551",
+      "ge2_windows": "22367",
+      "ge2_alt": "10362",
+      "ge2_pct": "46.33"
+    },
+    {
+      "n": "4",
+      "chains": "2699",
+      "ge2_windows": "17267",
+      "ge2_alt": "4240",
+      "ge2_pct": "24.56"
+    },
+    {
+      "n": "5",
+      "chains": "1373",
+      "ge2_windows": "13623",
+      "ge2_alt": "2162",
+      "ge2_pct": "15.87"
+    },
+    {
+      "n": "6",
+      "chains": "663",
+      "ge2_windows": "10948",
+      "ge2_alt": "1168",
+      "ge2_pct": "10.67"
+    },
+    {
+      "n": "7",
+      "chains": "375",
+      "ge2_windows": "8896",
+      "ge2_alt": "699",
+      "ge2_pct": "7.86"
+    },
+    {
+      "n": "8",
+      "chains": "223",
+      "ge2_windows": "7291",
+      "ge2_alt": "447",
+      "ge2_pct": "6.13"
+    }
+  ]
+}

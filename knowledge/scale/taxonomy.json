@@ -1,0 +1,163 @@
+[
+  {
+    "id": "ECU",
+    "code": "1",
+    "zh": "大特写",
+    "en": "Extreme Close-Up",
+    "definition": "局部越过画边，仅留眼、指尖等细节",
+    "purpose": "判定触点",
+    "information": "接缝是否闭合",
+    "acting": "动作终点须准确，停住指尖",
+    "space": "抹去大部分方位",
+    "next": [
+      "CU",
+      "IS"
+    ],
+    "confusion": "局部大小与插入功能不同",
+    "risk": "无法认出谁的手",
+    "alternative": "带袖口的 CU"
+  },
+  {
+    "id": "CU",
+    "code": "2",
+    "zh": "特写",
+    "en": "Close-Up",
+    "definition": "脸或单件物体占据主要区域",
+    "purpose": "读出反应",
+    "information": "嘴角和眼神先后",
+    "acting": "限制无意晃动",
+    "space": "视线代替场地",
+    "next": [
+      "ECU",
+      "MCU"
+    ],
+    "confusion": "脸大可能源于前倾",
+    "risk": "表情过早泄露",
+    "alternative": "保留肩部的 MCU"
+  },
+  {
+    "id": "MCU",
+    "code": "3",
+    "zh": "中近景",
+    "en": "Medium Close-Up",
+    "definition": "胸线以上，脸和肩线同读",
+    "purpose": "识别迟疑",
+    "information": "转肩和转眼是否同步",
+    "acting": "让呼吸和手势进上半身",
+    "space": "保留少量肩外余地",
+    "next": [
+      "CU",
+      "MS"
+    ],
+    "confusion": "肩后有人不必自动归 FS",
+    "risk": "手低于画底",
+    "alternative": "退至 MS 看手"
+  },
+  {
+    "id": "MS",
+    "code": "4",
+    "zh": "中景",
+    "en": "Medium Shot",
+    "definition": "腰部附近以上，手势有空间",
+    "purpose": "交接物件",
+    "information": "手从谁移向谁",
+    "acting": "把交接放在躯干侧面",
+    "space": "能比两人的横向关系",
+    "next": [
+      "MCU",
+      "MLS"
+    ],
+    "confusion": "坐姿按躯干参照",
+    "risk": "脚步因果消失",
+    "alternative": "MLS 保留重心"
+  },
+  {
+    "id": "MLS",
+    "code": "5",
+    "zh": "中全景",
+    "en": "Medium Long Shot",
+    "definition": "膝部附近以上，身体姿态清楚",
+    "purpose": "读进退",
+    "information": "肩胯与迈步准备",
+    "acting": "先移重心再跨步",
+    "space": "人和门框可比较",
+    "next": [
+      "MS",
+      "LS"
+    ],
+    "confusion": "截脚不一定属于中景",
+    "risk": "落脚点不可见",
+    "alternative": "LS 留地面"
+  },
+  {
+    "id": "LS",
+    "code": "6",
+    "zh": "全景",
+    "en": "Long Shot",
+    "definition": "全身与活动范围同框",
+    "purpose": "说明谁能到哪里",
+    "information": "距离与路线",
+    "acting": "轮廓要有间隙",
+    "space": "能看出出入口与相对位置",
+    "next": [
+      "MLS",
+      "ELS"
+    ],
+    "confusion": "人物完整仍可能只占极小部分",
+    "risk": "小动作消失",
+    "alternative": "分区 MS 补证"
+  },
+  {
+    "id": "ELS",
+    "code": "7",
+    "zh": "大远景",
+    "en": "Extreme Long Shot",
+    "definition": "环境占主导，人缩成尺度标记",
+    "purpose": "建立地理尺度",
+    "information": "两地阻隔与路径",
+    "acting": "以朝向、停走代替微表情",
+    "space": "空间最完整，身份最弱",
+    "next": [
+      "LS"
+    ],
+    "confusion": "广角近拍不等于大远景",
+    "risk": "找不到主角",
+    "alternative": "先交代颜色再退至远处"
+  },
+  {
+    "id": "FS",
+    "code": "0",
+    "zh": "前景镜头",
+    "en": "Foreground Shot",
+    "definition": "突出前层遮挡或前后层并读，另记主目标",
+    "purpose": "限定视点",
+    "information": "谁在谁前、谁被挡住",
+    "acting": "错开轮廓，留出视线",
+    "space": "保留深度但可能封住后层",
+    "next": [
+      "MS",
+      "LS"
+    ],
+    "confusion": "前景大不代表主角近",
+    "risk": "前层吞掉表演",
+    "alternative": "侧移到轮廓分开"
+  },
+  {
+    "id": "IS",
+    "code": "8",
+    "zh": "插入镜头",
+    "en": "Insert Shot",
+    "definition": "把物件或局部单列作信息节点",
+    "purpose": "补足因果",
+    "information": "刻度、开关、手的归属",
+    "acting": "动作在切入前后对位",
+    "space": "暂时抽离环境",
+    "next": [
+      "CU",
+      "MS"
+    ],
+    "confusion": "插入用途和局部占幅分开",
+    "risk": "观众误认地点",
+    "alternative": "同框托起物件"
+  }
+]
