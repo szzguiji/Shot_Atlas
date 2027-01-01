@@ -52,6 +52,6 @@
 
 ## Git 与来源
 
-本地 main 依次保存 5665189（TASK_001 留档）、025385c（正式工具，film-v2.2）、bc43eca（知识库、全量挖掘、分镜与测试）。本报告及项目入口另作最后一次文档提交，可用 git log -1 -- reports/TASK_002/FINAL_REPORT.md 查询。历史标签 film-initial、film-v2.0、film-v2.1 分别指向 365a3db、9c14390、1d40600。未推送、未改写历史，媒体、截图、缓存、权重和环境未提交。Git 单独检出可运行文本检索，完整网页依赖本地数据和再生索引。
+本地 main 依次保存 5665189（TASK_001 留档）、025385c（正式工具，film-v2.2）、bc43eca（知识库、全量挖掘、分镜与测试）、3a3493c（项目入口、方法与交付报告）。最终页面测试检查了 333 个本地文件，验收补记提交可用 git log -1 -- reports/TASK_002/FINAL_REPORT.md 查询。历史标签 film-initial、film-v2.0、film-v2.1 分别指向 365a3db、9c14390、1d40600。未推送、未改写历史，媒体、截图、缓存、权重和环境未提交。Git 单独检出可运行文本检索，完整网页依赖本地数据和再生索引。
 
 CameraBench 由 Lin、Cen 等发布，本地数据卡及 LICENSE 标明 CC BY 4.0。[数据卡](https://huggingface.co/datasets/syCen/CameraBench) · [研究来源与许可范围](../TASK_001/CAMERABENCH_RESEARCH.md)。中文术语、时间窗、观察、设计原则和原创题由本项目整理，未重新分发原始视频、GIF 或专家描述全文。

@@ -52,4 +52,3 @@ def cards():
     (OUT/'cards.js').write_text('const CARDS='+json.dumps(cards,ensure_ascii=False)+';',encoding='utf8')
     print(len(cards))
 if __name__=='__main__':cards()
-
