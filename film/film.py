@@ -5,6 +5,7 @@ import base64
 import csv
 import json
 import math
+import motion as screening
 import re
 import shutil
 import subprocess
@@ -68,22 +69,23 @@ def metadata(path):
 
 
 def detect(src, tmp, threshold):
-    run(src, *VIDEO, '-vf', SCALE + ',scdet,metadata=print:file=change.txt',
-        '-f', 'null', '-', cwd=tmp)
-    pts, cuts, motion = [], [], {}
+    run(src, *VIDEO, '-vf', SCALE + ',scdet,metadata=print:file=change.txt,scale=48:28:flags=area,format=gray',
+        '-threads','1','-fps_mode','passthrough','-f','rawvideo','small.raw',cwd=tmp)
+    pts, cuts, motion, scores = [], [], {}, []
     for r in metadata(tmp / 'change.txt'):
         t = max(0, r['t'])
         if pts and t < pts[-1]:
             raise ValueError('视频时间戳倒退，建议先转为连续时间轴的 MP4')
         if not pts or (r['score'] >= threshold and t > pts[-1]):
             cuts.append((len(pts), r['score']))
+        scores.append((r["mafd"],r["score"]))
         pts.append(t)
         pair = motion.setdefault(int(t), [0, 0])
         pair[0] += r['mafd']
         pair[1] += 1
     if not pts:
         raise ValueError('没有可读取的视频帧')
-    return pts, cuts, {s: round(a/n, 3) for s, (a, n) in motion.items()}
+    return pts, cuts, scores, {s: round(a/n, 3) for s, (a, n) in motion.items()}
 
 
 def plan(pts, cuts, end, gap):
@@ -185,48 +187,79 @@ def prepare(src, out, tmp, args):
     audio = [s for s in streams if s['codec_type']=='audio']
     subs = [s for s in streams if s['codec_type']=='subtitle']
     print('1/4 逐帧扫描画面变化', flush=True)
-    pts, cuts, motion = detect(src, tmp, args.threshold)
+    pts, raw, scores, motion = detect(src, tmp, args.threshold)
     step = pts[-1]-pts[-2] if len(pts)>1 else 1/25
     end = round(pts[-1]+max(.001, step), 6)
     if vid.get('duration'):
         known = pts[0]+float(vid['duration'])
         if pts[-1] < known <= end+1:
             end = round(known, 6)
-    shots, picks = plan(pts, cuts, end, args.gap)
+    features, spikes = screening.features(tmp/'small.raw',len(pts))
+    (tmp/'small.raw').unlink()
+    cuts, extra, events, decisions, profile = screening.analyze(
+        pts, raw, scores, features, spikes, args.mode, end)
+    shots, base = plan(pts, cuts, end, args.gap)
+    picks = screening.enrich(base,shots,extra)
+    print(f'原始变化 {len(raw)-1}，疑似边界 {len(cuts)-1}，瞬变 {len(spikes)}，高变化秒格 {sum(r[-1] for r in profile)}', flush=True)
     print(f'2/4 提取 {len(picks)} 张代表帧，含长段补采', flush=True)
     frames = thumbnails(src, tmp, pts, picks)
+    for r in frames:
+        n = r[3]
+        r.extend(['+'.join(sorted(extra.get(n,()))) or 'base', *features[n][1:]])
     print('3/4 整理字幕与声音', flush=True)
     db = levels(src, tmp, args.audio) if audio else []
     captions, label = subtitles(src, subs, tmp, args.srt, args.sub)
-    stats = [[s, motion.get(s), db[s] if s < len(db) else None] for s in range(math.ceil(end))]
-    meta = dict(name=src.name, width=vid['width'], height=vid['height'],
+    stats = [[s, motion.get(s), db[s] if s < len(db) else None, *profile[s]] for s in range(math.ceil(end))]
+    meta = dict(version=2, mode=args.mode, raw_changes=len(raw)-1, transients=len(spikes),
+                active_seconds=sum(row[-1] for row in profile), name=src.name, width=vid['width'], height=vid['height'],
                 avg_fps=vid.get('avg_frame_rate'), duration=end, decoded=len(pts),
                 threshold=args.threshold, gap=args.gap, subtitles=label,
                 audio=args.audio if audio else None, candidates=len(cuts)-1, images=len(frames))
     out.mkdir(parents=True, exist_ok=True)
     dump(out/'film.json', meta)
+    # Merge nearby high-change seconds. Split at 20 seconds for handy review.
+    ranges = []
+    for sec, row in enumerate(profile):
+        if row[-1]:
+            if ranges and ranges[-1][1] >= sec and sec-ranges[-1][0] < 20:
+                ranges[-1][1] = min(end,sec+1)
+            else:
+                ranges.append([sec,min(end,sec+1)])
+    dump(out/'action_ranges.json',dict(name=src.name,audio=meta['audio'],ranges=ranges))
+    write_csv(out/'changes.csv',['frame','time_s','score','classification'],decisions)
+    write_csv(out/'events.csv',['event','kind','first_frame','end_exclusive','start_s','end_s',
+        'strip_first','strip_end_exclusive','strip_start_s','strip_end_s'],events)
+    write_csv(out/'motion.csv',['frame','time_s','mafd','score','mean_gray','changed_fraction',
+        'cx','cy','dx','dy','tiles'],([i,t,*scores[i],*features[i]] for i,t in enumerate(pts)))
     write_csv(out/'shots.csv', ['id','start_s','end_s','duration_s','first_frame','end_exclusive','score','samples'], shots)
-    write_csv(out/'frames.csv', ['image','shot','time_s','frame','Y','U','V'], frames)
-    write_csv(out/'seconds.csv', ['second','mean_frame_change','mono_rms_dbfs'], stats)
+    write_csv(out/'frames.csv', ['image','shot','time_s','frame','Y','U','V','sampling','changed_fraction','cx','cy','dx','dy','tiles'], frames)
+    write_csv(out/'seconds.csv', ['second','mean_frame_change','mono_rms_dbfs','boundaries','active_frames','shift_frames','high_change'], stats)
     write_csv(out/'subtitles.csv', ['start_s','end_s','text'], captions)
     print('4/4 生成离线看片页和 AI 资料包', flush=True)
-    render(out, tmp, meta, shots, frames, stats, captions)
+    render(out, tmp, meta, shots, frames, stats, captions, events)
     print(out/'index.html', flush=True)
 
 
-def render(out, tmp, meta, shots, frames, stats, captions):
-    data = dict(meta=meta, shots=shots, frames=frames, stats=stats, captions=captions)
+def render(out, tmp, meta, shots, frames, stats, captions, events):
+    # Large inline galleries exhaust browser memory before the first page.
+    external = len(frames)>2400
+    if external:
+        (out/'thumbs').mkdir(exist_ok=True)
+    data = dict(external=external, meta=meta, shots=shots, frames=frames, stats=stats, captions=captions, events=events)
     head, tail = (HERE/'viewer.html').read_text(encoding='utf8').split('/*DATA*/')
     with (out/'index.html').open('w', encoding='utf8') as page:
         page.write(head)
         page.write('const data=' + json.dumps(data, ensure_ascii=False).replace('<', r'\u003c') + ';\n')
         page.write('const photos=[\n')
         for i, *_ in frames:
+            if external:
+                shutil.copyfile(tmp/f'{i:06d}.jpg',out/'thumbs'/f'{i:06d}.jpg')
+                continue
             jpg = (tmp/f'{i:06d}.jpg').read_bytes()
             page.write('"' + base64.b64encode(jpg).decode() + '",\n')
         page.write('];\n' + tail)
     with zipfile.ZipFile(out/'review.zip', 'w', zipfile.ZIP_DEFLATED) as z:
-        for name in ['film.json','shots.csv','frames.csv','seconds.csv','subtitles.csv']:
+        for name in ['film.json','shots.csv','frames.csv','seconds.csv','subtitles.csv','motion.csv','changes.csv','events.csv','action_ranges.json']:
             z.write(out/name, name)
         z.write(HERE/'REVIEW.md', 'REVIEW.md')
         for i, _, t, *_ in frames:
@@ -257,6 +290,7 @@ def main():
     p = argparse.ArgumentParser(description='Shot Atlas · 电影预处理')
     p.add_argument('source', nargs='?', type=Path)
     p.add_argument('-o','--out', type=Path)
+    p.add_argument('--mode',choices=('mixed','general','action'),default='mixed')
     p.add_argument('--threshold', type=float, default=8)
     p.add_argument('--gap', type=float, default=5)
     p.add_argument('--audio', type=int, default=0)
@@ -291,7 +325,7 @@ def main():
         p.error('阈值取 (0,100]，补采间隔取 0.1 至 3600 秒')
     if args.srt:
         args.srt = args.srt.resolve(strict=True)
-    out = (args.out or src.with_name(src.stem + '_Atlas')).resolve()
+    out = (args.out or src.with_name(src.stem + '_AtlasV2')).resolve()
     if args.ranges:
         request = json.loads(args.ranges.read_text(encoding='utf-8-sig'))
         args.clip = request['ranges']

@@ -10,7 +10,7 @@
 
 [整片拆解方法](FILM.md) · [Windows 本地预处理工具](film/README.md) · [场次与表演模板](templates/film.md)
 
-电影拖到 film/Start.cmd，得到可浏览的时间轴和 review.zip。先从全片寻找人物习惯、普通场面和前后呼应，随后用时间单批量导出需要带声复核的片段。
+**Film V2**　把电影拖到 film/Start.cmd，默认混合模式会为动作密集段补连续帧，也为长时间少动的场面留图。用 review.zip 做全片初读，再按时间单批量导出带声片段。[实测对照](film/TESTS.md)
 
 ## 从创意选择镜头
 
