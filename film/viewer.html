@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shot Atlas V2 · 全片浏览</title>
+<title>Shot Atlas V2.1 · 全片浏览</title>
 <style>
 :root{color-scheme:dark;--ink:#efede7;--teal:#70dfc6;--muted:#a9b1ba;--base:#0f1216;--line:#323943;--gold:#f1ba71}
 *{box-sizing:border-box}body{background:var(--base);color:var(--ink);font:15px/1.6 system-ui;margin:auto;max-width:1550px;padding:22px 4vw 60px}
@@ -31,12 +31,22 @@ footer{justify-content:center;margin-top:20px}dialog{width:min(780px,96vw);backg
 #marker{font-size:13px;color:#c1a3ff}.action{color:#c1a3ff}
 #list{max-height:200px;overflow:auto}.card.hot{border-color:#635577}
 </style>
-<header><b>SHOT ATLAS 02　/　全片浏览</b><label class="file">关联本地原片<input hidden id="source" type="file" accept="video/*,.mkv"></label></header>
+<header><b>SHOT ATLAS 02.1　/　全片浏览</b><label class="file">关联本地原片<input hidden id="source" type="file" accept="video/*,.mkv"></label></header>
 <h1 id="name"></h1><div id="info" class="muted"></div>
 <section>
 <div class="line spread"><span><span class="teal">画面变化</span>　<span class="gold">声音电平</span>　<span class="action">高变化</span>　代表帧平均色</span><small id="hover">点时间轴跳转</small></div>
 <canvas id="chart" height="150" width="1400"></canvas><div class="line spread"><small>00:00:00</small><small id="end"></small></div>
 </section>
+<section>
+<div class="line spread"><label>运镜复核　<select style="max-width:68vw" id="cam"><option value="">选择一段画面运动</option></select></label><small id="camCount"></small></div>
+<div id="camPanel" hidden>
+<div id="camPics" style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:13px 0"></div>
+<div id="camInfo"></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:15px">
+<div><canvas id="route" width="440" height="160" style="height:auto;cursor:default"></canvas><small>中心位移累加 · 右下为正 · 金色起点，绿色终点</small></div>
+<div><canvas id="pace" width="440" height="160" style="height:auto;cursor:default"></canvas><small id="camRate"></small></div></div>
+<button id="reviewCam">回看此段 / 加入时间单</button> <small>按画面纹理估算。先核对布景、人物和遮挡，再判断机位。</small>
+</div></section>
 <div class="line spread"><label>连续帧回看　<select id="events"><option value="">选择候选瞬间</option></select></label><small>优先回看闪变、遮挡与突然加速，紫色时间段按需加密。</small></div>
 <div class="line spread"><nav id="filters"></nav><div class="line"><select id="block"><option value="-1">全片</option></select><input id="query" placeholder="搜字幕或输入时间 01:23:45" type="search"></div></div>
 <div class="line spread"><span id="total"></span><small>候选由画面差异生成，需回看确认。点图选段，下载时间单后可批量导出。</small></div>
@@ -142,6 +152,54 @@ $('source').onchange=e=>{
 };
 const kinds={burst:'变化峰',flash:'亮暗闪变',insert:'短暂插入'};
 const eventMap=new Map(),imageMap=new Map(frames.map((r,i)=>[r[3],i]));
+const camMenu=$('cam');
+$('camCount').textContent=data.seg.length+' 段连续估计 · 默认展示持续且变化较大的片段 · 按时间排序';
+data.seg.forEach(([a,b,label],i)=>camMenu.add(new Option(time(a)+' – '+time(b)+' · '+label,String(i+1))));
+function plotCam(id,path,ink){
+ const c=$(id).getContext('2d');
+ c.clearRect(0,0,440,160);c.fillStyle='#0c1015';c.fillRect(0,0,440,160);
+ c.strokeStyle='#303942';c.beginPath();
+ for(let y of [10,45,80,115,150]){c.moveTo(0,y);c.lineTo(440,y)}
+ c.stroke();c.strokeStyle=ink;c.lineWidth=2;c.beginPath();
+ path.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));c.stroke();
+ for(let i of [0,path.length-1]){c.fillStyle=i?ink:'#f1ba71';c.fillRect(path[i][0]-4,path[i][1]-4,8,8)}
+}
+camMenu.onchange=()=>{
+ const s=data.seg[Number(camMenu.value)-1];
+ $('camPanel').hidden=!s;if(!s)return;
+ const [a,b,label,x,y,z,r,v]=s;
+ $('camInfo').textContent='横 '+x+'% 宽　纵 '+y+'% 高　尺度 '+z+'%　顺时针 '+r+'°　平移峰值 '+v+' %/秒';
+ const pics=$('camPics');pics.replaceChildren();
+ [a,(a+b)/2,b].forEach((t,j)=>{
+   const f=frames.find(row=>row[2]>=t-0.000001)||frames[frames.length-1];
+   const card=button('',()=>jump(f[2])),img=new Image();
+   card.className='card';img.src=photo(f);img.alt=time(f[2]);card.append(img,['起','中','落'][j]+' · '+time(f[2]));pics.append(card)
+ });
+ const rows=data.cam.filter(p=>p[2]>=a&&p[3]<=b);
+ let u=0,w=0,extent=1,maximum=1;
+ const route=[[0,0]],pace=[],expansion=[];
+ for(const p of rows){
+   u+=p[5];w+=p[6];extent=Math.max(extent,Math.abs(u)/3,Math.abs(w));route.push([u,w]);
+   const rate=Math.abs(p[7])/(p[3]-p[2]);maximum=Math.max(maximum,p[9],rate);
+   for(const t of [p[2],p[3]]){const xx=10+420*(t-a)/(b-a);pace.push([xx,p[9]]);expansion.push([xx,rate])}
+ }
+ plotCam('route',route.map(([i,j])=>[220+70*i/extent,80+70*j/extent]),'#70dfc6');
+ plotCam('pace',pace.map(([i,j])=>[i,150-140*j/maximum]),'#70dfc6');
+ const c=$('pace').getContext('2d');c.strokeStyle='#f1ba71';c.beginPath();
+ expansion.forEach(([i,j],n)=>n?c.lineTo(i,150-140*j/maximum):c.moveTo(i,150-140*j/maximum));c.stroke();
+ $('camRate').textContent='从左至右 · 绿为平移，金为缩放绝对速率 · 0 至 '+maximum.toFixed(1)+' %/秒';
+ $('reviewCam').onclick=()=>{jump(a);$('startS').value=a;$('endS').value=b;$('note').value='复核'+label+'，对照前后景与主体'}
+};
+function suggestCam(){
+ // Prefer sustained changes to isolated spikes. This ranks evidence, not quality.
+ let best=0,score=-1;
+ data.seg.forEach(([a,b,label,x,y,z,r],i)=>{
+   const rank=Math.min(b-a,4)*Math.min(50,Math.hypot(x,y,z,r));
+   if(rank>score){score=rank;best=i+1}
+ });
+ if(best){camMenu.value=String(best);camMenu.onchange()}
+}
+suggestCam();
 for(const e of data.events){
  $('events').add(new Option(time(e[4])+'　'+kinds[e[1]]+' · F'+e[2],e[0]));
  for(let n=e[6];n<e[7];n++){

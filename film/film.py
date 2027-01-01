@@ -1,6 +1,8 @@
 """Shot Atlas · local, offline film preparation. Python 3.9+ and FFmpeg."""
 import argparse
 import array
+import camera
+import bisect
 import base64
 import csv
 import json
@@ -69,8 +71,12 @@ def metadata(path):
 
 
 def detect(src, tmp, threshold):
-    run(src, *VIDEO, '-vf', SCALE + ',scdet,metadata=print:file=change.txt,scale=48:28:flags=area,format=gray',
-        '-threads','1','-fps_mode','passthrough','-f','rawvideo','small.raw',cwd=tmp)
+    run(src, '-filter_complex', '[0:V:0]'+SCALE+
+        ',scdet,metadata=print:file=change.txt,split=2[a][b];'
+        '[a]scale=48:28:flags=area,format=gray[small];'
+        '[b]scale=128:72:flags=area,format=gray[track]',
+        '-map','[small]','-threads','1','-fps_mode','passthrough','-f','rawvideo','small.raw',
+        '-map','[track]','-threads','1','-fps_mode','passthrough','-f','rawvideo','track.raw',cwd=tmp)
     pts, cuts, motion, scores = [], [], {}, []
     for r in metadata(tmp / 'change.txt'):
         t = max(0, r['t'])
@@ -199,6 +205,13 @@ def prepare(src, out, tmp, args):
     cuts, extra, events, decisions, profile = screening.analyze(
         pts, raw, scores, features, spikes, args.mode, end)
     shots, base = plan(pts, cuts, end, args.gap)
+    print('估计画面轨迹与视野变化',flush=True)
+    cam = camera.track(tmp/'track.raw', pts, raw, vid['width']/vid['height'])
+    (tmp/'track.raw').unlink()
+    seg = camera.segments(cam)
+    for start, stop, *_ in seg:
+        for t in (start, (start+stop)/2, stop):
+            extra.setdefault(bisect.bisect_left(pts,t),set()).add('camera')
     picks = screening.enrich(base,shots,extra)
     print(f'原始变化 {len(raw)-1}，疑似边界 {len(cuts)-1}，瞬变 {len(spikes)}，高变化秒格 {sum(r[-1] for r in profile)}', flush=True)
     print(f'2/4 提取 {len(picks)} 张代表帧，含长段补采', flush=True)
@@ -210,13 +223,16 @@ def prepare(src, out, tmp, args):
     db = levels(src, tmp, args.audio) if audio else []
     captions, label = subtitles(src, subs, tmp, args.srt, args.sub)
     stats = [[s, motion.get(s), db[s] if s < len(db) else None, *profile[s]] for s in range(math.ceil(end))]
-    meta = dict(version=2, mode=args.mode, raw_changes=len(raw)-1, transients=len(spikes),
+    meta = dict(version='2.1', camera_segments=len(seg), mode=args.mode, raw_changes=len(raw)-1, transients=len(spikes),
                 active_seconds=sum(row[-1] for row in profile), name=src.name, width=vid['width'], height=vid['height'],
                 avg_fps=vid.get('avg_frame_rate'), duration=end, decoded=len(pts),
                 threshold=args.threshold, gap=args.gap, subtitles=label,
                 audio=args.audio if audio else None, candidates=len(cuts)-1, images=len(frames))
     out.mkdir(parents=True, exist_ok=True)
     dump(out/'film.json', meta)
+    write_csv(out/'camera.csv',camera.HEADER,cam)
+    dump(out/'camera_segments.json',dict(columns=['start_s','end_s','image_pattern','dx_sum_pct',
+         'dy_sum_pct','scale_net_pct','roll_sum_deg','max_speed_pct_s'],segments=seg))
     # Merge nearby high-change seconds. Split at 20 seconds for handy review.
     ranges = []
     for sec, row in enumerate(profile):
@@ -236,16 +252,16 @@ def prepare(src, out, tmp, args):
     write_csv(out/'seconds.csv', ['second','mean_frame_change','mono_rms_dbfs','boundaries','active_frames','shift_frames','high_change'], stats)
     write_csv(out/'subtitles.csv', ['start_s','end_s','text'], captions)
     print('4/4 生成离线看片页和 AI 资料包', flush=True)
-    render(out, tmp, meta, shots, frames, stats, captions, events)
+    render(out, tmp, meta, shots, frames, stats, captions, events, cam, seg)
     print(out/'index.html', flush=True)
 
 
-def render(out, tmp, meta, shots, frames, stats, captions, events):
+def render(out, tmp, meta, shots, frames, stats, captions, events, cam, seg):
     # Large inline galleries exhaust browser memory before the first page.
     external = len(frames)>2400
     if external:
         (out/'thumbs').mkdir(exist_ok=True)
-    data = dict(external=external, meta=meta, shots=shots, frames=frames, stats=stats, captions=captions, events=events)
+    data = dict(external=external, meta=meta, shots=shots, frames=frames, stats=stats, captions=captions, events=events, cam=cam, seg=seg)
     head, tail = (HERE/'viewer.html').read_text(encoding='utf8').split('/*DATA*/')
     with (out/'index.html').open('w', encoding='utf8') as page:
         page.write(head)
@@ -259,7 +275,7 @@ def render(out, tmp, meta, shots, frames, stats, captions, events):
             page.write('"' + base64.b64encode(jpg).decode() + '",\n')
         page.write('];\n' + tail)
     with zipfile.ZipFile(out/'review.zip', 'w', zipfile.ZIP_DEFLATED) as z:
-        for name in ['film.json','shots.csv','frames.csv','seconds.csv','subtitles.csv','motion.csv','changes.csv','events.csv','action_ranges.json']:
+        for name in ['film.json','shots.csv','frames.csv','seconds.csv','subtitles.csv','motion.csv','changes.csv','events.csv','camera.csv','camera_segments.json','action_ranges.json']:
             z.write(out/name, name)
         z.write(HERE/'REVIEW.md', 'REVIEW.md')
         for i, _, t, *_ in frames:
@@ -325,7 +341,7 @@ def main():
         p.error('阈值取 (0,100]，补采间隔取 0.1 至 3600 秒')
     if args.srt:
         args.srt = args.srt.resolve(strict=True)
-    out = (args.out or src.with_name(src.stem + '_AtlasV2')).resolve()
+    out = (args.out or src.with_name(src.stem + '_AtlasV2_1')).resolve()
     if args.ranges:
         request = json.loads(args.ranges.read_text(encoding='utf-8-sig'))
         args.clip = request['ranges']
