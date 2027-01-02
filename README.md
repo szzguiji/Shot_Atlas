@@ -6,6 +6,12 @@
 
 [通用拆解方法 1.3](METHOD.md) 先沿全片寻找变化，再分别挑出值得暂停、值得连看和值得细听的地方，最后结合剧情判断哪种设计最值得学。
 
+## 漫画拆解与原创分镜
+
+[通用漫画拆解法](reports/TASK_005A/COMICS.md) · [《七龙珠》第16、17卷精读](reports/TASK_005B/READING.md) · [动作与构图](reports/TASK_005C/STUDY.md) · [长战斗编排](reports/TASK_005D/STUDY.md)
+
+[《收拳》动态分镜](reports/TASK_005E/TASK_005E.mp4) · [两种剪法对照](reports/TASK_005E/TASK_005E_AB.mp4) · [分镜图](reports/TASK_005E/STORYBOARD.pdf) · [研究自评](reports/TASK_005E/REVIEW.md)。下载后可用浏览器打开 [试剪页面](reports/TASK_005E/index.html)，保留同目录下的视频与 frames 文件夹。原创试验与漫画观察分开记录。
+
 ## 拆解整部电影
 
 [整片拆解方法](FILM.md) · [Windows 本地预处理工具](film/README.md) · [场次与表演模板](templates/film.md)

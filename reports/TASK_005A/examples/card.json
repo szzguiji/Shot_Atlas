@@ -1,0 +1,2 @@
+{"source":"原创图解《风暴》","medium":"comic","cards":[{
+"id":"DEMO-STORM-01","question":"怎样让观众到最后才看清一场风暴有多小？","keywords":["尺度","误判","参照","翻页"],"evidence_and_conditions":"P1 水域无边，P2 才有龙头与池沿。仅当第二页不可见时能延迟这一参照。","sequence":"固定纸船特征 → 暂藏边界 → 溅水后把船与龙头放回同框","tradeoff":"若要观众提前替纸船担心，先交代水滴与船的位置。纸船本身也可能泄露尺度。","panels":["P1-G01","P1-G02","P1-G03","P2-G01"],"observation":"对开比翻页多一个提前可见的尺度线索","interpretation":"读者可能重新判断水域大小","film_options":["近景接全景","固定同框等待"],"topics":["05","08"],"related":["SP-02","SP-07","SP-12"],"evidence_level":"原创纸面推演，未测读者反应","status":"demo"}]}

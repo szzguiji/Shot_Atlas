@@ -1,0 +1,32 @@
+{
+  "main": {
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "duration": "21.750000",
+    "nb_frames": "522",
+    "codec_name": "h264"
+  },
+  "compare": {
+    "width": 960,
+    "height": 1212,
+    "r_frame_rate": "24/1",
+    "duration": "7.250000",
+    "nb_frames": "174",
+    "codec_name": "h264"
+  },
+  "source_in": 200,
+  "source_out_exclusive": 374,
+  "changed_range": [
+    256,
+    304
+  ],
+  "A_source_map": "identity",
+  "B_source_map": "S10/S11 swapped",
+  "comparison_luma": "The maximum across frames of mean absolute differences on decoded 128x72 grayscale proxies (0..255).",
+  "max_mae": [
+    0.229,
+    0.396,
+    0.387
+  ]
+}
