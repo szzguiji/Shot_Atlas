@@ -1,0 +1,48 @@
+<!doctype html><html lang="zh"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>合照 · Shot Atlas 009A</title>
+<style>
+*{box-sizing:border-box}body{background:#f7edda;color:#312230;font:16px/1.75 system-ui;margin:auto;max-width:1020px;padding:25px 4vw 64px}header,.line{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px}header{border-bottom:1px solid #c4b29c;padding-bottom:10px;letter-spacing:2px;color:#974634;font-size:14px}h1{font-size:clamp(36px,6vw,60px);margin:15px 0 0;line-height:1.25}p{margin:10px 0 14px}h2{margin:26px 0 7px}h3{margin:6px 0}video{width:100%;aspect-ratio:16/9;background:#193a40;border-radius:14px;margin:10px 0}button,select{border:0;background:#1a5255;color:#fff6dd;padding:7px 14px;margin:4px 3px 4px 0;border-radius:12px;font:inherit;cursor:pointer}.on,button:hover{background:#af452d}section,article{background:#fffbf1;padding:18px;border-radius:14px;margin:12px 0}textarea{width:100%;font:inherit;background:#fffdf6;border:1px solid #cdbfa8;border-radius:8px;padding:10px}b,small{color:#994328}summary{cursor:pointer;font-weight:bold}details{padding:14px 0;border-top:1px solid #d6c6ae}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:9px}.row{padding:9px 0}footer{font-size:14px;color:#695c51}
+</style>
+<header>SHOT ATLAS　/　009A <span>原创试剪　·　自拍亭</span></header>
+<h1>合照</h1><p>两只小猫想拍一张谁都没闭眼的合照。四个版本，各 12 秒。第一遍只看故事，留意你在什么时候猜到了结局。</p>
+<div class="line"><div id="tabs"></div><small id="flag"></small></div>
+<video id="v" playsinline controls></video>
+<div class="line"><button id="next">下一版 →</button><button id="time">标记猜到的时刻</button></div>
+<section><b id="label"></b><p>结尾发生了什么？哪一个动作让你看懂了？</p><textarea id="note" rows="2" aria-label="复述"></textarea>
+<div id="votes"></div><button id="save">导出本页记录</button><footer>四版顺序与合辑相同。记录只留在本页，刷新会清空。首看与复看请分开理解。</footer></section>
+<details id="add"><summary>再看一条　·　追加试拍 14 秒，不参与四版票选</summary><p>制作中意外发现的第五种结尾。与其中一版共用前十秒。</p><button id="extra">播放追加版</button></details>
+<details id="report"><summary>看完再展开　·　选案、淘汰、返修与自评</summary>
+<h2>为什么我最后留下了废片</h2>
+<p>第一版 D《偏要这张》　第二版 A《瞪住》　第三版 C《一人一半》　第四版 B《借来的眼睛》。</p>
+<p>试拍前的选择　试拍前首选 C。只有它必须保留两次不同的失误，废片直接提供唯一的解法。B 是视觉笑点挑战者，D 是人物选择挑战者。A 作为直接解法也完整制作。D 会多一次快门，仍用同样的十二秒，若最后不够时间，记录这个代价。
+</p>
+<p><b>四版中我仍选 C，继续做成片时选追加版《剩下的一半》。</b>第二张留下了睁眼的橘猫，第一张留下了睁眼的灰猫。两只猫拼出想要的合照，桌边还剩两张闭眼的半照。把它们相向一斜，原来的两次失误竟像两只猫依偎着睡着了。</p>
+<p>首轮发现两块好照片相互穿过，修正时让它们上下错开。复看又发现被推开的两块已经带有倾角，于是借用 D 的主动选择，让好照片退出画面，留下坏照片。俯拍保持不动，最后的小心形提示了偏爱，也可能解释得太满。两块纸片的切分和猫爪位置仍是分镜示意。</p>
+<button onclick="play(2,6.33)">看 C 的分片</button><button onclick="play(4,9.7)">看追加版的取舍</button>
+<h2>四种结尾各付出什么代价</h2>
+<div class="grid"><article><h3>A　达成目标</h3>直白易懂。两次失误只增加难度，少一次也能成立。第三张瞪眼紧绷，反倒为 D 提供了最有价值的画面。</article><article><h3>B　伪造证据</h3>两副假眼镜滑落时，真假两双眼睛在同一画面出现。笑点直接，但镜框从戴上时就可能泄底。初版多闪了一次快门，已移除。</article><article><h3>C　利用失误</h3>去掉任一张废片，就缺一只猫的睁眼半照。黄色与蓝色边条是来源证据。缺点是俯拍时间长，人物反应少。</article><article><h3>D　改变目标</h3>拍到完美照后仍选择笑照。舍弃的动作很重要。若剪掉它，第四张很容易被当成下一次失败。第三、四次快门相距不到两秒。</article></div>
+<h2>从 14 个构想到 4 版</h2><p>14 条含首稿和重复变化。按谁改变结果、前文能否回收、无声画面能否区分意外与故意来筛。下方保留合并与淘汰理由。</p>
+<details class="row"><summary>01　瞪住　·　直接达成</summary><p>两只猫都努力瞪眼，终于有一张睁眼照。</p><b>保留原稿 A</b>　成功标准清楚，结尾在第三次快门前已经可以猜出。</details><details class="row"><summary>02　第四次　·　增加次数</summary><p>试到第四次，终于同时睁眼。</p><b>合并至 01</b>　多一次快门没有改变解法。</details><details class="row"><summary>03　谁也别动　·　改变规则</summary><p>猫们互相撑住眼皮，照片里只剩两双爪子。</p><b>候补</b>　手的接触很有趣，但爪子和脸挤在一起会遮掉关键证据。</details><details class="row"><summary>04　墨镜　·　偷换证据</summary><p>两只猫戴上墨镜，交出一张没人能证明闭过眼的合照。</p><b>改写 B</b>　戴上就结束，无法确定它们有没有闭眼，缺了第二层笑点。</details><details class="row"><summary>05　关闪光　·　找出原因</summary><p>一只猫挡住闪光灯，照片变成一片黑，只剩两双亮眼。</p><b>候补</b>　容易懂，但需要先解释谁碰到了灯，且黑暗不一定能拍到眼睛。</details><details class="row"><summary>06　眼睛贴纸　·　伪造</summary><p>在眼皮画上大眼睛，最后照片瞳孔朝向完全不同。</p><b>合并至 04</b>　同属遮掩，绘制过程和真假辨别花费更多时间。</details><details class="row"><summary>07　拼一张　·　重组结果</summary><p>撕下两张好的一半，拼出一张合照。</p><b>改写 C</b>　若两张姿势一模一样，拼好后观众未必发现是谁解决了问题。</details><details class="row"><summary>08　重拍照片　·　改变对象</summary><p>一人拿着一张自己睁眼的照片挡脸，机器拍照片。</p><b>候补</b>　照片内又有两只猫，递归画面太小，容易数错角色。</details><details class="row"><summary>09　不要完美　·　改变目标</summary><p>两只猫决定一起闭眼。</p><b>改写 D</b>　闭眼也可能只是又失败，必须拍出它们为何主动留下这一张。</details><details class="row"><summary>10　画外猫　·　第三方抢戏</summary><p>镜头外一只猫连打喷嚏，终于把两只猫吓得一起睁眼。</p><b>淘汰</b>　第三个角色超出限制，单靠表情也难看出喷嚏来自哪里。</details><details class="row"><summary>11　互换座位　·　空间误导</summary><p>换座位后依旧是左边闭眼，原来是左座正对风扇。</p><b>暂存</b>　前两次轮流闭眼的事实与固定风口矛盾。要另设开场。</details><details class="row"><summary>12　变成动画　·　改变媒介</summary><p>飞快翻动两张废片，两只猫轮流眨眼。</p><b>暂存</b>　两张就能得到一个新玩具，很有潜力。无声短片里还缺它们为什么放弃合照的动机。</details><details class="row"><summary>13　出片口　·　机器有意志</summary><p>机器自己把每只猫最好的一半裁出来。</p><b>合并至 07</b>　解决问题的成了机器，两个主角无需行动。</details><details class="row"><summary>14　照相亭睡了　·　主客颠倒</summary><p>两只猫都睁着眼，镜头却闭上了。</p><b>暂存</b>　突然赋予机器生命会让转折显得任意，需要提前埋镜头会眨眼的线索。</details><h2>三次改写</h2><div class="grid"><article><small>B　/　来自 04</small><h3>借来的眼睛</h3>墨镜挡住了什么？改成眼镜上印着两双睁眼。先给完美照片，再让眼镜滑落露出两双闭眼。<p>必须留在同一构图里看到假眼与真眼分离。看不清两层眼睛就改选 03。</p></article><article><small>C　/　来自 07</small><h3>一人一半</h3>让两张废片分别带黄边和蓝边。橘猫取第二张左半，灰猫取第一张右半。把弃片留在桌边，新合照中缝依然可见。<p>四块碎片中选出的两半必须真的来自不同照片。若结果像普通重拍，优先保留分开的半张和编号色。</p></article><article><small>D　/　来自 09</small><h3>偏要这张</h3>先拍出睁眼却紧绷的第三张。两只猫看完互相笑起来，意外拍下第四张闭眼大笑照。把完美照推开，一起把笑照留在中间。<p>两张都曾摆在面前，选择才有代价。若留不住选择的动作，闭眼结局会像又一次失败。</p></article></div>
+<h2>能带走的方法</h2><p>先保留一个正经的普通解法，改写时问“失败留下了什么材料？”再看一遍被推到画面边缘的物件，把最强竞争者的动作借给首选，检查它是否改变了结尾的含义。下一次若题目没有可见的残留物，就不要硬套拼照片。</p>
+<p>本轮只检验了同一题的方案筛选，作者已经知道题解。四版同长同开头，追加版延长两秒。没有独立观众评价，无法据此计算创意质量提高了多少。</p></details>
+<footer>静音动态分镜 · 960 × 540 · 24 帧/秒 · 离线播放</footer>
+<script>const clips=["clips/D.mp4", "clips/A.mp4", "clips/C.mp4", "clips/B.mp4", "TASK_009A.mp4"];
+const el=id=>document.getElementById(id),v=el('v'),memo=el('note'),names=['第 1 版','第 2 版','第 3 版','第 4 版','追加版'],notes=names.map(()=>''),marks=names.map(()=>[]),votes={},views=[]
+let ix=0,seen=false
+function play(n,t=0,run=true){
+ix=n;memo.value=notes[n];el('label').textContent=names[n]+'　观后记录';el('flag').textContent=names[n]+'　/　'+(n===4?'14':'12')+' 秒'
+Array.from(el('tabs').children).forEach((x,j)=>x.className=n===j?'on':'')
+v.onloadedmetadata=()=>{v.currentTime=t;if(run)v.play().catch(()=>{})};v.src=clips[n];if(run)v.scrollIntoView({block:'center'})
+}
+v.onplaying=()=>{if(views.at(-1)?.n!==ix)views.push({n:ix,name:names[ix],seen})}
+for(let j=0;j<4;j++){let b=document.createElement('button');b.textContent=names[j];b.onclick=()=>play(j);el('tabs').append(b)}
+el('next').onclick=()=>play(ix>=3?0:ix+1)
+el('time').onclick=()=>{let x=v.currentTime.toFixed(2);marks[ix].push(+x);memo.value+=' ['+x+' 秒] ';memo.oninput()}
+memo.oninput=()=>notes[ix]=memo.value
+for(let q of ['最意外','最看得懂','最想重看','最值得做成片']){
+let z=document.createElement('label');z.className='line';z.textContent=q;let sel=document.createElement('select')
+for(let x of ['未选择',...names.slice(0,4),'并列','都不选'])sel.add(new Option(x,x))
+sel.onchange=()=>votes[q]=sel.value;z.append(sel);el('votes').append(z)}
+el('save').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({order:'DACBX',views,notes,marks,votes,seen},null,2)],{type:'application/json'}));a.download='009A_review.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500)}
+el('report').ontoggle=()=>{if(el('report').open)seen=true}
+el('extra').onclick=()=>play(4);play(0,0,false)
+</script></html>

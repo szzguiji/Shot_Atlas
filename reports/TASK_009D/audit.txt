@@ -1,0 +1,10 @@
+A 960 540
+B 960 540
+C 960 540
+D 960 540
+TASK_009D 960 540
+TASK_009D_ABCD 1920 1080
+390 []
+A/D differences 91 234 143 frames. Last 36 matrices identical
+M shots [ 25 103 144 227]
+peak height [1.26992   1.8283497]

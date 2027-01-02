@@ -1,0 +1,82 @@
+<!DOCTYPE html><html lang="zh"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>十二次试拍 · Shot Atlas 009 PRE</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:auto;background:#111b26;max-width:1040px;padding:24px 4vw 72px;color:#f8efdb;font:16px/1.72 system-ui}header,nav,.line{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px}header{color:#91cdbb;border-bottom:1px solid #38505b;padding-bottom:12px;font-size:13px;letter-spacing:2px}
+h1{font-size:clamp(34px,6vw,57px);margin:20px 0 0;line-height:1.22}h2{margin:8px 0}p{color:#ccd6dc;margin:9px 0 16px}b,small,strong{color:#ffcd79}video{background:#060d17;width:100%;aspect-ratio:16/9;border-radius:12px;margin:12px 0}button,select{cursor:pointer;border-radius:10px;border:1px solid #40525c;background:#233746;color:#f9f0d9;font:inherit;padding:7px 13px;margin:3px 3px 3px 0}button:hover,.on{background:#f7c269;color:#132634;border-color:#f7c269}textarea{font:inherit;color:inherit;background:#111b26;border:1px solid #5c757a;width:100%;padding:12px;border-radius:8px}article,section{padding:18px;margin:16px 0;background:#1b2b39;border-radius:14px}details{padding:12px 0}summary{cursor:pointer;font-weight:bold;color:#a1ded1}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:9px}.grid label{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:15px}.grid select{min-width:100px}#status{color:#92d5c2;font-size:14px}#compare{display:grid;grid-template-columns:1fr 1fr;gap:8px}canvas{width:100%;border-radius:6px}#memo{white-space:pre-line}#reveal{margin-top:24px;border-top:1px solid #3e5160}input{width:100%;accent-color:#f6b94f}footer{font-size:13px;color:#98adae}
+</style>
+<header>SHOT ATLAS　/　009 PRE <span>三题　×　四版</span></header>
+<h1>十二次试拍</h1><p>每条 10 秒，无声。先看每题的第一条，再比较其他版本。编号与两分钟合辑一致，制作条件在页尾揭晓。</p>
+<nav><div id="sets"></div><span id="status"></span></nav>
+<video id="v" playsinline controls></video>
+<div class="line"><div id="takes"></div><button id="next">下一条 →</button></div>
+<section><small id="label"></small><p>发生了什么？哪一下让你改变了想法？</p>
+<textarea id="note" rows="2" placeholder="可以写没看懂，或记下最有印象的画面"></textarea>
+<button id="time">记下当前秒数</button><button id="speed">半速</button>
+<h3>这一题，你会选哪条？</h3><div class="grid" id="votes"></div></section>
+<button id="save">导出本次记录</button><p>不上传、不自动保存，刷新会清空。若已看过合辑，此处的播放顺序不代表真实首看。</p>
+<details id="reveal"><summary>揭晓版本与作者复盘　·　建议看完再打开</summary>
+<section><h2>对照怎么做</h2>
+<p>A 是直接首稿。B 按方法先写三种走向再选一个。C 沿用 B 的故事，查两次资料，调整拍法。D 观看 C 的画面后再改剪一次。</p><p id="memo"></p>
+<b>只记录作者偏好，没有独立观众数据。</b><p>四版来自同一模型、同一上下文，后版继承前版，也获得了额外思考机会。A 不能清除既有知识。三个题目足以展示某些做法如何改变画面，无法估算普遍胜率或模型能力增幅。</p>
+<p>三道原题和三个具体问题，008D 都保留了动机判断。008C 的检索仍返回资料。三次直接采用都来自具体拍法问题的结果。此处“采用”指改变了制作决定，观众是否更喜欢尚不清楚。</p>
+</section>
+<section id="board"><div class="line"><h2>同一时刻，四种处理</h2><span id="clock"></span></div><div id="compare"></div><input id="seek" type="range" min="0" max="239" step="1" value="99" aria-label="逐帧定位"><p>拖动比较同一帧。故事不同时，同一秒的情节可能不同。</p></section><article><small>01　喜剧　/　作者暂选 D</small><h2>红点</h2><p>清扫机器人追着地板上的一颗红点。它为什么始终扫不到？</p><strong>灯臂伸到机身外，红点缩回来时能同时看到光从哪儿来。</strong><p>A 的红点爬墙最好懂，但机器人停住后剩余时间偏长。B、C 给出了自我追逐的解释，改节奏仍救不了穿过机身的光线。D 解决了空间问题。</p><p>灯自己熄灭或被主动按掉，画面分不清。若追求更强的笑点，先试重亮后它干脆倒车逃跑。</p><button onclick="compare(0,4.95)">在 4.95 秒对照四版</button>
+ <details><summary>展开首稿、候选、检索及返修依据</summary><h3>A　直接首稿</h3><p>追光　小机器人在地上看见光点，追过去，红点又跑掉。它猛扑，红点跳上墙，机器人贴墙刹住，抬头。红点开始往墙上爬时留全景，最后看机器人抬眼。关键一拍是光点可以上墙，机器只能在地上。</p>
+ <h3>B　比较三种走向</h3><p><b>自己的红点</b>　灯头向左，红点也向左。它试着点头两次，按掉头灯，终于清静了。刚闭眼灯又自动亮了。<br>可能的误读　可能像另一个人遥控。头灯和落点必须一直有对应关系。<br>选用。两次追逐后改成主动试探，能重新解释开头。</p><p><b>扫走背景</b>　吸力太大，地毯被吸走，红点留在原地。<br>可能的误读　会看成地毯下面另有一盏灯。需要画出卷入过程。<br>画面夸张，布料成本高。</p><p><b>猫的目标</b>　一只猫抢先扑点，把机器人当坐垫。<br>可能的误读　猫入画太晚会像凭空结束故事。<br>突然性强，主角失去决定权。</p><h3>C　检索后选择</h3><p>清扫机器人追着地板上的一颗红点。<br>CP-06 最近的一拍保留支点　/　S14 把球救回来，人却冲出界　/　N10 建立坠落关系</p><p>相同动作重复两回，第三次打破预期，怎样保留笑点？<br>SP-05 让第三次打破预期　/　007E 喜剧中的假装好意　/　003-02 相同结果出现四次，怎样保留最后一次的意外？</p><b>SP-05</b>　两次点头间隔相同，第三次保持静止，延迟重新亮灯。B 先后两次点头不等长，红灯很快重亮。C 让观众等一次没发生的点头。原题 CP-06 能交代地面，不能决定笑点。
+ <h3>D　看过画面再改一次</h3><p>近景中光线穿过机身，头灯只是上下动，点头和落点的关系不够明白。脚本写成按掉灯，画面并没有手。让灯臂向前折，光束从机身外沿发出，点的位置跟着缩短。灯灭前先让机器人斜看它，再让机器人闭眼。主动关灯与自动熄灭仍可能混淆。</p></details></article><article><small>02　险情　/　作者暂选 C</small><h2>断桥</h2><p>玩具火车快开到了，桥面还缺最后一段。什么补上缺口，火车过桥前能否先看清？</p><strong>切回全景后，机器人仍有约 0.24 秒没升起，观众有机会先看位置再看行动。</strong><p>A 把功能交给一块普通板。B 让角色自己承担危险，但近景把车头挤出画外。C 提前约 1.43 秒回全景。D 能看清闭眼，却在列车过桥时丢掉完整两岸。</p><p>若目标是突出谁在承重，我会换 D。C 的全景下，机器人仍可能被看成自动设备。</p><button onclick="compare(1,4.12)">在 4.12 秒对照四版</button>
+ <details><summary>展开首稿、候选、检索及返修依据</summary><h3>A　直接首稿</h3><p>补桥　小车载着一块桥板赶来，把板升到断处。火车刚好通过。先给桥上行驶的火车，再拉开看桥下小车，最后停在全景。关键一拍是车轮压上升起的板。</p>
+ <h3>B　比较三种走向</h3><p><b>自己当桥</b>　小机器人看了一眼缺口，缩起天线，升到正好齐平的高度。车轮压着它的头顶开过。车走后天线又弹起来。<br>可能的误读　可能以为它本来就是机械桥。要看到它平时的样子、看见火车、收起天线。<br>选用。省掉道具，留下车走后才敢舒展的一拍。</p><p><b>绕道</b>　扳向另一股道，让火车从桥下过。<br>可能的误读　俯视和侧视转接容易混淆行驶方向。<br>强空间方案，十秒难交代两套轨道。</p><p><b>停错位置</b>　小机器人站在断口后举停牌，司机早已在断口前停下。<br>可能的误读　难读出是谁刹车。<br>结局讽刺，但弱化补桥问题。</p><h3>C　检索后选择</h3><p>玩具火车快开到了，桥面还缺最后一段。<br>003-02 相同结果出现四次，怎样保留最后一次的意外？　/　CP-09 从标记追到文字　/　M08 越过后转向痕迹</p><p>让观众先看见危险，怎样在机器人做决定后切回全景看清第一步？<br>CP-14 把危险留在身后同一格　/　007D 第一步之前回全景　/　006-06 怎样让观众比角色先发现危险？</p><b>007D</b>　同样的反应近景，提前回全景，在升起前重新看到来车和缺口。B 到升起后半才回全景。C 只移动出点，不改火车速度。CP-14 的纵深跟拍会丢掉桥面参照。
+ <h3>D　看过画面再改一次</h3><p>提前回全景保住了来车，但机器人闭眼和天线复位太小。保持切回与火车时间不变。车轮进入缺口前切近，压过以后保持近景直到天线弹起。牺牲列车到达对岸的全貌。</p></details></article><article><small>03　情绪　/　作者暂选 B</small><h2>晚安</h2><p>夜深了，两扇相邻的窗户还亮着。谁在等谁，最后一次亮灯意味着什么？</p><strong>两扇窗始终同框。观众可以自己发现，右窗第二次关灯后没有再打开。</strong><p>A 的一起熄灯也能读成互道晚安。B 加入夜灯和一次失败的熄灯，动作有了前后对照。C 让笑容醒目，却裁掉了星灯。D 恢复了星灯，但左窗角色只剩部分脸。</p><p>B 的目光变化细小，第一次关灯又重亮也可能被看作电路故障。下一次只延后放松动作，保留双窗构图。</p><button onclick="compare(2,6.85)">在 6.85 秒对照四版</button>
+ <details><summary>展开首稿、候选、检索及返修依据</summary><h3>A　直接首稿</h3><p>晚安　左窗先暗，右边的小家伙望向黑窗，垂下眼。左窗忽然重亮，两人相视笑了，灯一起熄灭。先同框，中间靠近右窗，重亮时再回到两窗。关键一拍是重新看见对方之后才愿意睡。</p>
+ <h3>B　比较三种走向</h3><p><b>最后一盏星</b>　左窗熄灯，右边试着关灯又吓得开回来。左边察觉，不再开大灯，只在暗窗挂起一颗发光的星。右窗放心地暗下去。<br>可能的误读　星星可能被当成天上的星。让它从左窗下方升起，留出右边看见再关灯的时间。<br>选用。用同样的熄灯动作显示从害怕到安心。</p><p><b>谁先睡</b>　两人互相检查，轮流亮起，直到同一时刻探出头来。<br>可能的误读　交替闪光可能看成跳闸。<br>喜剧清楚，温度可能减弱。</p><p><b>天亮</b>　两边等对方先睡。窗外日出，两人同时趴下。<br>可能的误读　像熬夜工作，缺少明确交流。<br>制作便宜，关系最弱。</p><h3>C　检索后选择</h3><p>夜深了，两扇相邻的窗户还亮着。<br>M22 横移接下一组</p><p>两个人没有对白，如何用眼神和身体先后表现决定，灯灭后留住余波？<br>L11 身体比表情更早泄底　/　L22 怕归怕，刀还是出了　/　002-02 怎样在开口前拍出两个人还有旧情？</p><b>002-02</b>　由看见物件到观察接收者。星灯亮后切到右窗，先让目光转向星灯，再让身体放松。B 持续双窗同框，放松与看见几乎同时。C 将两者分开。L11 提醒注意表演先后，但原卡的声音信息无法用于本次静音试剪。
+ <h3>D　看过画面再改一次</h3><p>右窗特写能读到笑，却失去星灯在画内的依据。同一时段使用偏向右窗的双人近景，保留星灯、伸出的手和右窗的眼睛。右边的表情比单人版小。</p></details></article>
+<section><h2>额外成本与限制</h2><p>三题合计，A 写三份首稿，B 额外比较九个候选，C 额外查询六次，D 针对三条 C 做一次返修。每组都输出 30 秒。初版发现前轮抢先到达缺口、角色越过窗台等问题，所有受影响版本统一修正。修复后的 C 作为返修基准。</p>
+<p>制作使用同一组手绘式二维图形，人物动作与受力为示意。没有测模型推理成本，渲染秒数不代表创作时间。完整包保留首次抽帧、修正记录、工时日志和方法文件。</p></section></details>
+<footer>960 × 540　/　24 fps　·　离线审片</footer>
+<script>const order=["1C", "1D", "1B", "1A", "2D", "2B", "2A", "2C", "3B", "3A", "3C", "3D"],clips=["clips/1C.mp4", "clips/1D.mp4", "clips/1B.mp4", "clips/1A.mp4", "clips/2D.mp4", "clips/2B.mp4", "clips/2A.mp4", "clips/2C.mp4", "clips/3B.mp4", "clips/3A.mp4", "clips/3C.mp4", "clips/3D.mp4"];
+const $=id=>document.getElementById(id),v=$('v'),note=$('note'),labels=['最想重看','最吸引人','最清楚','最有想象力','最值得制作'],notes=order.map(()=>''),votes=[{},{},{}],plays=[],first={},finished=new Set()
+let ix=0,rate=1,revealed=false
+function add(parent,tag,title){let x=document.createElement(tag);x.textContent=title;parent.append(x);return x}
+function button(id,title,fn,on){let x=add($(id),'button',title);x.onclick=fn;if(on)x.className='on'}
+function stats(){$('status').textContent='已播完 '+finished.size+' / 12'}
+function view(n,start=false){
+ ix=n;let g=Math.floor(n/4)
+ for(let id of ['sets','takes','votes'])$(id).replaceChildren()
+ for(let j=0;j<3;j++)button('sets','题 '+(j+1),()=>view(j*4,true),g===j)
+ for(let j=0;j<4;j++)button('takes','版 '+(j+1),()=>view(g*4+j,true),n%4===j)
+ $('next').textContent=n%4===0&&n<8?'下一题首条 →':'下一条 →'
+ $('label').textContent='题 '+(g+1)+'　/　版 '+(1+n%4)+'　·　合辑第 '+(n*10)+' 秒'
+ note.value=notes[n]
+ for(let key of labels){
+ let lab=add($('votes'),'label',key),sel=add(lab,'select','')
+ for(let opt of ['未选择','版 1','版 2','版 3','版 4','并列','都不选','没看懂'])add(sel,'option',opt)
+ sel.value=votes[g][key]||'未选择';sel.onchange=()=>votes[g][key]=sel.value
+ }
+ v.onloadedmetadata=()=>{v.playbackRate=rate;if(start)v.play().catch(()=>{})};v.src=clips[n];stats()
+}
+$('next').onclick=()=>{let q=[0,4,8,1,2,3,5,6,7,9,10,11];view(q[(q.indexOf(ix)+1)%12],true)}
+note.oninput=()=>notes[ix]=note.value
+$('time').onclick=()=>{note.value+=' ['+v.currentTime.toFixed(2)+' 秒] ';note.oninput();note.focus()}
+$('speed').onclick=()=>{rate=rate===1?.5:1;v.playbackRate=rate;$('speed').textContent=rate===1?'半速':'恢复原速'}
+v.onplaying=()=>{let g=Math.floor(ix/4)+1;if(!first[g])first[g]=order[ix];if(plays.at(-1)?.clip!==order[ix])plays.push({clip:order[ix],revealed})}
+v.onended=()=>{finished.add(order[ix]);stats()}
+$('memo').textContent=[0,1,2].map(i=>'题 '+(i+1)+'　'+order.slice(4*i,4*i+4).map((x,j)=>'版 '+(j+1)+' = '+x[1]).join('　')).join('\n')
+$('save').onclick=()=>{let f={order,first,plays,finished:[...finished],notes,votes,revealed};let a=document.createElement('a');a.download='009_PRE_review.json';a.href=URL.createObjectURL(new Blob([JSON.stringify(f,null,2)],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
+let videos=[],topic=-1
+function compare(g,t,scroll=true){
+ if(scroll)v.pause()
+ if(topic!==g){
+ topic=g;videos=[];$('compare').replaceChildren()
+ for(let l of 'ABCD'){
+ let key=(g+1)+l,p=add($('compare'),'div','');add(p,'small','题 '+(g+1)+'　/　'+l)
+ let c=add(p,'canvas','');c.width=480;c.height=270
+ let video=document.createElement('video');video.muted=true;video.playsInline=true;video.preload='auto'
+ video.onseeked=()=>{c.getContext('2d').drawImage(video,0,0,480,270);c.dataset.frame=Math.floor(video.currentTime*24)}
+ video.onloadedmetadata=()=>video.currentTime=(+$('seek').value+.3)/24
+ video.src=clips[order.indexOf(key)];videos.push(video)
+ }}
+ $('seek').value=Math.floor(t*24);$('seek').oninput();if(scroll)$('board').scrollIntoView()
+}
+$('seek').oninput=()=>{let i=+$('seek').value;$('clock').textContent=(i/24).toFixed(2)+' 秒 · 第 '+(i+1)+' 帧';for(let vv of videos)if(vv.readyState>=1)vv.currentTime=(i+.3)/24}
+$('reveal').ontoggle=()=>{if($('reveal').open){revealed=true;compare(Math.floor(ix/4),4.12,false)}}
+view(0)
+</script></html>

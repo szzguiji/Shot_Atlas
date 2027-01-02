@@ -1,0 +1,14 @@
+T, C (360, 86, 4, 4) (360, 3, 4, 4)
+shell [84]
+camera 0 snail vertices in frame first 1 before reveal 150
+camera 1 snail vertices in frame first 151 before reveal 0
+camera 2 snail vertices in frame first 1 before reveal 150
+1 rim x / shell x -2.06 -2.175
+35 rim x / shell x -2.577 -2.196
+86 rim x / shell x -1.882 -2.258
+112 rim x / shell x -2.573 -2.278
+160 rim x / shell x -2.06 -2.28
+235 rim x / shell x -2.643 -2.491
+289 rim x / shell x -3.043 -2.839
+360 rim x / shell x -3.693 -3.3
+verified matching early/master and late/story matrices

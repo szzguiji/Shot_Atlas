@@ -1,0 +1,4 @@
+A first ring >=1/100 px 0 0 min ring in wind 32 wheel max first 60 151
+B first ring >=1/100 px 114 114 min ring in wind 1157 wheel max first 60 8
+C first ring >=1/100 px 0 0 min ring in wind 700 wheel max first 60 2760
+D first ring >=1/100 px 103 103 min ring in wind 576 wheel max first 60 1527

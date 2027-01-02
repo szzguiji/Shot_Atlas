@@ -8,6 +8,8 @@
 
 ## 原创导演实验
 
+[TASK_009_PRE、009A–E 复盘](reports/TASK_009/README.md) · [《往这边一点》主剪](reports/TASK_009E/TASK_009E.mp4) · [两种揭示时机](reports/TASK_009E/TASK_009E_AB.mp4) · [可复用的创作方法](reports/TASK_009E/METHOD.md)
+
 [TASK_008A–E 总览与复盘](reports/TASK_008/README.md) · [创作流程](reports/TASK_008E/METHOD.md) · [《第四次换手》双版](reports/TASK_008D/TASK_008D_AB.mp4) · [《最后一块面包》三版](reports/TASK_008E/TASK_008E_ABC.mp4)
 
 从一句情境出发，记录选案依据，再检索拍法、制作动态分镜、复查误读。实验保留独立快照，不改变 Film 或正式检索入口。

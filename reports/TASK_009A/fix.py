@@ -1,0 +1,13 @@
+from pathlib import Path
+s=Path('draft.cjs').read_text().replace('t<7.98?6.66:8.45','t<7.98||mode!=="D"?6.66:8.45').replace('box(412,2','box(412,2')
+s=s.replace('let cut=e(6.41,7.13),join=e(7.43,9.43),finish=e(9.61,10.68)','let cut=e(6.36,6.99),join=e(7.45,9.12),finish=e(9.56,10.5),arc=e(6.91,7.47)-e(9.13,9.53)')
+s=s.replace('base+h*cut*92,246+cut*157','base+h*cut*74,246+cut*159').replace('base+h*100+h*cut*60,368+cut*158','base+h*90+h*cut*63,367+cut*232')
+s=s.replace('let x=480+h*(226*(1-join)+2*join),y=246-cut*75+join*43+finish*47,w=364+finish*142','let x=480+h*(226*(1-join)-2*join),y=246+cut*22+arc*h*135+finish*3,w=364+finish*111-68*arc')
+s=s.replace('paws(x-h*w*.29,y+w*.335,i,1.08,-h*.13)','if(i===0)paws(x-h*w*.29,y+w*.335-arc*234,i,1.05,arc*PI);else paws(x-h*w*.29,y+w*.335,i,1.05,-.12)')
+s=s.replace('if(t>10.46)for','if(t>9.52)l(480,268-wSafe(),480,268+wSafe(),3,ink);if(t>10.46)for').replace('function split(){','function wSafe(){return 128+39*e(9.56,10.5)}\nfunction split(){')
+s=s.replace('if(i===0)paws(x-h*w*.29,y+w*.335-arc*234,i,1.05,arc*PI);else paws(x-h*w*.29,y+w*.335,i,1.05,-.12)','if(i===0)paws(x-h*w*.29,y-w*.33,i,1.05,PI);else paws(x-h*w*.29,y+w*.335,i,1.05,-.12)')
+s=s.replace('let push=e(9.88,10.59),move=e(10.44,11.4)','let push=e(9.74,10.37),move=e(10.42,11.25)')
+s=s.replace("t<7.23?'stare':t<8.75?'down':'smile'","t<7.23?'stare':t<8.75?'open':'smile'").replace('if(t>=5.5){','if(t>=5.5){')
+s=s.replace("if(t>7.28)dir=-h","if(t>7.28)dir=-h")
+s=s.replace('if(half)l(0,-140,0,140,3','if(half)l(0,-140,0,140,4')
+Path('film.cjs').write_text(s)
