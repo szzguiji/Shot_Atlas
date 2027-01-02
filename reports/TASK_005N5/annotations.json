@@ -1,0 +1,10 @@
+[
+{"id":1,"camera":"wide","parents":[],"verdict":"pass","observation":"悟空在左，贝吉塔立在柱前。","action":"保留人物左右关系，柱身另以三维尺度为准。"},
+{"id":2,"camera":"shoulder","parents":[1],"verdict":"pass","observation":"守方肩背占右侧前景，来拳逼近。","action":"保留遮挡。"},
+{"id":3,"camera":"rail","parents":[2],"verdict":"pass","observation":"巨拳逼近，左下只剩局部头发。","action":"本格允许看不清是否命中，交给下一格回答。"},
+{"id":4,"camera":"over","parents":[1,3],"verdict":"pass","observation":"俯视两人已错开，拳与柱之间留白。","action":"保留为动作参照。不能从画面读出厘米数。"},
+{"id":5,"camera":"touch","parents":[4],"verdict":"fail","observation":"贝吉塔突然屈膝下潜并以手撑地。","action":"保持第4格侧移和站姿，保留拳锋接石。"},
+{"id":6,"camera":"crack","parents":[],"verdict":"pass","observation":"裂纹独立出现，无人物。","action":"姿势返修无需波及本格。"},
+{"id":7,"camera":"exit","parents":[6],"verdict":"pass","observation":"拳头从破口穿出，碎石向外。","action":"保留穿出特写。若改柱体或拳路须重审。"},
+{"id":8,"camera":"back","parents":[1,5,7],"verdict":"fail","observation":"人物已起身并站到悟空身后画面左侧，柱身显窄。","action":"先改第5格，再将贝吉塔放回近侧，补足前后位置依据，按相机投影核对柱宽。"}
+]

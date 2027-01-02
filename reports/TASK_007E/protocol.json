@@ -1,0 +1,7 @@
+{
+ "comparison":"007B–D inspired edit vs reference edit. All silent, 30 fps, half-open local frame numbers. Per pair one shared source, no extensions or regenerated shots. One automatic assembly per variant, identical 60 second wall budget per edit excluding shared material production. Log actual time. No tuning beyond fixing technical failures.",
+ "action":{"origin":"1000020704.mp4 +49s","ref":[[76,346,270]],"alt":[[76,235,159],[235,273,26],[273,289,16],[289,304,23],[304,314,14],[314,346,32]],"question":"拳头最后打到了什么？你凭哪个动作判断？","checks":"柱子、避让、落拳是否按顺序可见。对照289–313源帧的屏幕时间和重复帧风险。"},
+ "comedy":{"origin":"shared procedural master 240 frames","ref":[[0,60,"wide"],[60,102,"plate"],[102,154,"right"],[154,240,"wide"]],"alt":[[0,60,"wide"],[60,102,"plate"],[102,154,"pair"],[154,240,"wide"]],"question":"谁先发现了什么？你在何时改变了对这只爪子意图的判断？","checks":"醒来至改向时能否同看眼睛、爪子与盘子。表情大小损失。"},
+ "doc":{"origin":"志愿军凿冰.mp4 +95s","ref":[[18,364,346]],"alt":[[239,285,46],[18,239,221],[285,364,79]],"question":"这群人在哪儿、做了哪两类事？哪些细节你无法确认？","checks":"首个场地全景和作业细节顺序。不得把不同镜头解释为同一地点同一工程步骤的证明。"},
+ "gate":"两类任务有可复查收益且无新增关键误读才纳入默认。画面证据与观众理解分开，作者不得计入独立观众。"
+}

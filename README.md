@@ -6,7 +6,17 @@
 
 [通用拆解方法 1.3](METHOD.md) 先沿全片寻找变化，再分别挑出值得暂停、值得连看和值得细听的地方，最后结合剧情判断哪种设计最值得学。
 
+## 从拆解到导演选择
+
+[005F–007E 成果索引与复盘](reports/TASK_007/README.md) · [《伞往回走》三种取景](reports/TASK_007C/TASK_007C.html) · [三维预演与切点对照](reports/TASK_007D/preview.mp4) · [《最后一贯》双人版](reports/TASK_007E/2X.mp4) / [单人版](reports/TASK_007E/2Y.mp4)
+
+先看人物何时发现问题，再看全景何时回来。两版差 28 帧，退步的起点落在不同景别里。HTML 请下载后打开。以上是独立创作实验，Film 仍为 V2.2。
+
 ## 漫画拆解与原创分镜
+
+[视点交接](reports/TASK_005F/STUDY.md) · [翻页与视线](reports/TASK_005G/TASK_005G.md) · [战斗编舞](reports/TASK_005H/TASK_005H.md) · [表演与声音](reports/TASK_005L/TASK_005L.md) · [分镜依赖检查](reports/TASK_005N5/README.txt)
+
+[山王战的传球与击掌](reports/TASK_006/TASK_006.md) · [比分、时钟和情绪曲线](reports/TASK_006A/TASK_006A.md)
 
 [通用漫画拆解法](reports/TASK_005A/COMICS.md) · [《七龙珠》第16、17卷精读](reports/TASK_005B/READING.md) · [动作与构图](reports/TASK_005C/STUDY.md) · [长战斗编排](reports/TASK_005D/STUDY.md)
 
@@ -84,3 +94,4 @@
 这是方法示例，不属于实片案例。完整流程见 [通用拆解方法](METHOD.md)，实际记录可用 [拆解模板](templates/analysis.md)。[项目执行说明](AGENTS.md) 规定默认行为。
 
 [001 图解与分镜定位](cases/001/visual.md) · [导演经验卡 JSON](cases/001/cards.json) · [半秒取样 CSV](cases/001/samples.csv)
+

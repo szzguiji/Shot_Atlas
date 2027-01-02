@@ -1,0 +1,155 @@
+[
+  {
+    "repo": "HKUDS/ViMax",
+    "ref": "1226bae9cbbf71d2b0d5181053b8bb938d47c7f5",
+    "path": "pipelines/script2video_pipeline.py",
+    "a": 46,
+    "b": 58,
+    "desc": "按机位分组并列出其他相机依赖的镜头",
+    "url": "https://github.com/HKUDS/ViMax/blob/1226bae9cbbf71d2b0d5181053b8bb938d47c7f5/pipelines/script2video_pipeline.py#L46-L58"
+  },
+  {
+    "repo": "HKUDS/ViMax",
+    "ref": "1226bae9cbbf71d2b0d5181053b8bb938d47c7f5",
+    "path": "pipelines/script2video_pipeline.py",
+    "a": 355,
+    "b": 376,
+    "desc": "等待上游首帧并定位参考图",
+    "url": "https://github.com/HKUDS/ViMax/blob/1226bae9cbbf71d2b0d5181053b8bb938d47c7f5/pipelines/script2video_pipeline.py#L355-L376"
+  },
+  {
+    "repo": "HKUDS/ViMax",
+    "ref": "1226bae9cbbf71d2b0d5181053b8bb938d47c7f5",
+    "path": "agents/camera_image_generator.py",
+    "a": 231,
+    "b": 268,
+    "desc": "检测重复、引用错误和循环",
+    "url": "https://github.com/HKUDS/ViMax/blob/1226bae9cbbf71d2b0d5181053b8bb938d47c7f5/agents/camera_image_generator.py#L231-L268"
+  },
+  {
+    "repo": "HKUDS/ViMax",
+    "ref": "1226bae9cbbf71d2b0d5181053b8bb938d47c7f5",
+    "path": "utils/image_selection.py",
+    "a": 5,
+    "b": 23,
+    "desc": "默认两张候选，配置可修改",
+    "url": "https://github.com/HKUDS/ViMax/blob/1226bae9cbbf71d2b0d5181053b8bb938d47c7f5/utils/image_selection.py#L5-L23"
+  },
+  {
+    "repo": "HKUDS/ViMax",
+    "ref": "1226bae9cbbf71d2b0d5181053b8bb938d47c7f5",
+    "path": "agents/best_image_selector.py",
+    "a": 15,
+    "b": 46,
+    "desc": "以角色与空间一致性指导视觉比较",
+    "url": "https://github.com/HKUDS/ViMax/blob/1226bae9cbbf71d2b0d5181053b8bb938d47c7f5/agents/best_image_selector.py#L15-L46"
+  },
+  {
+    "repo": "HKUDS/ViMax",
+    "ref": "1226bae9cbbf71d2b0d5181053b8bb938d47c7f5",
+    "path": "pipelines/script2video_pipeline.py",
+    "a": 619,
+    "b": 657,
+    "desc": "仅一张有效时直接选择，多张时使用视觉模型",
+    "url": "https://github.com/HKUDS/ViMax/blob/1226bae9cbbf71d2b0d5181053b8bb938d47c7f5/pipelines/script2video_pipeline.py#L619-L657"
+  },
+  {
+    "repo": "Guo-astro/openmontage",
+    "ref": "cdf36a075870201b164c1d865c00dbf7243c9ac0",
+    "path": "lib/pipeline_loader.py",
+    "a": 125,
+    "b": 150,
+    "desc": "从制作流程清单推导阶段顺序",
+    "url": "https://github.com/Guo-astro/openmontage/blob/cdf36a075870201b164c1d865c00dbf7243c9ac0/lib/pipeline_loader.py#L125-L150"
+  },
+  {
+    "repo": "Guo-astro/openmontage",
+    "ref": "cdf36a075870201b164c1d865c00dbf7243c9ac0",
+    "path": "lib/pipeline_loader.py",
+    "a": 187,
+    "b": 222,
+    "desc": "按阶段取用技能和审阅重点",
+    "url": "https://github.com/Guo-astro/openmontage/blob/cdf36a075870201b164c1d865c00dbf7243c9ac0/lib/pipeline_loader.py#L187-L222"
+  },
+  {
+    "repo": "Guo-astro/openmontage",
+    "ref": "cdf36a075870201b164c1d865c00dbf7243c9ac0",
+    "path": "lib/checkpoint.py",
+    "a": 124,
+    "b": 155,
+    "desc": "校验适用阶段的必要产物及提案状态",
+    "url": "https://github.com/Guo-astro/openmontage/blob/cdf36a075870201b164c1d865c00dbf7243c9ac0/lib/checkpoint.py#L124-L155"
+  },
+  {
+    "repo": "Guo-astro/openmontage",
+    "ref": "cdf36a075870201b164c1d865c00dbf7243c9ac0",
+    "path": "lib/checkpoint.py",
+    "a": 304,
+    "b": 368,
+    "desc": "处理前置阶段要求",
+    "url": "https://github.com/Guo-astro/openmontage/blob/cdf36a075870201b164c1d865c00dbf7243c9ac0/lib/checkpoint.py#L304-L368"
+  },
+  {
+    "repo": "Guo-astro/openmontage",
+    "ref": "cdf36a075870201b164c1d865c00dbf7243c9ac0",
+    "path": "lib/checkpoint.py",
+    "a": 369,
+    "b": 440,
+    "desc": "保留被取代的记录并合并决策日志",
+    "url": "https://github.com/Guo-astro/openmontage/blob/cdf36a075870201b164c1d865c00dbf7243c9ac0/lib/checkpoint.py#L369-L440"
+  },
+  {
+    "repo": "JuneYaooo/rea-video",
+    "ref": "52d2e0a2007272dc565961aba6fd198feba99139",
+    "path": "rea_video/shots.py",
+    "a": 175,
+    "b": 200,
+    "desc": "候选镜头边界检测",
+    "url": "https://github.com/JuneYaooo/rea-video/blob/52d2e0a2007272dc565961aba6fd198feba99139/rea_video/shots.py#L175-L200"
+  },
+  {
+    "repo": "JuneYaooo/rea-video",
+    "ref": "52d2e0a2007272dc565961aba6fd198feba99139",
+    "path": "rea_video/shots.py",
+    "a": 288,
+    "b": 305,
+    "desc": "短镜头合并和短插入例外",
+    "url": "https://github.com/JuneYaooo/rea-video/blob/52d2e0a2007272dc565961aba6fd198feba99139/rea_video/shots.py#L288-L305"
+  },
+  {
+    "repo": "JuneYaooo/rea-video",
+    "ref": "52d2e0a2007272dc565961aba6fd198feba99139",
+    "path": "rea_video/review.py",
+    "a": 126,
+    "b": 148,
+    "desc": "按不确定性与分歧提高复核优先级",
+    "url": "https://github.com/JuneYaooo/rea-video/blob/52d2e0a2007272dc565961aba6fd198feba99139/rea_video/review.py#L126-L148"
+  },
+  {
+    "repo": "JuneYaooo/rea-video",
+    "ref": "52d2e0a2007272dc565961aba6fd198feba99139",
+    "path": "rea_video/review.py",
+    "a": 367,
+    "b": 388,
+    "desc": "回填逐镜审阅结果",
+    "url": "https://github.com/JuneYaooo/rea-video/blob/52d2e0a2007272dc565961aba6fd198feba99139/rea_video/review.py#L367-L388"
+  },
+  {
+    "repo": "JuneYaooo/rea-video",
+    "ref": "52d2e0a2007272dc565961aba6fd198feba99139",
+    "path": "rea_video/videomd.py",
+    "a": 160,
+    "b": 166,
+    "desc": "标识观察与推断",
+    "url": "https://github.com/JuneYaooo/rea-video/blob/52d2e0a2007272dc565961aba6fd198feba99139/rea_video/videomd.py#L160-L166"
+  },
+  {
+    "repo": "JuneYaooo/rea-video",
+    "ref": "52d2e0a2007272dc565961aba6fd198feba99139",
+    "path": "rea_video/videomd.py",
+    "a": 199,
+    "b": 218,
+    "desc": "保存单镜证据和推断",
+    "url": "https://github.com/JuneYaooo/rea-video/blob/52d2e0a2007272dc565961aba6fd198feba99139/rea_video/videomd.py#L199-L218"
+  }
+]

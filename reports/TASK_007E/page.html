@@ -1,0 +1,57 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shot Atlas · 007E 盲看与复核</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101b23;color:#e7efed;font:16px/1.75 system-ui}main{margin:auto;max-width:1050px;padding:3% 4% 8%}small,b,summary{color:#fbbe7a}h1,h2,h3{line-height:1.35}section,details{border-top:1px solid #45606d;margin-top:26px;padding-top:18px}nav{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}button,textarea,select{font:inherit;background:#213746;color:#edf4f3;border:1px solid #4a6472;padding:6px 13px;border-radius:6px}button,summary,select{cursor:pointer}button.on,button:hover{background:#ffbf75;color:#122630}textarea{width:100%;margin:6px 0}video{width:100%;max-height:52vh;background:black;display:block}article{display:grid;grid-template-columns:1.45fr 1fr;gap:22px}p{margin:10px 0}summary{font-weight:700;font-size:20px}table{border-collapse:collapse;width:100%}td,th{text-align:left;border-bottom:1px solid #3e5665;padding:9px}img{width:100%;display:block}.muted{color:#abd0ce;font-size:14px}#note{min-height:28px}header{display:flex;justify-content:space-between;flex-wrap:wrap}.accent{background:#203744;padding:16px 20px;border-radius:8px}#cards{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}figure{margin:0}figcaption{font-size:14px;color:#b2cecf}@media(max-width:760px){article{display:block}td,th{font-size:13px;padding:4px}#cards{display:block}h1{font-size:25px}}
+</style>
+<main><header><small>SHOT ATLAS　 /　 007E</small><small>3 题　6 段　30 fps　无声</small></header>
+<h1>哪一版让你看懂了转折？</h1>
+<p>先看每题随机排在前面的版本，写下发生了什么，再看同题另一版。请先别展开下方结论。计时以单片为准。</p>
+<div id="app" hidden>
+<nav id="tabs"></nav>
+<article><div><video controls playsinline preload="metadata" id="player"></video>
+<nav><button onclick="at(-1)">−1 帧</button><button onclick="at(1)">+1 帧</button><button onclick="stamp()">记下时刻</button><button onclick="nextClip()">下一段</button></nav></div>
+<div><b id="name"></b><p id="prompt"></p><textarea id="answer" rows="4" placeholder="先自由复述。哪一刻最有感觉？哪里看不清或读错了？"></textarea>
+<label>本题更清楚的一版　<select id="vote"><option>未选</option><option>X</option><option>Y</option><option>没有差别</option><option>都不清楚</option></select></label>
+<nav><button onclick="save()">导出本次记录</button></nav><div class="muted" id="note">仅存在当前页面，刷新会清空。首次顺序自动记录。</div></div></article></div>
+<noscript>请用本地浏览器打开以启用视频。报告和对照帧仍可直接查看。</noscript>
+<details><summary>审片后展开　 /　 揭晓版本与研究结论</summary>
+<h2>《最后一贯》保留双人镜头。另两题保留原剪。</h2>
+<p class="accent">本轮只建议把一个问题加入审片清单——转折发生时，观众能同时看到判断所需的对象吗？喜剧题有直接的同框收益。纪实题的全景前移牺牲了后半段衔接，动作题的减速大部分花在接触之外。没有一项新剪法通过跨两类题目的正式采用门槛。</p>
+<table><tr><th>题目</th><th>原有对照</th><th>改动版</th><th>作者选择</th></tr>
+<tr><td>01　雪中交手</td><td>1X 原速</td><td>1Y 局部重定时</td><td>1X</td></tr>
+<tr><td>02　最后一贯</td><td>2Y 单人反应</td><td>2X 双人反应</td><td>2X</td></tr>
+<tr><td>03　冰上作业</td><td>3X 原顺序</td><td>3Y 全景开场</td><td>3X</td></tr></table>
+<p class="muted">以下每对截图取同一个输出时刻。选择依据是作者自评，尚未收集观众票数。</p>
+<div id="cards">@@cards@@</div>
+<section><h2>01　给了更多时间，哪几帧真正受益？</h2>
+<p>女方靠近柱子，闪开来拳，拳头落到柱角。1Y 从雪地脚步段取走 12 帧，分配给闪避与落拳。原素材局部帧 289–313 的 25 幅画面从 0.833 秒延至 1.233 秒。逐帧检查，拳头贴柱最明确的 307–309 只从 3 帧变成 4 帧，即 0.100 → 0.133 秒。1Y 其余新增的 11 帧都在这个窗口之外。</p>
+<p><b>代价</b>　脚步段从 38 帧压到 26 帧。画面通过跳帧和重复帧调整，容易出现节奏不匀。两版都交代柱子、闪避和结果。原速版保留了脚下的发力过程，我更愿意留下它。不能用整段变长推断冲击更强。</p>
+<p class="muted">复核点　1X 第 231–233 帧，1Y 第 228–231 帧。柱角接触由画面判读，不能据此证明拍摄时真的击中物体。</p></section>
+<section><h2>02　笑点落在爪子改变方向的瞬间</h2>
+<p>黑白猫先把盘子往自己这边拖。橘猫睁眼，黑白猫停手，接着把盘子推给橘猫，最后才挤出笑脸。若观众只看到“送寿司”，喜剧就少了临时改主意的那层意思。</p>
+<p><b>唯一变化</b>　输出第 102–153 帧，2Y 切橘猫单人近景，2X 留双人中景。2X 多了 52 帧，也就是 1.73 秒，可以同时看见两张脸、爪子和盘子。这个区间包含睁眼、僵住和反向推动的开头。2Y 的橘猫脸部线性尺寸约为 2X 的 1.71 倍，惊醒更醒目，却在观众判断动机的时刻遮掉了另一只猫的反应。</p>
+<p><b>保留 2X</b>　这题的判断依赖两个角色之间的关系。可验证的是同框时长。观众会不会笑，仍要从首次观看的自由复述和反应判断。</p></section>
+<section><h2>03　开场更清楚，后半段却少了一座桥</h2>
+<p>两版使用完全相同的 346 个源帧，各用一次。3X 先看人挥工具，再看工具入冰，约 7.37 秒才给出工作区域全景，然后切到木框旁的作业。3Y 将这 46 帧全景移至开头。场地更早出现，但入冰细节现在直接接木框旁的人，缺少从局部回到整体的过渡。</p>
+<p><b>保留 3X</b>　若题目只问“地点在哪里”，3Y 更直接。此题还要交代两类劳动之间的关系，3X 的中间全景对我更有用。两版都无法证明连续工序、同一地点或史料真实性，不能将镜头相邻当作历史证据。原片上方标识保留，下方字幕区统一遮挡，避免打乱的解说干扰顺序测试。</p></section>
+<section><h2>实验记录与采用边界</h2>
+<p>007A 预设门槛为在至少两类题目出现可复核收益，并且不新增关键误读。这里测试了三种不同改动，每种仅对应一题。即便三题都胜，也不足以单独验证某个具体剪法能跨题材复用。007B 的检测工具没有参与本次人工选定的片段，不能把这些结果归因给检测器。未修改 Shot Atlas 正式仓库。</p>
+<table><tr><th>版本</th><th>长度</th><th>自动组装用时</th><th>锁定后重剪</th></tr>@@time@@</table>
+<p>每版允许一次自动组装，时间上限均为 60 秒。表中用时包含读取、裁切及编码。素材准备、设计和评审没有分开计时，实际人工时间未做等时控制。返工指输出后修改剪辑表并重新出片，技术预览与校验不算。单轮设计没有提供有效返工率对照。</p>
+<p>两组已有视频使用原剪辑作为强对照。喜剧使用新绘制的同一套程序动画，单人反应版是为本题设计的常规剪法。它们代表三项局部决策，不能推断整套流程的优劣。作者知道版本身份。盲看页隐藏映射，后看版本可能受先看版本影响，宜优先比较不同人首次看见的版本。</p>
+<h3>如何判断首次观看记录</h3>
+<p>先看自由复述。动作题若误认拳打到了人，喜剧题若认为从头就在主动分享，纪实题若把两个工位猜成已证实的连续工序，都应单列。另记第一次看懂的时刻、情绪落点和不确定处，避免把“更喜欢”当作“看懂了”。</p>
+<p class="muted">片源　1000020704.mp4 从 49 秒起编号，取 [76,346)。志愿军凿冰.mp4 从 95 秒起编号，取 [18,364)。取样以 OpenCV 定位后解码顺序为准。纪实取自 007B 同一文件的另一段。两份上传素材均只作本次私人剪辑比较。三组静音，未评价声音先入或音乐。独立试题指新任务与未用片段，不代表独立外部评委。</p></section>
+</details>
+<script>
+const $=id=>document.getElementById(id),vid=$('player'),data=@@video@@,prompts=['最后一击落在哪里？哪个动作让你确定？','盘子怎么移动的？你认为两只猫分别想做什么？','画面里的人在哪里？做了哪两类事？哪些联系不能确定？'],order=[],notes={},votes={},historySeen=[];
+for(let n of ['1','2','3'])order.push(...(Math.random()<.5?[n+'X',n+'Y']:[n+'Y',n+'X']))
+let id=''
+function openClip(k){if(id){notes[id]=$('answer').value;votes[id[0]]=$('vote').value}id=k;vid.pause();vid.src=data[k];$('name').textContent='TAKE　'+id;$('answer').value=notes[k]||'';$('vote').value=votes[k[0]]||'未选';$('prompt').textContent=prompts[+k[0]-1];for(let b of $('tabs').children)b.classList.toggle('on',b.textContent===k)}
+vid.onplay=()=>{if(!historySeen.includes(id))historySeen.push(id)}
+function nextClip(){openClip(order[(order.indexOf(id)+1)%6])}
+function at(n){vid.pause();if(vid.duration)vid.currentTime=Math.max(0,Math.min(vid.duration-1/30,(Math.round(vid.currentTime*30)+n)/30))}
+function stamp(){vid.pause();$('answer').value+=' ['+vid.currentTime.toFixed(2)+' s] ';$('answer').focus()}
+function save(){notes[id]=$('answer').value;votes[id[0]]=$('vote').value;let a=document.createElement('a');a.download='TASK_007E_review.json';a.href=URL.createObjectURL(new Blob([JSON.stringify({order,historySeen,notes,votes},null,2)],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
+for(let k of order){let b=document.createElement('button');b.textContent=k;b.onclick=()=>openClip(k);$('tabs').append(b)}
+openClip(order[0]);$('app').hidden=false
+</script></html>
