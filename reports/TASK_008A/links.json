@@ -1,0 +1,632 @@
+[
+  {
+    "start": "34",
+    "end": "56",
+    "change": "需扩大可见范围",
+    "routes": {
+      "fixed": true,
+      "moving": true,
+      "cut": false,
+      "subjectScale": false
+    },
+    "anchor": "旧中心和入边侧",
+    "avoid": "起幅 LS 泄露人数",
+    "patterns": [
+      "SQ-14",
+      "SQ-12"
+    ],
+    "id": "CP-01"
+  },
+  {
+    "start": "56",
+    "end": "345",
+    "change": "可同级",
+    "routes": {
+      "fixed": true,
+      "moving": true,
+      "cut": true,
+      "subjectScale": false
+    },
+    "anchor": "前后排短暂叠放",
+    "avoid": "CU 丢第二人",
+    "patterns": [
+      "SQ-16",
+      "SQ-17"
+    ],
+    "id": "CP-02"
+  },
+  {
+    "start": "56",
+    "end": "56",
+    "change": "宜保持",
+    "routes": {
+      "fixed": false,
+      "moving": true,
+      "cut": false,
+      "subjectScale": false
+    },
+    "anchor": "近桩远山",
+    "avoid": "CU 无速度参照",
+    "patterns": [
+      "SQ-16",
+      "SQ-06"
+    ],
+    "id": "CP-03"
+  },
+  {
+    "start": "45",
+    "end": "56",
+    "change": "可只换面",
+    "routes": {
+      "fixed": false,
+      "moving": true,
+      "cut": true,
+      "subjectScale": true
+    },
+    "anchor": "跑向和侧景",
+    "avoid": "ECU 丢地点",
+    "patterns": [
+      "SQ-02",
+      "SQ-17"
+    ],
+    "id": "CP-04"
+  },
+  {
+    "start": "56",
+    "end": "45",
+    "change": "遮后可收",
+    "routes": {
+      "fixed": true,
+      "moving": true,
+      "cut": false,
+      "subjectScale": true
+    },
+    "anchor": "路缘和再现标记",
+    "avoid": "CU 挡完车辙",
+    "patterns": [
+      "SQ-18",
+      "SQ-16"
+    ],
+    "id": "CP-05"
+  },
+  {
+    "start": "45",
+    "end": "45",
+    "change": "局部短时增大",
+    "routes": {
+      "fixed": true,
+      "moving": true,
+      "cut": true,
+      "subjectScale": true
+    },
+    "anchor": "脚底和支点",
+    "avoid": "ECU 只见脚",
+    "patterns": [
+      "SQ-11",
+      "SQ-06"
+    ],
+    "id": "CP-06"
+  },
+  {
+    "start": "12",
+    "end": "23",
+    "change": "需放宽或上移",
+    "routes": {
+      "fixed": false,
+      "moving": true,
+      "cut": true,
+      "subjectScale": true
+    },
+    "anchor": "嘴和眼线",
+    "avoid": "起幅 MS 泄露眼神",
+    "patterns": [
+      "SQ-02",
+      "SQ-14"
+    ],
+    "id": "CP-07"
+  },
+  {
+    "start": "45",
+    "end": "67",
+    "change": "目标需缩小",
+    "routes": {
+      "fixed": true,
+      "moving": true,
+      "cut": false,
+      "subjectScale": true
+    },
+    "anchor": "尾迹末端",
+    "avoid": "CU 截掉方向",
+    "patterns": [
+      "SQ-14",
+      "SQ-02"
+    ],
+    "id": "CP-08"
+  },
+  {
+    "start": "48",
+    "end": "28",
+    "change": "可同级",
+    "routes": {
+      "fixed": true,
+      "moving": true,
+      "cut": true,
+      "subjectScale": false
+    },
+    "anchor": "路径和终点文字",
+    "avoid": "ELS 字太小",
+    "patterns": [
+      "SQ-17",
+      "SQ-15"
+    ],
+    "id": "CP-09"
+  },
+  {
+    "start": "23",
+    "end": "67",
+    "change": "需放宽",
+    "routes": {
+      "fixed": false,
+      "moving": true,
+      "cut": true,
+      "subjectScale": false
+    },
+    "anchor": "装置连接处",
+    "avoid": "CU 收尾不见载体",
+    "patterns": [
+      "SQ-14",
+      "SQ-02"
+    ],
+    "id": "CP-10"
+  },
+  {
+    "start": "45",
+    "end": "45",
+    "change": "宜保持",
+    "routes": {
+      "fixed": true,
+      "moving": false,
+      "cut": false,
+      "subjectScale": false
+    },
+    "anchor": "反走余地",
+    "avoid": "CU 丢肩胯",
+    "patterns": [
+      "SQ-16",
+      "SQ-05"
+    ],
+    "id": "CP-11"
+  },
+  {
+    "start": "56",
+    "end": "34",
+    "change": "需收紧",
+    "routes": {
+      "fixed": false,
+      "moving": true,
+      "cut": false,
+      "subjectScale": true
+    },
+    "anchor": "头前余量",
+    "avoid": "ECU 裁掉前方",
+    "patterns": [
+      "SQ-01",
+      "SQ-03"
+    ],
+    "id": "CP-12"
+  },
+  {
+    "start": "56",
+    "end": "56",
+    "change": "可保持",
+    "routes": {
+      "fixed": true,
+      "moving": true,
+      "cut": true,
+      "subjectScale": true
+    },
+    "anchor": "坡顶与净空",
+    "avoid": "CU 失去标尺",
+    "patterns": [
+      "SQ-11",
+      "SQ-16"
+    ],
+    "id": "CP-13"
+  },
+  {
+    "start": "45",
+    "end": "45",
+    "change": "宜保持",
+    "routes": {
+      "fixed": true,
+      "moving": true,
+      "cut": false,
+      "subjectScale": true
+    },
+    "anchor": "后方通道",
+    "avoid": "CU 只见跑者",
+    "patterns": [
+      "SQ-12",
+      "SQ-16"
+    ],
+    "id": "CP-14"
+  },
+  {
+    "start": "34",
+    "end": "34",
+    "change": "宜保持",
+    "routes": {
+      "fixed": false,
+      "moving": true,
+      "cut": false,
+      "subjectScale": false
+    },
+    "anchor": "面侧街灯",
+    "avoid": "ECU 无外界",
+    "patterns": [
+      "SQ-16",
+      "SQ-06"
+    ],
+    "id": "CP-15"
+  },
+  {
+    "start": "67",
+    "end": "56",
+    "change": "可接近",
+    "routes": {
+      "fixed": true,
+      "moving": true,
+      "cut": false,
+      "subjectScale": true
+    },
+    "anchor": "两条汇聚线",
+    "avoid": "MS 裁掉地面",
+    "patterns": [
+      "SQ-03",
+      "SQ-01"
+    ],
+    "id": "CP-16"
+  },
+  {
+    "start": "48",
+    "end": "12",
+    "change": "需排除外框",
+    "routes": {
+      "fixed": false,
+      "moving": true,
+      "cut": true,
+      "subjectScale": true
+    },
+    "anchor": "初始桌沿",
+    "avoid": "开场 ECU 无尺度",
+    "patterns": [
+      "SQ-13",
+      "SQ-04"
+    ],
+    "id": "CP-17"
+  },
+  {
+    "start": "67",
+    "end": "67",
+    "change": "宜保持",
+    "routes": {
+      "fixed": false,
+      "moving": true,
+      "cut": false,
+      "subjectScale": false
+    },
+    "anchor": "道路与画边",
+    "avoid": "CU 无长线",
+    "patterns": [
+      "SQ-16",
+      "SQ-08"
+    ],
+    "id": "CP-18"
+  },
+  {
+    "start": "45",
+    "end": "56",
+    "change": "按布局放开",
+    "routes": {
+      "fixed": false,
+      "moving": true,
+      "cut": true,
+      "subjectScale": false
+    },
+    "anchor": "桌角和椅背",
+    "avoid": "CU 不见分区",
+    "patterns": [
+      "SQ-02",
+      "SQ-14"
+    ],
+    "id": "CP-19"
+  },
+  {
+    "start": "45",
+    "end": "28",
+    "change": "宜突出所选",
+    "routes": {
+      "fixed": true,
+      "moving": true,
+      "cut": true,
+      "subjectScale": true
+    },
+    "anchor": "同排邻项",
+    "avoid": "起幅 ECU 无选择",
+    "patterns": [
+      "SQ-15",
+      "SQ-17"
+    ],
+    "id": "CP-20"
+  },
+  {
+    "start": "56",
+    "end": "34",
+    "change": "宜收紧",
+    "routes": {
+      "fixed": false,
+      "moving": true,
+      "cut": true,
+      "subjectScale": true
+    },
+    "anchor": "远脸与近肩",
+    "avoid": "ECU 丢对方",
+    "patterns": [
+      "SQ-03",
+      "SQ-09"
+    ],
+    "id": "CP-21"
+  },
+  {
+    "start": "56",
+    "end": "45",
+    "change": "落定可收",
+    "routes": {
+      "fixed": true,
+      "moving": true,
+      "cut": true,
+      "subjectScale": true
+    },
+    "anchor": "地平线和支面",
+    "avoid": "ECU 不知落点",
+    "patterns": [
+      "SQ-10",
+      "SQ-11"
+    ],
+    "id": "CP-22"
+  },
+  {
+    "start": "34",
+    "end": "67",
+    "change": "需放宽",
+    "routes": {
+      "fixed": true,
+      "moving": true,
+      "cut": true,
+      "subjectScale": true
+    },
+    "anchor": "路缘和远山",
+    "avoid": "MS 结尾无全貌",
+    "patterns": [
+      "SQ-14",
+      "SQ-02"
+    ],
+    "id": "CP-23"
+  },
+  {
+    "start": "67",
+    "end": "56",
+    "change": "保持整群",
+    "routes": {
+      "fixed": true,
+      "moving": true,
+      "cut": false,
+      "subjectScale": false
+    },
+    "anchor": "领先者身后空隙",
+    "avoid": "CU 隔离个体",
+    "patterns": [
+      "SQ-16",
+      "SQ-05"
+    ],
+    "id": "CP-24"
+  },
+  {
+    "start": "56",
+    "end": "45",
+    "change": "可保持",
+    "routes": {
+      "fixed": true,
+      "moving": true,
+      "cut": true,
+      "subjectScale": true
+    },
+    "anchor": "亮地斜影",
+    "avoid": "CU 影子出框",
+    "patterns": [
+      "SQ-17",
+      "SQ-18"
+    ],
+    "id": "CP-25"
+  },
+  {
+    "start": "04",
+    "end": "34",
+    "change": "只需解遮",
+    "routes": {
+      "fixed": true,
+      "moving": true,
+      "cut": false,
+      "subjectScale": true
+    },
+    "anchor": "隔板窄边",
+    "avoid": "ELS 读不清答案",
+    "patterns": [
+      "SQ-18",
+      "SQ-16"
+    ],
+    "id": "CP-26"
+  },
+  {
+    "start": "45",
+    "end": "45",
+    "change": "宜同级",
+    "routes": {
+      "fixed": false,
+      "moving": true,
+      "cut": true,
+      "subjectScale": false
+    },
+    "anchor": "共同台面",
+    "avoid": "ECU 无法比较",
+    "patterns": [
+      "SQ-16",
+      "SQ-05"
+    ],
+    "id": "CP-27"
+  },
+  {
+    "start": "34",
+    "end": "34",
+    "change": "固定取景",
+    "routes": {
+      "fixed": true,
+      "moving": false,
+      "cut": false,
+      "subjectScale": false
+    },
+    "anchor": "旧轮廓和扩散区",
+    "avoid": "ECU 碎片出框",
+    "patterns": [
+      "SQ-16",
+      "SQ-11"
+    ],
+    "id": "CP-28"
+  },
+  {
+    "start": "34",
+    "end": "34",
+    "change": "宜保持",
+    "routes": {
+      "fixed": true,
+      "moving": false,
+      "cut": false,
+      "subjectScale": true
+    },
+    "anchor": "两肩间亮缝",
+    "avoid": "分切 CU 不见缝",
+    "patterns": [
+      "SQ-16",
+      "SQ-09"
+    ],
+    "id": "CP-29"
+  },
+  {
+    "start": "03",
+    "end": "03",
+    "change": "可换肩不换档",
+    "routes": {
+      "fixed": false,
+      "moving": true,
+      "cut": true,
+      "subjectScale": true
+    },
+    "anchor": "前后肩与远脸",
+    "avoid": "单人 CU 丢转交",
+    "patterns": [
+      "SQ-18",
+      "SQ-06"
+    ],
+    "id": "CP-30"
+  },
+  {
+    "start": "28",
+    "end": "56",
+    "change": "需放开",
+    "routes": {
+      "fixed": false,
+      "moving": true,
+      "cut": true,
+      "subjectScale": true
+    },
+    "anchor": "屏幕下沿和后脑",
+    "avoid": "CU 收尾无人",
+    "patterns": [
+      "SQ-14",
+      "SQ-12"
+    ],
+    "id": "CP-31"
+  },
+  {
+    "start": "28",
+    "end": "67",
+    "change": "需扩展",
+    "routes": {
+      "fixed": false,
+      "moving": true,
+      "cut": true,
+      "subjectScale": false
+    },
+    "anchor": "两个地理端点",
+    "avoid": "MS 裁掉连线",
+    "patterns": [
+      "SQ-14",
+      "SQ-02"
+    ],
+    "id": "CP-32"
+  },
+  {
+    "start": "34",
+    "end": "34",
+    "change": "可保持",
+    "routes": {
+      "fixed": false,
+      "moving": true,
+      "cut": false,
+      "subjectScale": false
+    },
+    "anchor": "手和离手物间隙",
+    "avoid": "ECU 看不到背景变化",
+    "patterns": [
+      "SQ-16",
+      "SQ-05"
+    ],
+    "id": "CP-33"
+  },
+  {
+    "start": "56",
+    "end": "04",
+    "change": "推进可收",
+    "routes": {
+      "fixed": false,
+      "moving": true,
+      "cut": false,
+      "subjectScale": true
+    },
+    "anchor": "出口和两侧暗边",
+    "avoid": "起幅 CU 无通道",
+    "patterns": [
+      "SQ-18",
+      "SQ-01"
+    ],
+    "id": "CP-34"
+  },
+  {
+    "start": "45",
+    "end": "45",
+    "change": "宜保持",
+    "routes": {
+      "fixed": true,
+      "moving": true,
+      "cut": false,
+      "subjectScale": false
+    },
+    "anchor": "界面与地砖",
+    "avoid": "ECU 无固定层",
+    "patterns": [
+      "SQ-16",
+      "SQ-07"
+    ],
+    "id": "CP-35"
+  }
+]

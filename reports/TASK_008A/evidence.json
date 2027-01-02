@@ -1,0 +1,6505 @@
+[
+  {
+    "id": "CB:Gel59Iy3YhQ.53.3",
+    "clip": "Gel59Iy3YhQ.53.3",
+    "code": "O1",
+    "source": "Gel59Iy3YhQ",
+    "labels": [
+      "no-shaking",
+      "complex-motion",
+      "regular-speed",
+      "truck-right",
+      "pan-left",
+      "arc-CCW",
+      "aerial-tracking",
+      "arc-tracking"
+    ],
+    "range": [
+      0,
+      4.86
+    ],
+    "samples": [
+      0,
+      8,
+      17,
+      26,
+      34,
+      42,
+      51,
+      60,
+      68
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "白雪与紫色山壁相间"
+      },
+      {
+        "index": 51,
+        "s": 3.64,
+        "observation": "紫色山坡间的暖色带弯至右上，白粒持续覆盖"
+      },
+      {
+        "index": 68,
+        "s": 4.86,
+        "observation": "道路折到右上"
+      }
+    ],
+    "cluster": 7,
+    "pairs": [
+      "横移反摇"
+    ],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.08281,
+      "quietRange": 0.1042,
+      "quietMean": 0.05466,
+      "horizontal": 20.49869,
+      "vertical": 6.01099,
+      "scale": 18.03714,
+      "roll": 20.90366,
+      "residual": 4.96872,
+      "layer": 0.16999,
+      "locked": 0.18462,
+      "lost": 0.14156,
+      "p50": 21.02,
+      "p90": 31.9706,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0,
+        0.29
+      ],
+      "连续减速": [
+        0.86,
+        1.71
+      ],
+      "尺度反转": [
+        1.71,
+        2.29
+      ],
+      "连续加速": [
+        2.0,
+        2.86
+      ],
+      "近匀速": [
+        2.86,
+        3.71
+      ],
+      "纵向反转": [
+        4.29,
+        4.86
+      ]
+    },
+    "phaseCount": 13,
+    "review": {
+      "action": "参考",
+      "reason": "色差确实能指路，但角色在缩图上过小。只作路径色差参考，撤下带领视线的确定判断。",
+      "target": null
+    }
+  },
+  {
+    "id": "CB:video_206294.0",
+    "clip": "video_206294.0",
+    "code": "O2",
+    "source": "video_206294",
+    "labels": [
+      "no-shaking",
+      "complex-motion",
+      "regular-speed",
+      "truck-right",
+      "pan-left",
+      "side-tracking",
+      "aerial-tracking",
+      "pan-tracking"
+    ],
+    "range": [
+      0,
+      15.36
+    ],
+    "samples": [
+      0,
+      27,
+      54,
+      81,
+      108,
+      134,
+      161,
+      188,
+      215
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "马群聚在竖幅下部"
+      },
+      {
+        "index": 108,
+        "s": 7.71,
+        "observation": "右端一匹与主群之间出现浅色间隔，13.43 秒队伍又聚拢"
+      },
+      {
+        "index": 215,
+        "s": 15.36,
+        "observation": "队形沿下沿展开"
+      }
+    ],
+    "cluster": 10,
+    "pairs": [
+      "横移反摇"
+    ],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.02638,
+      "quietRange": 0.0417,
+      "quietMean": 0.61479,
+      "horizontal": 0.56993,
+      "vertical": 0.64083,
+      "scale": 3.03014,
+      "roll": 3.12755,
+      "residual": 2.12286,
+      "layer": 0.10517,
+      "locked": 0.0,
+      "lost": 0.01665,
+      "p50": 0.9165,
+      "p90": 1.3508,
+      "still": 0.62963
+    },
+    "events": {
+      "同窗多轴": [
+        0.29,
+        0.57
+      ],
+      "相邻换轴": [
+        8.0,
+        8.57
+      ]
+    },
+    "phaseCount": 30,
+    "review": {
+      "action": "修订",
+      "reason": "把始终领跑改成间隔暂时出现。比较空隙比认定谁最快更可复用。",
+      "target": "CP-24"
+    }
+  },
+  {
+    "id": "CB:ash8vDNcJBs.2.0",
+    "clip": "ash8vDNcJBs.2.0",
+    "code": "O3",
+    "source": "ash8vDNcJBs",
+    "labels": [
+      "very-unsteady",
+      "complex-motion",
+      "regular-speed",
+      "dolly-out",
+      "truck-left",
+      "side-tracking",
+      "lead-tracking"
+    ],
+    "range": [
+      0,
+      3.57
+    ],
+    "samples": [
+      0,
+      6,
+      12,
+      19,
+      25,
+      31,
+      38,
+      44,
+      50
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "多名戴头盔的人朝画面近处跑"
+      },
+      {
+        "index": 31,
+        "s": 2.21,
+        "observation": "1.36 秒近人擦边，1.79 秒烟进入，2.21 秒亮团在左，跑者转侧"
+      },
+      {
+        "index": 50,
+        "s": 3.57,
+        "observation": "侧身跑者与楼体同框"
+      }
+    ],
+    "cluster": 11,
+    "pairs": [],
+    "measurement": {
+      "coverage": 0.83754,
+      "interruptions": 7.0,
+      "edgeTravel": 0.23785,
+      "quietRange": 0.3333,
+      "quietMean": 0.26143,
+      "horizontal": 38.81104,
+      "vertical": 26.39898,
+      "scale": 34.82901,
+      "roll": 11.55909,
+      "residual": 9.56314,
+      "layer": 0.16202,
+      "locked": 0.03087,
+      "lost": 0.35915,
+      "p50": 44.6635,
+      "p90": 89.6846,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0,
+        0.29
+      ],
+      "横向反转": [
+        1.86,
+        2.43
+      ],
+      "连续加速": [
+        1.86,
+        2.71
+      ],
+      "纵向反转": [
+        2.71,
+        3.29
+      ],
+      "连续减速": [
+        2.43,
+        3.29
+      ]
+    },
+    "phaseCount": 25,
+    "review": {
+      "action": "修订",
+      "reason": "保留朝向变换带出环境，失配处不能断言跟的是同一人。",
+      "target": "CP-04"
+    }
+  },
+  {
+    "id": "CB:CjPSzAtLzO8.0.10",
+    "clip": "CjPSzAtLzO8.0.10",
+    "code": "O4",
+    "source": "CjPSzAtLzO8",
+    "labels": [
+      "no-shaking",
+      "complex-motion",
+      "regular-speed",
+      "dolly-in",
+      "tail-tracking"
+    ],
+    "range": [
+      0,
+      9.07
+    ],
+    "samples": [
+      0,
+      16,
+      32,
+      48,
+      64,
+      79,
+      95,
+      111,
+      127
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "后轮和影子占据下半部"
+      },
+      {
+        "index": 111,
+        "s": 7.93,
+        "observation": "前后两车先后分离，7.93 秒路肩仍近，9.07 秒远山和整段道路出现"
+      },
+      {
+        "index": 127,
+        "s": 9.07,
+        "observation": "两车缩到宽路中央"
+      }
+    ],
+    "cluster": 12,
+    "pairs": [],
+    "measurement": {
+      "coverage": 0.83241,
+      "interruptions": 8.0,
+      "edgeTravel": 0.42129,
+      "quietRange": 0.3125,
+      "quietMean": 0.62744,
+      "horizontal": 4.06828,
+      "vertical": 19.69104,
+      "scale": 22.67745,
+      "roll": 8.50314,
+      "residual": 4.34532,
+      "layer": 0.05931,
+      "locked": 0.00984,
+      "lost": 0.11171,
+      "p50": 8.667,
+      "p90": 63.5124,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0.14,
+        0.43
+      ],
+      "横向反转": [
+        0.14,
+        0.71
+      ],
+      "纵向反转": [
+        0.14,
+        0.71
+      ],
+      "近匀速": [
+        1.5,
+        2.36
+      ],
+      "连续减速": [
+        1.79,
+        2.64
+      ],
+      "连续加速": [
+        6.07,
+        6.93
+      ]
+    },
+    "phaseCount": 36,
+    "review": {
+      "action": "修订",
+      "reason": "不能把末端扩幅写成车辆单独加速。以路缘、车间距与地平线分别判断。",
+      "target": "CP-23"
+    }
+  },
+  {
+    "id": "CB:CBRwF0LU3Ys.0.6",
+    "clip": "CBRwF0LU3Ys.0.6",
+    "code": "O5",
+    "source": "CBRwF0LU3Ys",
+    "labels": [
+      "no-shaking",
+      "complex-motion",
+      "regular-speed",
+      "arc-tracking",
+      "aerial-tracking"
+    ],
+    "range": [
+      0,
+      2.29
+    ],
+    "samples": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28,
+      32
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "雪面上小车远离"
+      },
+      {
+        "index": 20,
+        "s": 1.43,
+        "observation": "1.14 秒车尾接近雪雾，1.43 秒大块被遮，1.71 秒深色轮廓再现"
+      },
+      {
+        "index": 32,
+        "s": 2.29,
+        "observation": "侧面车身贴近右边"
+      }
+    ],
+    "cluster": 0,
+    "pairs": [],
+    "measurement": {
+      "coverage": 0.40175,
+      "interruptions": 5.0,
+      "edgeTravel": 0.25107,
+      "quietRange": 0.1666,
+      "quietMean": 0.43561,
+      "horizontal": 47.57203,
+      "vertical": 47.27743,
+      "scale": 226.77234,
+      "roll": 24.29823,
+      "residual": 8.57321,
+      "layer": 0.13442,
+      "locked": 0.15956,
+      "lost": 0.21857,
+      "p50": 77.689,
+      "p90": 93.1322,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0.36,
+        0.64
+      ]
+    },
+    "phaseCount": 10,
+    "review": {
+      "action": "修订",
+      "reason": "近六成时间失配。保留车辙在遮挡中接力，删除对稳定绕拍路径的暗示。",
+      "target": "CP-05"
+    }
+  },
+  {
+    "id": "CB:ZhMjVPyOKd8.5.0",
+    "clip": "ZhMjVPyOKd8.5.0",
+    "code": "O6",
+    "source": "ZhMjVPyOKd8",
+    "labels": [
+      "minimal-shaking",
+      "complex-motion",
+      "regular-speed",
+      "pan-right",
+      "arc-CW",
+      "pan-tracking",
+      "side-tracking"
+    ],
+    "range": [
+      0,
+      4.21
+    ],
+    "samples": [
+      0,
+      7,
+      15,
+      22,
+      30,
+      37,
+      44,
+      52,
+      59
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "低视点迎着滑板"
+      },
+      {
+        "index": 37,
+        "s": 2.64,
+        "observation": "2.14 秒板近乎水平，2.64 秒板头翘起，3.14 秒再次接近平面"
+      },
+      {
+        "index": 59,
+        "s": 4.21,
+        "observation": "上身出现，板仍在下方"
+      }
+    ],
+    "cluster": 11,
+    "pairs": [],
+    "measurement": {
+      "coverage": 0.7601,
+      "interruptions": 6.0,
+      "edgeTravel": 0.26815,
+      "quietRange": 0.4583,
+      "quietMean": 0.3059,
+      "horizontal": 32.47003,
+      "vertical": 6.98781,
+      "scale": 45.53465,
+      "roll": 8.77928,
+      "residual": 13.11109,
+      "layer": 0.14573,
+      "locked": 0.04448,
+      "lost": 0.28636,
+      "p50": 22.0295,
+      "p90": 58.2606,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0,
+        0.29
+      ],
+      "纵向反转": [
+        0.57,
+        1.14
+      ],
+      "连续加速": [
+        0.29,
+        1.14
+      ],
+      "连续减速": [
+        2.86,
+        3.71
+      ],
+      "尺度反转": [
+        3.43,
+        4.0
+      ],
+      "近匀速": [
+        3.43,
+        4.21
+      ]
+    },
+    "phaseCount": 27,
+    "review": {
+      "action": "补证",
+      "reason": "把重点从鞋底过镜转向板面离地与复位。地面和板面是判断动作的两个参照。",
+      "target": "CP-06"
+    }
+  },
+  {
+    "id": "CB:oRt5NPY7yYA.0.6",
+    "clip": "oRt5NPY7yYA.0.6",
+    "code": "O7",
+    "source": "oRt5NPY7yYA",
+    "labels": [
+      "no-shaking",
+      "complex-motion",
+      "fast-speed",
+      "truck-left",
+      "side-tracking",
+      "pan-tracking"
+    ],
+    "range": [
+      0,
+      10.79
+    ],
+    "samples": [
+      0,
+      19,
+      38,
+      57,
+      76,
+      94,
+      113,
+      132,
+      151
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "车队横排在远处"
+      },
+      {
+        "index": 57,
+        "s": 4.07,
+        "observation": "2.71 至 4.07 秒近树接连掠过底边，远山仍在上部"
+      },
+      {
+        "index": 151,
+        "s": 10.79,
+        "observation": "车辆仍成一条横线"
+      }
+    ],
+    "cluster": 0,
+    "pairs": [],
+    "measurement": {
+      "coverage": 0.44115,
+      "interruptions": 33.0,
+      "edgeTravel": 0.1934,
+      "quietRange": 0.375,
+      "quietMean": 0.38199,
+      "horizontal": 23.92371,
+      "vertical": 2.29081,
+      "scale": 19.84543,
+      "roll": 27.22199,
+      "residual": 15.35212,
+      "layer": 0.20906,
+      "locked": 0.1905,
+      "lost": 0.3334,
+      "p50": 10.293,
+      "p90": 18.6811,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0.5,
+        0.71
+      ],
+      "尺度反转": [
+        2.93,
+        3.5
+      ],
+      "滚转反转": [
+        9.29,
+        9.86
+      ]
+    },
+    "phaseCount": 76,
+    "review": {
+      "action": "修订",
+      "reason": "方向据专家，近远快慢据轮廓抽看。拟合有长缺口，撤回任何精确视差倍数。",
+      "target": "CP-03"
+    }
+  },
+  {
+    "id": "CB:ti231UvSvfQ.0.0",
+    "clip": "ti231UvSvfQ.0.0",
+    "code": "O8",
+    "source": "ti231UvSvfQ",
+    "labels": [
+      "no-shaking",
+      "complex-motion",
+      "slow-speed",
+      "dolly-out",
+      "pedestal-up",
+      "arc-CW"
+    ],
+    "range": [
+      0,
+      26.36
+    ],
+    "samples": [
+      0,
+      46,
+      92,
+      138,
+      184,
+      231,
+      277,
+      323,
+      369
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "仅见嘴和下颌侧面"
+      },
+      {
+        "index": 92,
+        "s": 6.57,
+        "observation": "3.29 秒鼻梁完整，6.57 秒眼睛已入幅，19.79 秒后脸的位置接近稳定"
+      },
+      {
+        "index": 369,
+        "s": 26.36,
+        "observation": "眼神和肩线一起留在画内"
+      }
+    ],
+    "cluster": 4,
+    "pairs": [
+      "后撤与升高",
+      "环绕与后撤"
+    ],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.12371,
+      "quietRange": 0.1875,
+      "quietMean": 0.5188,
+      "horizontal": 2.77699,
+      "vertical": 1.75585,
+      "scale": 1.83182,
+      "roll": 1.05367,
+      "residual": 0.50228,
+      "layer": 0.00217,
+      "locked": 0.00331,
+      "lost": 0.00335,
+      "p50": 3.039,
+      "p90": 7.0167,
+      "still": 0.06522
+    },
+    "events": {
+      "同窗多轴": [
+        0,
+        0.29
+      ],
+      "近匀速": [
+        0,
+        0.86
+      ],
+      "连续减速": [
+        2.0,
+        2.86
+      ],
+      "连续加速": [
+        2.57,
+        3.43
+      ],
+      "相邻换轴": [
+        16.57,
+        17.14
+      ]
+    },
+    "phaseCount": 90,
+    "review": {
+      "action": "补证",
+      "reason": "将眼睛出现和稳定注视拆成两拍。没有充分证据说人物此时作出决定。",
+      "target": "CP-07"
+    }
+  },
+  {
+    "id": "CB:3vBUREkRzug.0.4",
+    "clip": "3vBUREkRzug.0.4",
+    "code": "O9",
+    "source": "3vBUREkRzug",
+    "labels": [
+      "no-shaking",
+      "complex-motion",
+      "regular-speed",
+      "truck-left",
+      "pan-right",
+      "arc-CW",
+      "arc-tracking"
+    ],
+    "range": [
+      0,
+      2.79
+    ],
+    "samples": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      24,
+      29,
+      34,
+      39
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "红色船体在画面上沿"
+      },
+      {
+        "index": 24,
+        "s": 1.71,
+        "observation": "1.43 秒红船横占近景，2.07 秒尾迹指向船尾，2.79 秒白线延长"
+      },
+      {
+        "index": 39,
+        "s": 2.79,
+        "observation": "船尾远离，白线指向船"
+      }
+    ],
+    "cluster": 11,
+    "pairs": [
+      "横移反摇"
+    ],
+    "measurement": {
+      "coverage": 0.82079,
+      "interruptions": 4.0,
+      "edgeTravel": 0.28272,
+      "quietRange": 0.2917,
+      "quietMean": 0.3151,
+      "horizontal": 12.13271,
+      "vertical": 21.00655,
+      "scale": 65.11199,
+      "roll": 26.53586,
+      "residual": 9.83112,
+      "layer": 0.16461,
+      "locked": 0.05784,
+      "lost": 0.2623,
+      "p50": 25.497,
+      "p90": 31.8342,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0.86,
+        1.14
+      ],
+      "横向反转": [
+        0.86,
+        1.43
+      ],
+      "滚转反转": [
+        0.86,
+        1.43
+      ],
+      "尺度反转": [
+        1.14,
+        1.71
+      ],
+      "连续加速": [
+        1.14,
+        2.0
+      ],
+      "连续减速": [
+        1.71,
+        2.57
+      ]
+    },
+    "phaseCount": 20,
+    "review": {
+      "action": "保留",
+      "reason": "保留以尾迹承接方向。换面间有失配，不推算摄影机越船距离。",
+      "target": "CP-08"
+    }
+  },
+  {
+    "id": "CB:sguYb2y3u6w.5",
+    "clip": "sguYb2y3u6w.5",
+    "code": "O10",
+    "source": "sguYb2y3u6w",
+    "labels": [
+      "no-shaking",
+      "complex-motion",
+      "regular-speed",
+      "truck-left",
+      "zoom-out"
+    ],
+    "range": [
+      0,
+      7.86
+    ],
+    "samples": [
+      0,
+      14,
+      28,
+      41,
+      55,
+      69,
+      82,
+      96,
+      110
+    ],
+    "continuous": [
+      5.29,
+      7.14
+    ],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "黄色小角色单独居中"
+      },
+      {
+        "index": 86,
+        "s": 6.14,
+        "observation": "5.86 秒左边仍空，5.93 秒黑色轮廓入边，6.14 秒又露绿色，6.79 秒车辆更完整"
+      },
+      {
+        "index": 110,
+        "s": 7.86,
+        "observation": "左侧车辆和其他角色进入"
+      }
+    ],
+    "cluster": 10,
+    "pairs": [],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.32959,
+      "quietRange": 0.3333,
+      "quietMean": 0.62596,
+      "horizontal": 6.18114,
+      "vertical": 3.17877,
+      "scale": 12.53445,
+      "roll": 1.01776,
+      "residual": 0.52656,
+      "layer": 0.01761,
+      "locked": 0.0,
+      "lost": 0.00952,
+      "p50": 0.08,
+      "p90": 24.5654,
+      "still": 0.74074
+    },
+    "events": {
+      "同窗多轴": [
+        5.43,
+        5.71
+      ],
+      "连续加速": [
+        5.14,
+        6.0
+      ],
+      "快后停顿": [
+        6.57,
+        7.14
+      ],
+      "连续减速": [
+        6.29,
+        7.14
+      ]
+    },
+    "phaseCount": 13,
+    "review": {
+      "action": "补证",
+      "reason": "补上逐帧出场次序和扩幅后保持，区分角色先转头与取景随后放宽。",
+      "target": "CP-01"
+    }
+  },
+  {
+    "id": "CB:3epU697sU9E.0.1",
+    "clip": "3epU697sU9E.0.1",
+    "code": "O11",
+    "source": "3epU697sU9E",
+    "labels": [
+      "no-shaking",
+      "complex-motion",
+      "regular-speed",
+      "roll-CW",
+      "aerial-tracking"
+    ],
+    "range": [
+      0,
+      16.0
+    ],
+    "samples": [
+      0,
+      28,
+      56,
+      84,
+      112,
+      140,
+      168,
+      196,
+      224
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "两处文字和橙色路径同框"
+      },
+      {
+        "index": 140,
+        "s": 10.0,
+        "observation": "8 秒亮点在下方折角附近，10 至 14 秒沿橙线接近右侧文字"
+      },
+      {
+        "index": 224,
+        "s": 16.0,
+        "observation": "右侧地名变大，亮点靠近"
+      }
+    ],
+    "cluster": 4,
+    "pairs": [],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.0911,
+      "quietRange": 0.1875,
+      "quietMean": 0.28472,
+      "horizontal": 2.0266,
+      "vertical": 1.45725,
+      "scale": 3.13171,
+      "roll": 0.69461,
+      "residual": 0.06553,
+      "layer": 0.0,
+      "locked": 0.0,
+      "lost": 0.00074,
+      "p50": 2.159,
+      "p90": 5.025,
+      "still": 0.28571
+    },
+    "events": {
+      "近匀速": [
+        8.29,
+        9.14
+      ],
+      "同窗多轴": [
+        9.43,
+        9.71
+      ]
+    },
+    "phaseCount": 7,
+    "review": {
+      "action": "保留",
+      "reason": "改以亮点与文字相对位置描述，不把图层移动当航拍实测。",
+      "target": "CP-09"
+    }
+  },
+  {
+    "id": "CB:88vmzn_LufA.1.6",
+    "clip": "88vmzn_LufA.1.6",
+    "code": "O12",
+    "source": "88vmzn_LufA",
+    "labels": [
+      "no-shaking",
+      "complex-motion",
+      "regular-speed",
+      "truck-right",
+      "pedestal-up",
+      "arc-CCW",
+      "aerial-tracking",
+      "arc-tracking"
+    ],
+    "range": [
+      0,
+      12.0
+    ],
+    "samples": [
+      0,
+      21,
+      42,
+      63,
+      84,
+      105,
+      126,
+      147,
+      168
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "深色顶面上的凸起物"
+      },
+      {
+        "index": 105,
+        "s": 7.5,
+        "observation": "4.50 秒青环与顶面凸起同框，7.50 秒可见车顶外轮廓，末端见车身"
+      },
+      {
+        "index": 168,
+        "s": 12.0,
+        "observation": "整车斜置画内"
+      }
+    ],
+    "cluster": 8,
+    "pairs": [],
+    "measurement": {
+      "coverage": 0.99417,
+      "interruptions": 1.0,
+      "edgeTravel": 0.25674,
+      "quietRange": 0.4375,
+      "quietMean": 0.27539,
+      "horizontal": 3.28205,
+      "vertical": 4.15918,
+      "scale": 14.61864,
+      "roll": 9.08182,
+      "residual": 10.38434,
+      "layer": 0.13066,
+      "locked": 0.08364,
+      "lost": 0.27055,
+      "p50": 3.478,
+      "p90": 13.209,
+      "still": 0.09756
+    },
+    "events": {
+      "同窗多轴": [
+        0.29,
+        0.57
+      ],
+      "连续减速": [
+        1.64,
+        2.5
+      ],
+      "纵向反转": [
+        2.5,
+        3.07
+      ],
+      "尺度反转": [
+        2.5,
+        3.07
+      ],
+      "连续加速": [
+        5.36,
+        6.21
+      ]
+    },
+    "phaseCount": 38,
+    "review": {
+      "action": "修订",
+      "reason": "环并非全程固定在一个像素。强调装置与载体的归属，图形叠加需单独核对。",
+      "target": "CP-10"
+    }
+  },
+  {
+    "id": "CB:1934.1.24",
+    "clip": "1934.1.24",
+    "code": "O13",
+    "source": "1934",
+    "labels": [
+      "minimal-shaking",
+      "no-motion",
+      "regular-speed"
+    ],
+    "range": [
+      0,
+      2.21
+    ],
+    "samples": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      19,
+      23,
+      27,
+      31
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "白衣人站在黑底前"
+      },
+      {
+        "index": 16,
+        "s": 1.14,
+        "observation": "0.86 秒身体侧向，1.14 秒近正面，1.93 秒反向迈步"
+      },
+      {
+        "index": 31,
+        "s": 2.21,
+        "observation": "人向另一侧迈步"
+      }
+    ],
+    "cluster": 6,
+    "pairs": [],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.06439,
+      "quietRange": 0.0625,
+      "quietMean": 0.38347,
+      "horizontal": 3.59889,
+      "vertical": 2.059,
+      "scale": 7.7756,
+      "roll": 3.55059,
+      "residual": 2.47147,
+      "layer": 0.07752,
+      "locked": 0.08998,
+      "lost": 0.06921,
+      "p50": 4.4575,
+      "p90": 6.3257,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0,
+        0.29
+      ],
+      "连续减速": [
+        1.43,
+        2.21
+      ]
+    },
+    "phaseCount": 10,
+    "review": {
+      "action": "修订",
+      "reason": "专家给微晃与无主动运动。采用近固定，保留面板作参照，不能写绝对锁机。",
+      "target": "CP-11"
+    }
+  },
+  {
+    "id": "CB:L0zS8z8YqJ8.2.5",
+    "clip": "L0zS8z8YqJ8.2.5",
+    "code": "O14",
+    "source": "L0zS8z8YqJ8",
+    "labels": [
+      "no-shaking",
+      "complex-motion",
+      "regular-speed",
+      "dolly-in",
+      "truck-right",
+      "zoom-in",
+      "aerial-tracking",
+      "side-tracking"
+    ],
+    "range": [
+      0,
+      3.71
+    ],
+    "samples": [
+      0,
+      6,
+      13,
+      20,
+      26,
+      32,
+      39,
+      46,
+      52
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "列车斜穿绿色地表"
+      },
+      {
+        "index": 32,
+        "s": 2.29,
+        "observation": "浅色顶面细节沿对角线进入，斜线总体走向相近"
+      },
+      {
+        "index": 52,
+        "s": 3.71,
+        "observation": "车厢占幅扩大，接缝仍可追"
+      }
+    ],
+    "cluster": 7,
+    "pairs": [
+      "跟踪与变焦"
+    ],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.08824,
+      "quietRange": 0.1875,
+      "quietMean": 0.58648,
+      "horizontal": 23.6475,
+      "vertical": 25.06329,
+      "scale": 23.20699,
+      "roll": 2.85087,
+      "residual": 11.66132,
+      "layer": 0.16567,
+      "locked": 0.3275,
+      "lost": 0.20146,
+      "p50": 1.394,
+      "p90": 89.986,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0,
+        0.29
+      ],
+      "近匀速": [
+        0,
+        0.86
+      ],
+      "连续加速": [
+        0.29,
+        1.14
+      ]
+    },
+    "phaseCount": 3,
+    "review": {
+      "action": "合并",
+      "reason": "与 15 共用跟随中收紧的决策。列车只是斜向构图变体，不声称持续追中同一接缝。",
+      "target": "CP-12"
+    }
+  },
+  {
+    "id": "CB:u-dEnJpCGAQ.3.5",
+    "clip": "u-dEnJpCGAQ.3.5",
+    "code": "O15",
+    "source": "u-dEnJpCGAQ",
+    "labels": [
+      "minimal-shaking",
+      "complex-motion",
+      "regular-speed",
+      "pan-right",
+      "zoom-in",
+      "pan-tracking"
+    ],
+    "range": [
+      0,
+      5.71
+    ],
+    "samples": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "狮子在大片草地中"
+      },
+      {
+        "index": 40,
+        "s": 2.86,
+        "observation": "草地中侧身轮廓增大，5 秒前方仍有一段草地"
+      },
+      {
+        "index": 80,
+        "s": 5.71,
+        "observation": "轮廓更突出，右侧仍留草地"
+      }
+    ],
+    "cluster": 7,
+    "pairs": [
+      "跟踪与变焦"
+    ],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.06601,
+      "quietRange": 0.1875,
+      "quietMean": 0.1929,
+      "horizontal": 20.95842,
+      "vertical": 0.71814,
+      "scale": 6.32035,
+      "roll": 0.32657,
+      "residual": 3.37337,
+      "layer": 0.12497,
+      "locked": 0.51589,
+      "lost": 0.04005,
+      "p50": 19.9255,
+      "p90": 31.2194,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0,
+        0.29
+      ],
+      "近匀速": [
+        0.57,
+        1.43
+      ],
+      "连续加速": [
+        0.86,
+        1.71
+      ],
+      "连续减速": [
+        2.0,
+        2.86
+      ]
+    },
+    "phaseCount": 3,
+    "review": {
+      "action": "保留",
+      "reason": "保留足前余量作为停止收紧的条件。与 14 对照连续轮廓和重复纹理。",
+      "target": "CP-12"
+    }
+  },
+  {
+    "id": "CB:394cd3ffde533c8b364131cb7286c88786fc1892c52e78c2fa113e654363a9f7.0",
+    "clip": "394cd3ffde533c8b364131cb7286c88786fc1892c52e78c2fa113e654363a9f7.0",
+    "code": "O16",
+    "source": "394cd3ffde533c8b364131cb7286c88786fc1892c52e78c2fa113e654363a9f7",
+    "labels": [
+      "unsteady",
+      "complex-motion",
+      "regular-speed",
+      "dolly-out",
+      "lead-tracking"
+    ],
+    "range": [
+      0,
+      23.14
+    ],
+    "samples": [
+      0,
+      40,
+      81,
+      122,
+      162,
+      202,
+      243,
+      284,
+      324
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "头盔居中，拱门在右上"
+      },
+      {
+        "index": 162,
+        "s": 11.57,
+        "observation": "拱门留在右后侧，14.43 秒后移出，头盔仍在中线附近"
+      },
+      {
+        "index": 324,
+        "s": 23.14,
+        "observation": "树与房屋替代拱门"
+      }
+    ],
+    "cluster": 8,
+    "pairs": [],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.20525,
+      "quietRange": 0.25,
+      "quietMean": 0.17045,
+      "horizontal": 2.63416,
+      "vertical": 4.21522,
+      "scale": 10.9524,
+      "roll": 4.45997,
+      "residual": 4.24573,
+      "layer": 0.09404,
+      "locked": 0.11082,
+      "lost": 0.11516,
+      "p50": 4.623,
+      "p90": 10.497,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0,
+        0.29
+      ],
+      "相邻换轴": [
+        0.86,
+        1.43
+      ],
+      "横向反转": [
+        3.14,
+        3.71
+      ],
+      "连续减速": [
+        4.0,
+        4.86
+      ],
+      "连续加速": [
+        4.57,
+        5.43
+      ],
+      "近匀速": [
+        7.14,
+        8.0
+      ],
+      "纵向反转": [
+        10.57,
+        11.14
+      ],
+      "滚转反转": [
+        10.57,
+        11.14
+      ],
+      "尺度反转": [
+        12.86,
+        13.43
+      ]
+    },
+    "phaseCount": 96,
+    "review": {
+      "action": "保留",
+      "reason": "主体占幅相对稳定而背景更替。只能说正面相对跟随，安装方式取自描述。",
+      "target": "CP-15"
+    }
+  },
+  {
+    "id": "CB:f4ZzHtww6Tc.5.6",
+    "clip": "f4ZzHtww6Tc.5.6",
+    "code": "O17",
+    "source": "f4ZzHtww6Tc",
+    "labels": [
+      "unsteady",
+      "complex-motion",
+      "regular-speed",
+      "dolly-in",
+      "tail-tracking"
+    ],
+    "range": [
+      0,
+      4.21
+    ],
+    "samples": [
+      0,
+      7,
+      15,
+      22,
+      30,
+      37,
+      44,
+      52,
+      59
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "人蹲在板上，路边车辆还远"
+      },
+      {
+        "index": 30,
+        "s": 2.14,
+        "observation": "1.57 秒腿离板，2.14 秒恰在右侧近景伸展，2.64 秒收回"
+      },
+      {
+        "index": 59,
+        "s": 4.21,
+        "observation": "双脚回到板面附近"
+      }
+    ],
+    "cluster": 8,
+    "pairs": [],
+    "measurement": {
+      "coverage": 0.88124,
+      "interruptions": 4.0,
+      "edgeTravel": 0.15811,
+      "quietRange": 0.1875,
+      "quietMean": 0.23854,
+      "horizontal": 13.05944,
+      "vertical": 6.90213,
+      "scale": 42.45037,
+      "roll": 8.56495,
+      "residual": 9.64083,
+      "layer": 0.13207,
+      "locked": 0.14614,
+      "lost": 0.32269,
+      "p50": 14.395,
+      "p90": 19.8442,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0,
+        0.29
+      ],
+      "滚转反转": [
+        0.29,
+        0.86
+      ],
+      "近匀速": [
+        0.29,
+        1.14
+      ],
+      "连续减速": [
+        0.57,
+        1.43
+      ],
+      "连续加速": [
+        1.14,
+        2.0
+      ]
+    },
+    "phaseCount": 26,
+    "review": {
+      "action": "合并",
+      "reason": "与 06 同属贴地放大动作，另保留伸腿和板头离地两种节拍。",
+      "target": "CP-06"
+    }
+  },
+  {
+    "id": "CB:TP_0Vv5F29I.2.3",
+    "clip": "TP_0Vv5F29I.2.3",
+    "code": "O18",
+    "source": "TP_0Vv5F29I",
+    "labels": [
+      "no-shaking",
+      "complex-motion",
+      "regular-speed",
+      "truck-right",
+      "pedestal-down",
+      "pan-left",
+      "arc-CCW",
+      "arc-tracking"
+    ],
+    "range": [
+      0,
+      8.07
+    ],
+    "samples": [
+      0,
+      14,
+      28,
+      42,
+      56,
+      71,
+      85,
+      99,
+      113
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "车手沿红白平台移动"
+      },
+      {
+        "index": 56,
+        "s": 4.0,
+        "observation": "3 秒轮子近平台，4 秒人车在坡顶上方，5.07 秒回到下方轨面"
+      },
+      {
+        "index": 113,
+        "s": 8.07,
+        "observation": "驶过平台末端，轨道指向远处"
+      }
+    ],
+    "cluster": 7,
+    "pairs": [
+      "横移反摇"
+    ],
+    "measurement": {
+      "coverage": 0.99133,
+      "interruptions": 1.0,
+      "edgeTravel": 0.14001,
+      "quietRange": 0.1458,
+      "quietMean": 0.32784,
+      "horizontal": 26.51467,
+      "vertical": 3.35466,
+      "scale": 19.10185,
+      "roll": 16.11316,
+      "residual": 7.49222,
+      "layer": 0.20672,
+      "locked": 0.38827,
+      "lost": 0.10806,
+      "p50": 28.06,
+      "p90": 41.4948,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0,
+        0.29
+      ],
+      "横向反转": [
+        0,
+        0.57
+      ],
+      "连续加速": [
+        0,
+        0.86
+      ],
+      "近匀速": [
+        0.86,
+        1.71
+      ],
+      "连续减速": [
+        1.14,
+        2.0
+      ],
+      "尺度反转": [
+        6.21,
+        6.79
+      ]
+    },
+    "phaseCount": 20,
+    "review": {
+      "action": "补证",
+      "reason": "用同一坡面比较腾空与回落，高度只写投影关系。末端换面不能冒充起跳视角。",
+      "target": "CP-13"
+    }
+  },
+  {
+    "id": "CB:W7S2LT1xay0.0.5",
+    "clip": "W7S2LT1xay0.0.5",
+    "code": "O19",
+    "source": "W7S2LT1xay0",
+    "labels": [
+      "unsteady",
+      "complex-motion",
+      "regular-speed",
+      "zoom-in",
+      "lead-tracking"
+    ],
+    "range": [
+      0,
+      5.0
+    ],
+    "samples": [
+      0,
+      9,
+      18,
+      26,
+      35,
+      44,
+      52,
+      61,
+      70
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "车内暗脸居中"
+      },
+      {
+        "index": 35,
+        "s": 2.5,
+        "observation": "1.29 秒斜光划脸，2.50 秒亮区转到一侧，后方灯光横拖"
+      },
+      {
+        "index": 70,
+        "s": 5.0,
+        "observation": "脸更紧，侧边光斑变宽"
+      }
+    ],
+    "cluster": 3,
+    "pairs": [
+      "跟踪与变焦"
+    ],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.14902,
+      "quietRange": 0.375,
+      "quietMean": 0.61913,
+      "horizontal": 2.44158,
+      "vertical": 3.1305,
+      "scale": 5.30665,
+      "roll": 2.47759,
+      "residual": 1.70783,
+      "layer": 0.05026,
+      "locked": 0.1082,
+      "lost": 0.05216,
+      "p50": 4.135,
+      "p90": 6.4618,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        1.71,
+        2.0
+      ],
+      "相邻换轴": [
+        2.29,
+        2.86
+      ]
+    },
+    "phaseCount": 23,
+    "review": {
+      "action": "合并",
+      "reason": "与 16 合并为固定人物和外界速度对照。保留亮暗掠脸作低照度变体。",
+      "target": "CP-15"
+    }
+  },
+  {
+    "id": "CB:YakCuBMlQXQ.3.2",
+    "clip": "YakCuBMlQXQ.3.2",
+    "code": "O20",
+    "source": "YakCuBMlQXQ",
+    "labels": [
+      "very-unsteady",
+      "complex-motion",
+      "regular-speed",
+      "side-tracking",
+      "tail-tracking"
+    ],
+    "range": [
+      0,
+      4.21
+    ],
+    "samples": [
+      0,
+      7,
+      15,
+      22,
+      30,
+      37,
+      44,
+      52,
+      59
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "背面浅色头发居中"
+      },
+      {
+        "index": 37,
+        "s": 2.64,
+        "observation": "2.14 秒脸在树干旁仍不完整，2.64 秒侧脸露出，3.71 秒表情更清楚"
+      },
+      {
+        "index": 59,
+        "s": 4.21,
+        "observation": "脸来到右侧，背后有成排树木"
+      }
+    ],
+    "cluster": 11,
+    "pairs": [],
+    "measurement": {
+      "coverage": 0.7791,
+      "interruptions": 9.0,
+      "edgeTravel": 0.1748,
+      "quietRange": 0.4167,
+      "quietMean": 0.2125,
+      "horizontal": 39.87205,
+      "vertical": 38.48838,
+      "scale": 27.63708,
+      "roll": 13.06097,
+      "residual": 12.19612,
+      "layer": 0.19047,
+      "locked": 0.01294,
+      "lost": 0.28753,
+      "p50": 55.305,
+      "p90": 91.7442,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0.29,
+        0.57
+      ],
+      "横向反转": [
+        0.29,
+        0.86
+      ],
+      "纵向反转": [
+        0.29,
+        0.86
+      ],
+      "滚转反转": [
+        2.57,
+        3.14
+      ]
+    },
+    "phaseCount": 31,
+    "review": {
+      "action": "合并",
+      "reason": "与 03 合并为追随中换面。此处从背到侧，目标是表情，方向次序不能照搬正面版本。",
+      "target": "CP-04"
+    }
+  },
+  {
+    "id": "CB:8ouj_JN2ytI.0.28",
+    "clip": "8ouj_JN2ytI.0.28",
+    "code": "O21",
+    "source": "8ouj_JN2ytI",
+    "labels": [
+      "unsteady",
+      "complex-motion",
+      "regular-speed",
+      "dolly-out",
+      "lead-tracking"
+    ],
+    "range": [
+      0,
+      1.57
+    ],
+    "samples": [
+      0,
+      3,
+      6,
+      8,
+      11,
+      14,
+      16,
+      19,
+      22
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "球员向前，后方多人同框"
+      },
+      {
+        "index": 11,
+        "s": 0.79,
+        "observation": "0.43 秒后方尘线变宽，0.79 秒跑者仍清楚，1.57 秒尘墙逼近轮廓"
+      },
+      {
+        "index": 22,
+        "s": 1.57,
+        "observation": "尘土扩散，前方球员还在跑"
+      }
+    ],
+    "cluster": 6,
+    "pairs": [],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.08227,
+      "quietRange": 0.1042,
+      "quietMean": 0.20561,
+      "horizontal": 8.09645,
+      "vertical": 4.24433,
+      "scale": 7.0603,
+      "roll": 1.42361,
+      "residual": 1.14765,
+      "layer": 0.02372,
+      "locked": 0.10625,
+      "lost": 0.04125,
+      "p50": 6.955,
+      "p90": 18.4176,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0,
+        0.29
+      ],
+      "连续减速": [
+        0,
+        0.86
+      ],
+      "纵向反转": [
+        0.57,
+        1.14
+      ]
+    },
+    "phaseCount": 6,
+    "review": {
+      "action": "保留",
+      "reason": "同框保留后方变化有价值。危险感属于推演，不把投影当实际追赶距离。",
+      "target": "CP-14"
+    }
+  },
+  {
+    "id": "CB:JGiXuXc3cao.3.4",
+    "clip": "JGiXuXc3cao.3.4",
+    "code": "O22",
+    "source": "JGiXuXc3cao",
+    "labels": [
+      "no-shaking",
+      "complex-motion",
+      "regular-speed",
+      "dolly-out",
+      "roll-CCW"
+    ],
+    "range": [
+      0,
+      9.14
+    ],
+    "samples": [
+      0,
+      16,
+      32,
+      48,
+      64,
+      80,
+      96,
+      112,
+      128
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "猴子在中间，左边人脸被裁"
+      },
+      {
+        "index": 96,
+        "s": 6.86,
+        "observation": "4.57 秒左缘仍截脸，6.86 秒第三张人脸已从左边出现"
+      },
+      {
+        "index": 128,
+        "s": 9.14,
+        "observation": "最左侧又出现一名戴眼镜者"
+      }
+    ],
+    "cluster": 4,
+    "pairs": [],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.07264,
+      "quietRange": 0.1042,
+      "quietMean": 0.23061,
+      "horizontal": 2.29471,
+      "vertical": 0.90791,
+      "scale": 4.47496,
+      "roll": 0.89446,
+      "residual": 0.07975,
+      "layer": 0.0,
+      "locked": 0.0,
+      "lost": 0.00066,
+      "p50": 1.7885,
+      "p90": 5.9297,
+      "still": 0.28125
+    },
+    "events": {
+      "同窗多轴": [
+        5.14,
+        5.43
+      ],
+      "连续加速": [
+        5.14,
+        6.0
+      ]
+    },
+    "phaseCount": 13,
+    "review": {
+      "action": "合并",
+      "reason": "与 10 合并为扩大画外关系。缓慢补全和突然扩幅采用不同速度，保留为对照。",
+      "target": "CP-01"
+    }
+  },
+  {
+    "id": "CB:mIiPt1YVkP8.1.0",
+    "clip": "mIiPt1YVkP8.1.0",
+    "code": "O23",
+    "source": "mIiPt1YVkP8",
+    "labels": [
+      "minimal-shaking",
+      "complex-motion",
+      "regular-speed",
+      "dolly-in",
+      "tail-tracking",
+      "aerial-tracking"
+    ],
+    "range": [
+      0,
+      7.07
+    ],
+    "samples": [
+      0,
+      12,
+      25,
+      37,
+      50,
+      62,
+      74,
+      87,
+      99
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "飞机尾部位于跑道上方"
+      },
+      {
+        "index": 74,
+        "s": 5.29,
+        "observation": "机翼接近水平，跑道亮线从机身下方延长到画底"
+      },
+      {
+        "index": 99,
+        "s": 7.07,
+        "observation": "飞机接近灯列，跑道向底边延伸"
+      }
+    ],
+    "cluster": 4,
+    "pairs": [],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.1201,
+      "quietRange": 0.1667,
+      "quietMean": 0.70312,
+      "horizontal": 0.45645,
+      "vertical": 2.30373,
+      "scale": 2.94309,
+      "roll": 1.13774,
+      "residual": 0.18528,
+      "layer": 0.0,
+      "locked": 0.0,
+      "lost": 0.00042,
+      "p50": 1.688,
+      "p90": 5.1772,
+      "still": 0.28
+    },
+    "events": {
+      "同窗多轴": [
+        2.29,
+        2.57
+      ],
+      "连续加速": [
+        2.0,
+        2.86
+      ],
+      "近匀速": [
+        2.57,
+        3.43
+      ],
+      "连续减速": [
+        3.71,
+        4.57
+      ]
+    },
+    "phaseCount": 16,
+    "review": {
+      "action": "保留",
+      "reason": "地面延长与飞机占幅分开写。跑道可用作航向标尺，不推断降落结果。",
+      "target": "CP-16"
+    }
+  },
+  {
+    "id": "CB:rtzeq_jtXHU.0.2",
+    "clip": "rtzeq_jtXHU.0.2",
+    "code": "O24",
+    "source": "rtzeq_jtXHU",
+    "labels": [
+      "minimal-shaking",
+      "complex-motion",
+      "regular-speed",
+      "dolly-out",
+      "pan-left",
+      "pan-tracking"
+    ],
+    "range": [
+      0,
+      3.57
+    ],
+    "samples": [
+      0,
+      6,
+      12,
+      19,
+      25,
+      31,
+      38,
+      44,
+      50
+    ],
+    "continuous": [
+      1.14,
+      3.0
+    ],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "两名前排人物迎面走"
+      },
+      {
+        "index": 27,
+        "s": 1.93,
+        "observation": "1.57 秒右边已有浅发人，1.93 秒近人还擦着左边，2.07 秒右人已清楚"
+      },
+      {
+        "index": 50,
+        "s": 3.57,
+        "observation": "浅发人物单独靠右"
+      }
+    ],
+    "cluster": 11,
+    "pairs": [],
+    "measurement": {
+      "coverage": 0.91877,
+      "interruptions": 2.0,
+      "edgeTravel": 0.27543,
+      "quietRange": 0.4792,
+      "quietMean": 0.45017,
+      "horizontal": 41.54608,
+      "vertical": 4.67631,
+      "scale": 12.69343,
+      "roll": 5.12788,
+      "residual": 10.04269,
+      "layer": 0.17318,
+      "locked": 0.09826,
+      "lost": 0.2612,
+      "p50": 52.404,
+      "p90": 57.41,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0,
+        0.29
+      ],
+      "连续加速": [
+        0,
+        0.86
+      ],
+      "尺度反转": [
+        0.86,
+        1.43
+      ],
+      "连续减速": [
+        1.86,
+        2.71
+      ],
+      "近匀速": [
+        1.86,
+        2.71
+      ]
+    },
+    "phaseCount": 14,
+    "review": {
+      "action": "补证",
+      "reason": "连续检查补出短暂同框。转交发生在前排完全离开之前，不再写成先清空再找人。",
+      "target": "CP-02"
+    }
+  },
+  {
+    "id": "CB:KWgkBroB38M.0.0",
+    "clip": "KWgkBroB38M.0.0",
+    "code": "O25",
+    "source": "KWgkBroB38M",
+    "labels": [
+      "very-unsteady",
+      "complex-motion",
+      "regular-speed",
+      "pedestal-down"
+    ],
+    "range": [
+      0,
+      4.36
+    ],
+    "samples": [
+      0,
+      8,
+      15,
+      23,
+      30,
+      38,
+      46,
+      53,
+      61
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "发光方框旁可见手和线缆"
+      },
+      {
+        "index": 46,
+        "s": 3.29,
+        "observation": "2.14 秒还有手和线，3.29 秒蓝边占满大半，末帧出现亮点"
+      },
+      {
+        "index": 61,
+        "s": 4.36,
+        "observation": "多层蓝边充满竖幅，出现亮点"
+      }
+    ],
+    "cluster": 8,
+    "pairs": [],
+    "measurement": {
+      "coverage": 0.94954,
+      "interruptions": 1.0,
+      "edgeTravel": 0.14097,
+      "quietRange": 0.1458,
+      "quietMean": 0.14685,
+      "horizontal": 7.19022,
+      "vertical": 5.39227,
+      "scale": 17.04038,
+      "roll": 7.55044,
+      "residual": 4.26738,
+      "layer": 0.03879,
+      "locked": 0.07198,
+      "lost": 0.2085,
+      "p50": 5.0075,
+      "p90": 19.8855,
+      "still": 0.0
+    },
+    "events": {
+      "相邻换轴": [
+        1.14,
+        1.71
+      ],
+      "同窗多轴": [
+        1.71,
+        2.0
+      ],
+      "纵向反转": [
+        2.57,
+        3.14
+      ],
+      "横向反转": [
+        2.86,
+        3.43
+      ],
+      "连续减速": [
+        2.86,
+        3.71
+      ],
+      "尺度反转": [
+        3.43,
+        4.0
+      ]
+    },
+    "phaseCount": 20,
+    "review": {
+      "action": "修订",
+      "reason": "以桌面参照消失解释深度错觉，不把图案认作真实井口或推断光源轨迹。",
+      "target": "CP-17"
+    }
+  },
+  {
+    "id": "CB:3115442.0",
+    "clip": "3115442.0",
+    "code": "O26",
+    "source": "3115442",
+    "labels": [
+      "unsteady",
+      "complex-motion",
+      "slow-speed",
+      "lead-tracking"
+    ],
+    "range": [
+      0,
+      15.21
+    ],
+    "samples": [
+      0,
+      27,
+      53,
+      80,
+      106,
+      133,
+      160,
+      186,
+      213
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "鞋在花纹地面中央"
+      },
+      {
+        "index": 186,
+        "s": 13.29,
+        "observation": "裙摆和鞋随步态交替变大变小，末端一只鞋更近"
+      },
+      {
+        "index": 213,
+        "s": 15.21,
+        "observation": "脚接近下边缘，鞋底更大"
+      }
+    ],
+    "cluster": 6,
+    "pairs": [],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.07366,
+      "quietRange": 0.2083,
+      "quietMean": 0.0625,
+      "horizontal": 0.86003,
+      "vertical": 5.21852,
+      "scale": 10.68717,
+      "roll": 0.90387,
+      "residual": 0.67202,
+      "layer": 0.01587,
+      "locked": 0.00689,
+      "lost": 0.00895,
+      "p50": 4.05,
+      "p90": 12.516,
+      "still": 0.01887
+    },
+    "events": {
+      "同窗多轴": [
+        0,
+        0.29
+      ],
+      "连续加速": [
+        0.29,
+        1.14
+      ],
+      "连续减速": [
+        0.86,
+        1.71
+      ],
+      "相邻换轴": [
+        7.14,
+        7.71
+      ]
+    },
+    "phaseCount": 46,
+    "review": {
+      "action": "参考",
+      "reason": "后段仅凭脚幅不足以确认摄影机停止或让人追上。保留步态参考，不立停机原则。",
+      "target": null
+    }
+  },
+  {
+    "id": "CB:1U2aVQDbJ3o.0.1",
+    "clip": "1U2aVQDbJ3o.0.1",
+    "code": "O27",
+    "source": "1U2aVQDbJ3o",
+    "labels": [
+      "no-shaking",
+      "complex-motion",
+      "regular-speed",
+      "pedestal-down",
+      "roll-CCW",
+      "aerial-tracking"
+    ],
+    "range": [
+      0,
+      6.86
+    ],
+    "samples": [
+      0,
+      12,
+      24,
+      36,
+      48,
+      60,
+      72,
+      84,
+      96
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "荒漠道路弯折，文字横列"
+      },
+      {
+        "index": 72,
+        "s": 5.14,
+        "observation": "3.43 秒路横穿中部，5.14 秒转为斜向，6.86 秒接近竖向"
+      },
+      {
+        "index": 96,
+        "s": 6.86,
+        "observation": "道路变得接近竖向，车辆可见"
+      }
+    ],
+    "cluster": 12,
+    "pairs": [
+      "滚转与升降"
+    ],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.16214,
+      "quietRange": 0.5,
+      "quietMean": 0.19738,
+      "horizontal": 6.0774,
+      "vertical": 19.74371,
+      "scale": 30.00277,
+      "roll": 15.67615,
+      "residual": 0.67428,
+      "layer": 0.00695,
+      "locked": 0.06693,
+      "lost": 0.04454,
+      "p50": 18.379,
+      "p90": 39.5831,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0,
+        0.29
+      ],
+      "近匀速": [
+        0,
+        0.86
+      ],
+      "连续加速": [
+        5.14,
+        6.0
+      ]
+    },
+    "phaseCount": 6,
+    "review": {
+      "action": "保留",
+      "reason": "取道路与画边夹角作落幅约束。机位仍可能在运动，不能把截尾称为停稳。",
+      "target": "CP-18"
+    }
+  },
+  {
+    "id": "CB:KoJ0Pih0Ssc.1.0",
+    "clip": "KoJ0Pih0Ssc.1.0",
+    "code": "O28",
+    "source": "KoJ0Pih0Ssc",
+    "labels": [
+      "no-shaking",
+      "complex-motion",
+      "regular-speed",
+      "dolly-in",
+      "truck-left",
+      "pedestal-down"
+    ],
+    "range": [
+      0,
+      3.71
+    ],
+    "samples": [
+      0,
+      6,
+      13,
+      20,
+      26,
+      32,
+      39,
+      46,
+      52
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "红色区域在右，白线斜穿蓝底"
+      },
+      {
+        "index": 32,
+        "s": 2.29,
+        "observation": "红色区域退到画外，2.29 秒白字已接近中心，3.71 秒仍可读"
+      },
+      {
+        "index": 52,
+        "s": 3.71,
+        "observation": "街名在地图纹理上变大"
+      }
+    ],
+    "cluster": 3,
+    "pairs": [
+      "推进与下降"
+    ],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.09473,
+      "quietRange": 0.3541,
+      "quietMean": 0.31801,
+      "horizontal": 11.60103,
+      "vertical": 10.04369,
+      "scale": 49.01086,
+      "roll": 12.72498,
+      "residual": 0.49044,
+      "layer": 0.01038,
+      "locked": 0.1442,
+      "lost": 0.04437,
+      "p50": 14.612,
+      "p90": 29.4446,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0,
+        0.29
+      ],
+      "连续减速": [
+        0,
+        0.86
+      ],
+      "近匀速": [
+        0,
+        0.86
+      ]
+    },
+    "phaseCount": 4,
+    "review": {
+      "action": "合并",
+      "reason": "并入 11 的路径转文字。此处是底图放大版本，删去精确的刚好可读时点。",
+      "target": "CP-09"
+    }
+  },
+  {
+    "id": "CB:1hu1np_BI2M.11.4",
+    "clip": "1hu1np_BI2M.11.4",
+    "code": "O29",
+    "source": "1hu1np_BI2M",
+    "labels": [
+      "no-shaking",
+      "complex-motion",
+      "regular-speed",
+      "truck-right",
+      "pedestal-up",
+      "pan-left",
+      "tilt-down"
+    ],
+    "range": [
+      0,
+      10.5
+    ],
+    "samples": [
+      0,
+      18,
+      37,
+      55,
+      74,
+      92,
+      110,
+      129,
+      147
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "椅子与电脑桌斜置"
+      },
+      {
+        "index": 92,
+        "s": 6.57,
+        "observation": "椅子退向右下，键盘和屏幕在桌面上逐渐摊开"
+      },
+      {
+        "index": 147,
+        "s": 10.5,
+        "observation": "俯角更大，周边设备可辨"
+      }
+    ],
+    "cluster": 4,
+    "pairs": [
+      "横移反摇"
+    ],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.1329,
+      "quietRange": 0.125,
+      "quietMean": 0.07516,
+      "horizontal": 1.22467,
+      "vertical": 3.56161,
+      "scale": 3.18749,
+      "roll": 2.79278,
+      "residual": 0.27482,
+      "layer": 0.0,
+      "locked": 0.0,
+      "lost": 0.0011,
+      "p50": 3.674,
+      "p90": 6.3246,
+      "still": 0.08108
+    },
+    "events": {
+      "同窗多轴": [
+        0.86,
+        1.14
+      ],
+      "近匀速": [
+        0.86,
+        1.71
+      ]
+    },
+    "phaseCount": 11,
+    "review": {
+      "action": "保留",
+      "reason": "保留上升配下俯。判断依据是桌面分区显露，不能仅靠画面垂直净量。",
+      "target": "CP-19"
+    }
+  },
+  {
+    "id": "CB:KdfhMulBsyk.5.1",
+    "clip": "KdfhMulBsyk.5.1",
+    "code": "O30",
+    "source": "KdfhMulBsyk",
+    "labels": [
+      "no-shaking",
+      "complex-motion",
+      "regular-speed",
+      "pedestal-up",
+      "roll-CCW"
+    ],
+    "range": [
+      0,
+      9.43
+    ],
+    "samples": [
+      0,
+      16,
+      33,
+      50,
+      66,
+      82,
+      99,
+      116,
+      132
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "霓虹路面斜置"
+      },
+      {
+        "index": 66,
+        "s": 4.71,
+        "observation": "斜街在 4.71 秒接近水平，8.29 秒又离开水平"
+      },
+      {
+        "index": 132,
+        "s": 9.43,
+        "observation": "画面继续旋转，道路再度倾斜"
+      }
+    ],
+    "cluster": 12,
+    "pairs": [
+      "滚转与升降"
+    ],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.16171,
+      "quietRange": 0.375,
+      "quietMean": 0.23073,
+      "horizontal": 1.35983,
+      "vertical": 9.42885,
+      "scale": 9.59387,
+      "roll": 3.9579,
+      "residual": 2.49186,
+      "layer": 0.0568,
+      "locked": 0.07183,
+      "lost": 0.04274,
+      "p50": 7.102,
+      "p90": 20.111,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0,
+        0.29
+      ],
+      "连续加速": [
+        0,
+        0.86
+      ],
+      "近匀速": [
+        1.14,
+        2.0
+      ],
+      "连续减速": [
+        1.71,
+        2.57
+      ]
+    },
+    "phaseCount": 13,
+    "review": {
+      "action": "合并",
+      "reason": "并入 27。此例穿过校正位，与以竖线为落点构成反例，不能称作真实停顿。",
+      "target": "CP-18"
+    }
+  },
+  {
+    "id": "CB:xo9p8p6deRI.3.2",
+    "clip": "xo9p8p6deRI.3.2",
+    "code": "O31",
+    "source": "xo9p8p6deRI",
+    "labels": [
+      "no-shaking",
+      "complex-motion",
+      "regular-speed",
+      "pan-right",
+      "tilt-up"
+    ],
+    "range": [
+      0,
+      5.29
+    ],
+    "samples": [
+      0,
+      9,
+      18,
+      28,
+      37,
+      46,
+      56,
+      65,
+      74
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "三张亮字纸片并列"
+      },
+      {
+        "index": 37,
+        "s": 2.64,
+        "observation": "2 秒右页开始脱离并排关系，2.64 秒文字密度改变，4 秒后单页居中"
+      },
+      {
+        "index": 74,
+        "s": 5.29,
+        "observation": "密集文字正对观者"
+      }
+    ],
+    "cluster": 12,
+    "pairs": [],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.24268,
+      "quietRange": 0.5,
+      "quietMean": 0.57528,
+      "horizontal": 6.77577,
+      "vertical": 10.45225,
+      "scale": 8.27453,
+      "roll": 2.60384,
+      "residual": 1.74275,
+      "layer": 0.04442,
+      "locked": 0.00284,
+      "lost": 0.01904,
+      "p50": 13.35,
+      "p90": 24.9267,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0.29,
+        0.57
+      ],
+      "连续加速": [
+        0,
+        0.86
+      ],
+      "纵向反转": [
+        2.0,
+        2.57
+      ],
+      "近匀速": [
+        2.29,
+        3.14
+      ],
+      "连续减速": [
+        3.14,
+        4.0
+      ],
+      "相邻换轴": [
+        4.0,
+        4.57
+      ]
+    },
+    "phaseCount": 13,
+    "review": {
+      "action": "补证",
+      "reason": "选择先于重构图。先保留相邻两张纸，才能读出从三者中选一者。",
+      "target": "CP-20"
+    }
+  },
+  {
+    "id": "CB:QYAWxJ8a7RA.4.0",
+    "clip": "QYAWxJ8a7RA.4.0",
+    "code": "O32",
+    "source": "QYAWxJ8a7RA",
+    "labels": [
+      "no-shaking",
+      "complex-motion",
+      "regular-speed",
+      "dolly-in",
+      "truck-right",
+      "pedestal-down",
+      "tilt-up"
+    ],
+    "range": [
+      0,
+      6.29
+    ],
+    "samples": [
+      0,
+      11,
+      22,
+      33,
+      44,
+      55,
+      66,
+      77,
+      88
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "桌面和两人完整可见"
+      },
+      {
+        "index": 44,
+        "s": 3.14,
+        "observation": "桌面投影变薄，近人背影变大，远人脸始终在其左侧"
+      },
+      {
+        "index": 88,
+        "s": 6.29,
+        "observation": "近人占右，桌缘接近下沿"
+      }
+    ],
+    "cluster": 10,
+    "pairs": [
+      "推进与上仰",
+      "推进与下降"
+    ],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.07395,
+      "quietRange": 0.1875,
+      "quietMean": 0.53699,
+      "horizontal": 0.79141,
+      "vertical": 1.79691,
+      "scale": 9.91168,
+      "roll": 0.56855,
+      "residual": 0.61931,
+      "layer": 0.0,
+      "locked": 0.0,
+      "lost": 0.00269,
+      "p50": 2.1735,
+      "p90": 3.6042,
+      "still": 0.36364
+    },
+    "events": {
+      "同窗多轴": [
+        0,
+        0.29
+      ],
+      "近匀速": [
+        0.29,
+        1.14
+      ]
+    },
+    "phaseCount": 5,
+    "review": {
+      "action": "保留",
+      "reason": "由场地转向人际关系，避免用椅背投影推断真实人际距离减小。",
+      "target": "CP-21"
+    }
+  },
+  {
+    "id": "CB:-2uIa-XMJC0.5.5",
+    "clip": "-2uIa-XMJC0.5.5",
+    "code": "O33",
+    "source": "-2uIa-XMJC0",
+    "labels": [
+      "no-shaking",
+      "complex-motion",
+      "regular-speed",
+      "aerial-tracking"
+    ],
+    "range": [
+      0,
+      7.29
+    ],
+    "samples": [
+      0,
+      13,
+      26,
+      38,
+      51,
+      64,
+      76,
+      89,
+      102
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "背影面向楼群"
+      },
+      {
+        "index": 51,
+        "s": 3.64,
+        "observation": "2.71 秒人背靠天空，3.64 秒屋沿斜穿，5.43 秒正面出现，6.50 秒后变化趋小"
+      },
+      {
+        "index": 102,
+        "s": 7.29,
+        "observation": "人正面站在建筑前"
+      }
+    ],
+    "cluster": 11,
+    "pairs": [],
+    "measurement": {
+      "coverage": 0.87243,
+      "interruptions": 8.0,
+      "edgeTravel": 0.49397,
+      "quietRange": 0.625,
+      "quietMean": 0.303,
+      "horizontal": 31.12316,
+      "vertical": 47.75653,
+      "scale": 32.00677,
+      "roll": 22.30199,
+      "residual": 6.25109,
+      "layer": 0.09046,
+      "locked": 0.0928,
+      "lost": 0.19089,
+      "p50": 50.9215,
+      "p90": 130.7182,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0.07,
+        0.36
+      ],
+      "连续减速": [
+        1.86,
+        2.71
+      ],
+      "纵向反转": [
+        2.43,
+        3.0
+      ],
+      "连续加速": [
+        2.43,
+        3.29
+      ],
+      "尺度反转": [
+        3.93,
+        4.5
+      ],
+      "相邻换轴": [
+        6.21,
+        6.79
+      ]
+    },
+    "phaseCount": 34,
+    "review": {
+      "action": "修订",
+      "reason": "把停住改为末段趋稳。翻转中有失配，落地和取景速度不能用同一时点代替。",
+      "target": "CP-22"
+    }
+  },
+  {
+    "id": "CB:0UthxdAH0ks.1.2",
+    "clip": "0UthxdAH0ks.1.2",
+    "code": "N1",
+    "source": "0UthxdAH0ks",
+    "labels": [
+      "no-shaking",
+      "complex-motion",
+      "regular-speed",
+      "dolly-in",
+      "pan-left",
+      "tilt-up"
+    ],
+    "range": [
+      0,
+      5.21
+    ],
+    "samples": [
+      0,
+      9,
+      18,
+      27,
+      36,
+      46,
+      55,
+      64,
+      73
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "一排人俯身，手臂沿斜线排开"
+      },
+      {
+        "index": 27,
+        "s": 1.93,
+        "observation": "近侧红发者被边缘裁切，邻人的脸变大"
+      },
+      {
+        "index": 73,
+        "s": 5.21,
+        "observation": "远端头部仍逐级变小，近人的脸成为主要细节"
+      }
+    ],
+    "cluster": 6,
+    "pairs": [
+      "推进与上仰"
+    ],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.10734,
+      "quietRange": 0.0833,
+      "quietMean": 0.02844,
+      "horizontal": 4.91397,
+      "vertical": 3.15104,
+      "scale": 9.9403,
+      "roll": 1.88712,
+      "residual": 1.87873,
+      "layer": 0.07213,
+      "locked": 0.07122,
+      "lost": 0.02438,
+      "p50": 5.984,
+      "p90": 12.8787,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0,
+        0.29
+      ],
+      "近匀速": [
+        0,
+        0.86
+      ],
+      "连续加速": [
+        1.14,
+        2.0
+      ],
+      "尺度反转": [
+        1.71,
+        2.29
+      ],
+      "连续减速": [
+        2.0,
+        2.86
+      ]
+    },
+    "phaseCount": 22
+  },
+  {
+    "id": "CB:xo9p8p6deRI.10.1",
+    "clip": "xo9p8p6deRI.10.1",
+    "code": "N2",
+    "source": "xo9p8p6deRI",
+    "labels": [
+      "unsteady",
+      "complex-motion",
+      "slow-speed",
+      "dolly-in",
+      "pedestal-down"
+    ],
+    "range": [
+      0,
+      4.14
+    ],
+    "samples": [
+      0,
+      7,
+      14,
+      22,
+      29,
+      36,
+      44,
+      51,
+      58
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "浅色车列沿街向远伸"
+      },
+      {
+        "index": 29,
+        "s": 2.07,
+        "observation": "近车与右侧墙边间距略变"
+      },
+      {
+        "index": 58,
+        "s": 4.14,
+        "observation": "车头略大，路面关系变化很轻"
+      }
+    ],
+    "cluster": 4,
+    "pairs": [
+      "推进与下降"
+    ],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.02586,
+      "quietRange": 0.0833,
+      "quietMean": 0.26378,
+      "horizontal": 0.73468,
+      "vertical": 1.82932,
+      "scale": 2.38242,
+      "roll": 0.26284,
+      "residual": 0.11619,
+      "layer": 0.0,
+      "locked": 0.0,
+      "lost": 0.00016,
+      "p50": 1.9795,
+      "p90": 2.9141,
+      "still": 0.07143
+    },
+    "events": {},
+    "phaseCount": 12
+  },
+  {
+    "id": "CB:yGsVo0uIJVs.8.3",
+    "clip": "yGsVo0uIJVs.8.3",
+    "code": "N3",
+    "source": "yGsVo0uIJVs",
+    "labels": [
+      "no-shaking",
+      "complex-motion",
+      "regular-speed",
+      "dolly-out",
+      "pedestal-up",
+      "pan-left"
+    ],
+    "range": [
+      0,
+      7.79
+    ],
+    "samples": [
+      0,
+      14,
+      27,
+      41,
+      54,
+      68,
+      82,
+      95,
+      109
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "水下斜梁和立柱占近处"
+      },
+      {
+        "index": 54,
+        "s": 3.86,
+        "observation": "梁顶与外框逐段露出"
+      },
+      {
+        "index": 109,
+        "s": 7.79,
+        "observation": "框架在蓝色空域内变小，上部水体扩大"
+      }
+    ],
+    "cluster": 5,
+    "pairs": [
+      "后撤与升高"
+    ],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.19516,
+      "quietRange": 0.3125,
+      "quietMean": 0.23997,
+      "horizontal": 2.91263,
+      "vertical": 7.41745,
+      "scale": 9.92203,
+      "roll": 1.50958,
+      "residual": 0.93923,
+      "layer": 0.01731,
+      "locked": 0.00954,
+      "lost": 0.00755,
+      "p50": 7.113,
+      "p90": 15.6642,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0,
+        0.29
+      ],
+      "连续加速": [
+        0,
+        0.86
+      ],
+      "近匀速": [
+        0.57,
+        1.43
+      ],
+      "连续减速": [
+        1.43,
+        2.29
+      ]
+    },
+    "phaseCount": 14
+  },
+  {
+    "id": "CB:PIvOfcR77SQ.0.1",
+    "clip": "PIvOfcR77SQ.0.1",
+    "code": "N4",
+    "source": "PIvOfcR77SQ",
+    "labels": [
+      "minimal-shaking",
+      "complex-motion",
+      "regular-speed",
+      "truck-left",
+      "pan-right",
+      "arc-CW"
+    ],
+    "range": [
+      0,
+      9.71
+    ],
+    "samples": [
+      0,
+      17,
+      34,
+      51,
+      68,
+      85,
+      102,
+      119,
+      136
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "雪地人物居中，树线夹在两侧"
+      },
+      {
+        "index": 68,
+        "s": 4.86,
+        "observation": "脸朝向改变，林缘横向错动"
+      },
+      {
+        "index": 136,
+        "s": 9.71,
+        "observation": "人仍在中线附近，后方雪路开口偏移"
+      }
+    ],
+    "cluster": 4,
+    "pairs": [
+      "横移反摇"
+    ],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.06832,
+      "quietRange": 0.1041,
+      "quietMean": 0.22598,
+      "horizontal": 2.30459,
+      "vertical": 0.8119,
+      "scale": 1.41309,
+      "roll": 1.30619,
+      "residual": 0.75144,
+      "layer": 0.00982,
+      "locked": 0.01386,
+      "lost": 0.01192,
+      "p50": 2.1745,
+      "p90": 4.2657,
+      "still": 0.02941
+    },
+    "events": {
+      "近匀速": [
+        4.57,
+        5.43
+      ],
+      "同窗多轴": [
+        5.43,
+        5.71
+      ],
+      "相邻换轴": [
+        5.14,
+        5.71
+      ],
+      "连续减速": [
+        6.57,
+        7.43
+      ],
+      "连续加速": [
+        7.71,
+        8.57
+      ]
+    },
+    "phaseCount": 25
+  },
+  {
+    "id": "CB:GVr8pZmSa-c.0.1",
+    "clip": "GVr8pZmSa-c.0.1",
+    "code": "N5",
+    "source": "GVr8pZmSa-c",
+    "labels": [
+      "minimal-shaking",
+      "complex-motion",
+      "regular-speed",
+      "dolly-in",
+      "pedestal-down",
+      "pan-left",
+      "arc-CCW"
+    ],
+    "range": [
+      0,
+      5.29
+    ],
+    "samples": [
+      0,
+      9,
+      18,
+      28,
+      37,
+      46,
+      56,
+      65,
+      74
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "小白帆置于大片深蓝水面"
+      },
+      {
+        "index": 37,
+        "s": 2.64,
+        "observation": "船身方位变化，亮水纹绕过船"
+      },
+      {
+        "index": 74,
+        "s": 5.29,
+        "observation": "白帆仍小，缺少固定近岸参照"
+      }
+    ],
+    "cluster": 9,
+    "pairs": [
+      "推进与下降",
+      "环绕与推进"
+    ],
+    "measurement": {
+      "coverage": 0.98677,
+      "interruptions": 1.0,
+      "edgeTravel": 0.13459,
+      "quietRange": 0.7083,
+      "quietMean": 0.48111,
+      "horizontal": 0.84414,
+      "vertical": 1.15197,
+      "scale": 3.69816,
+      "roll": 1.7638,
+      "residual": 0.68899,
+      "layer": 0.0,
+      "locked": 0.0,
+      "lost": 0.1304,
+      "p50": 1.3615,
+      "p90": 2.1204,
+      "still": 0.05556
+    },
+    "events": {
+      "同窗多轴": [
+        4.86,
+        5.14
+      ]
+    },
+    "phaseCount": 21
+  },
+  {
+    "id": "CB:MuNyfqxAO6Y.8.9",
+    "clip": "MuNyfqxAO6Y.8.9",
+    "code": "N6",
+    "source": "MuNyfqxAO6Y",
+    "labels": [
+      "no-shaking",
+      "complex-motion",
+      "regular-speed",
+      "dolly-out",
+      "pan-left",
+      "arc-CCW"
+    ],
+    "range": [
+      0,
+      2.36
+    ],
+    "samples": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      21,
+      25,
+      29,
+      33
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "红色斜面夹在暗边和亮天空间"
+      },
+      {
+        "index": 16,
+        "s": 1.14,
+        "observation": "斜边相交位置稍有变化"
+      },
+      {
+        "index": 33,
+        "s": 2.36,
+        "observation": "边界仍相近，缺少辨认环绕幅度的远标"
+      }
+    ],
+    "cluster": 4,
+    "pairs": [
+      "环绕与后撤"
+    ],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.08009,
+      "quietRange": 0.0625,
+      "quietMean": 0.36949,
+      "horizontal": 2.04062,
+      "vertical": 1.85902,
+      "scale": 1.05025,
+      "roll": 3.69822,
+      "residual": 0.42305,
+      "layer": 0.0,
+      "locked": 0.0,
+      "lost": 0.00537,
+      "p50": 2.7765,
+      "p90": 4.1011,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0.29,
+        0.57
+      ],
+      "近匀速": [
+        0,
+        0.86
+      ]
+    },
+    "phaseCount": 6
+  },
+  {
+    "id": "CB:molA_wwvFbk.9.0",
+    "clip": "molA_wwvFbk.9.0",
+    "code": "N7",
+    "source": "molA_wwvFbk",
+    "labels": [
+      "no-shaking",
+      "complex-motion",
+      "regular-speed",
+      "pan-left",
+      "zoom-in",
+      "pan-tracking"
+    ],
+    "range": [
+      0,
+      3.64
+    ],
+    "samples": [
+      0,
+      6,
+      13,
+      19,
+      26,
+      32,
+      38,
+      45,
+      51
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "树干隔开两处白光"
+      },
+      {
+        "index": 26,
+        "s": 1.86,
+        "observation": "亮点在树干间露出又被挡"
+      },
+      {
+        "index": 51,
+        "s": 3.64,
+        "observation": "右侧一段亮边变长，暗处目标难以连续确认"
+      }
+    ],
+    "cluster": 7,
+    "pairs": [
+      "跟踪与变焦"
+    ],
+    "measurement": {
+      "coverage": 0.87912,
+      "interruptions": 4.0,
+      "edgeTravel": 0.19369,
+      "quietRange": 0.1667,
+      "quietMean": 0.71474,
+      "horizontal": 19.07108,
+      "vertical": 3.28229,
+      "scale": 14.87319,
+      "roll": 6.23344,
+      "residual": 3.88103,
+      "layer": 0.11331,
+      "locked": 0.47203,
+      "lost": 0.09164,
+      "p50": 20.304,
+      "p90": 28.0753,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0,
+        0.29
+      ],
+      "近匀速": [
+        0,
+        0.86
+      ]
+    },
+    "phaseCount": 16
+  },
+  {
+    "id": "CB:KoJ0Pih0Ssc.3.1",
+    "clip": "KoJ0Pih0Ssc.3.1",
+    "code": "N8",
+    "source": "KoJ0Pih0Ssc",
+    "labels": [
+      "unsteady",
+      "complex-motion",
+      "regular-speed",
+      "dolly-in",
+      "pedestal-up",
+      "roll-CCW"
+    ],
+    "range": [
+      0,
+      6.0
+    ],
+    "samples": [
+      0,
+      10,
+      21,
+      32,
+      42,
+      52,
+      63,
+      74,
+      84
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "灰街尽头有红块，白色人影分居两侧"
+      },
+      {
+        "index": 42,
+        "s": 3.0,
+        "observation": "墙线倾角改变，右侧白影靠近边缘"
+      },
+      {
+        "index": 84,
+        "s": 6.0,
+        "observation": "红块仍在深处，街面占幅增大"
+      }
+    ],
+    "cluster": 4,
+    "pairs": [
+      "滚转与升降"
+    ],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.04946,
+      "quietRange": 0.0834,
+      "quietMean": 0.37622,
+      "horizontal": 0.46362,
+      "vertical": 2.50495,
+      "scale": 9.90695,
+      "roll": 1.49773,
+      "residual": 0.5917,
+      "layer": 0.00486,
+      "locked": 0.0,
+      "lost": 0.00742,
+      "p50": 2.348,
+      "p90": 4.205,
+      "still": 0.04762
+    },
+    "events": {
+      "同窗多轴": [
+        0.29,
+        0.57
+      ],
+      "连续加速": [
+        0,
+        0.86
+      ],
+      "连续减速": [
+        0.57,
+        1.43
+      ]
+    },
+    "phaseCount": 16
+  },
+  {
+    "id": "CB:lz5xvWTodyw.8.0",
+    "clip": "lz5xvWTodyw.8.0",
+    "code": "N9",
+    "source": "lz5xvWTodyw",
+    "labels": [
+      "static",
+      "no-motion",
+      "regular-speed"
+    ],
+    "range": [
+      0,
+      6.43
+    ],
+    "samples": [
+      0,
+      11,
+      22,
+      34,
+      45,
+      56,
+      68,
+      70,
+      79,
+      82,
+      90
+    ],
+    "continuous": [
+      4.86,
+      6.14
+    ],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "网页顶栏留在上方"
+      },
+      {
+        "index": 78,
+        "s": 5.57,
+        "observation": "黄色内容块向上跳动，边框仍固定"
+      },
+      {
+        "index": 90,
+        "s": 6.43,
+        "observation": "页面露出新行，滚动不能直接算作机位升降"
+      }
+    ],
+    "cluster": 10,
+    "pairs": [],
+    "measurement": {
+      "coverage": 0.94557,
+      "interruptions": 5.0,
+      "edgeTravel": 0.15204,
+      "quietRange": 0.25,
+      "quietMean": 0.01831,
+      "horizontal": 0.03489,
+      "vertical": 7.88353,
+      "scale": 0.18855,
+      "roll": 0.07237,
+      "residual": 1.04092,
+      "layer": 0.02046,
+      "locked": 0.09412,
+      "lost": 0.0503,
+      "p50": 0.061,
+      "p90": 20.539,
+      "still": 0.80952
+    },
+    "events": {
+      "快后停顿": [
+        4.14,
+        4.71
+      ],
+      "静后快起": [
+        4.71,
+        5.29
+      ],
+      "停后再起": [
+        5.0,
+        5.86
+      ],
+      "高速间歇": [
+        5.0,
+        5.86
+      ]
+    },
+    "phaseCount": 18
+  },
+  {
+    "id": "CB:3m-ME9AXCTo.0.6",
+    "clip": "3m-ME9AXCTo.0.6",
+    "code": "N10",
+    "source": "3m-ME9AXCTo",
+    "labels": [
+      "unsteady",
+      "complex-motion",
+      "regular-speed",
+      "arc-CCW"
+    ],
+    "range": [
+      0,
+      8.43
+    ],
+    "samples": [
+      0,
+      4,
+      15,
+      30,
+      44,
+      59,
+      74,
+      88,
+      103,
+      118
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "背影占中心，两侧有彩灯"
+      },
+      {
+        "index": 59,
+        "s": 4.21,
+        "observation": "两人的脸与头发交替挡住对方"
+      },
+      {
+        "index": 118,
+        "s": 8.43,
+        "observation": "侧脸再次同框，灯色变化强烈"
+      }
+    ],
+    "cluster": 11,
+    "pairs": [],
+    "measurement": {
+      "coverage": 0.64057,
+      "interruptions": 25.0,
+      "edgeTravel": 0.27173,
+      "quietRange": 0.3959,
+      "quietMean": 0.62868,
+      "horizontal": 19.57074,
+      "vertical": 15.01258,
+      "scale": 33.0949,
+      "roll": 13.02775,
+      "residual": 8.80494,
+      "layer": 0.15373,
+      "locked": 0.07573,
+      "lost": 0.28086,
+      "p50": 29.732,
+      "p90": 41.738,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0,
+        0.29
+      ],
+      "滚转反转": [
+        0.93,
+        1.5
+      ],
+      "尺度反转": [
+        1.21,
+        1.79
+      ],
+      "连续加速": [
+        0.93,
+        1.79
+      ],
+      "近匀速": [
+        1.21,
+        2.07
+      ],
+      "纵向反转": [
+        3.29,
+        3.86
+      ]
+    },
+    "phaseCount": 68
+  },
+  {
+    "id": "CB:8LiVGDq01FU.2.3",
+    "clip": "8LiVGDq01FU.2.3",
+    "code": "N11",
+    "source": "8LiVGDq01FU",
+    "labels": [
+      "no-shaking",
+      "minor-motion",
+      "regular-speed"
+    ],
+    "range": [
+      0,
+      3.86
+    ],
+    "samples": [
+      0,
+      7,
+      8,
+      14,
+      16,
+      20,
+      27,
+      34,
+      40,
+      47,
+      54
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "左侧近人看向背身人物"
+      },
+      {
+        "index": 20,
+        "s": 1.43,
+        "observation": "右人转身露出脸，间隙可见窗线"
+      },
+      {
+        "index": 54,
+        "s": 3.86,
+        "observation": "两张脸靠近，投影重合"
+      }
+    ],
+    "cluster": 6,
+    "pairs": [],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.0831,
+      "quietRange": 0.1459,
+      "quietMean": 0.22765,
+      "horizontal": 2.85952,
+      "vertical": 3.28981,
+      "scale": 2.1527,
+      "roll": 2.15657,
+      "residual": 1.9699,
+      "layer": 0.05226,
+      "locked": 0.07155,
+      "lost": 0.07523,
+      "p50": 4.392,
+      "p90": 8.4138,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0,
+        0.29
+      ],
+      "尺度反转": [
+        0.57,
+        1.14
+      ],
+      "连续减速": [
+        0.57,
+        1.43
+      ],
+      "连续加速": [
+        1.43,
+        2.29
+      ],
+      "近匀速": [
+        2.0,
+        2.86
+      ]
+    },
+    "phaseCount": 14
+  },
+  {
+    "id": "CB:Gel59Iy3YhQ.33.1",
+    "clip": "Gel59Iy3YhQ.33.1",
+    "code": "N12",
+    "source": "Gel59Iy3YhQ",
+    "labels": [
+      "minimal-shaking",
+      "no-motion",
+      "regular-speed"
+    ],
+    "range": [
+      0,
+      6.21
+    ],
+    "samples": [
+      0,
+      11,
+      22,
+      33,
+      44,
+      54,
+      65,
+      76,
+      84,
+      87
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "对称蓝色空间中有亮字"
+      },
+      {
+        "index": 22,
+        "s": 1.57,
+        "observation": "中心亮字消退，外框相近"
+      },
+      {
+        "index": 87,
+        "s": 6.21,
+        "observation": "中心出现微小亮点，不能判摄影机快停"
+      }
+    ],
+    "cluster": 1,
+    "pairs": [],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.04121,
+      "quietRange": 0.0417,
+      "quietMean": 0.23274,
+      "horizontal": 0.32621,
+      "vertical": 0.34418,
+      "scale": 0.11293,
+      "roll": 0.0499,
+      "residual": 0.10148,
+      "layer": 0.00022,
+      "locked": 0.0,
+      "lost": 0.00698,
+      "p50": 0.0715,
+      "p90": 0.1514,
+      "still": 0.95455
+    },
+    "events": {
+      "静后快起": [
+        5.14,
+        5.71
+      ],
+      "快后停顿": [
+        5.43,
+        6.0
+      ]
+    },
+    "phaseCount": 3
+  },
+  {
+    "id": "CB:nb69sgB5mG0.2.3",
+    "clip": "nb69sgB5mG0.2.3",
+    "code": "N13",
+    "source": "nb69sgB5mG0",
+    "labels": [
+      "very-unsteady",
+      "complex-motion",
+      "regular-speed",
+      "dolly-out",
+      "lead-tracking"
+    ],
+    "range": [
+      0,
+      5.0
+    ],
+    "samples": [
+      0,
+      8,
+      9,
+      18,
+      26,
+      35,
+      44,
+      52,
+      61,
+      70
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "泳装人物靠白墙，红色隔板在左"
+      },
+      {
+        "index": 35,
+        "s": 2.5,
+        "observation": "人物缩小，上部露出灯带"
+      },
+      {
+        "index": 70,
+        "s": 5.0,
+        "observation": "人物近中线，白墙与灯带仍可见"
+      }
+    ],
+    "cluster": 7,
+    "pairs": [],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.11139,
+      "quietRange": 0.2708,
+      "quietMean": 0.26027,
+      "horizontal": 7.54147,
+      "vertical": 7.93077,
+      "scale": 15.18672,
+      "roll": 6.11314,
+      "residual": 2.78404,
+      "layer": 0.11338,
+      "locked": 0.32374,
+      "lost": 0.05046,
+      "p50": 10.36,
+      "p90": 21.4184,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0,
+        0.29
+      ],
+      "横向反转": [
+        0,
+        0.57
+      ],
+      "近匀速": [
+        0.86,
+        1.71
+      ],
+      "纵向反转": [
+        2.0,
+        2.57
+      ],
+      "连续加速": [
+        2.57,
+        3.43
+      ],
+      "滚转反转": [
+        3.14,
+        3.71
+      ]
+    },
+    "phaseCount": 28
+  },
+  {
+    "id": "CB:f4ZzHtww6Tc.5.4",
+    "clip": "f4ZzHtww6Tc.5.4",
+    "code": "N14",
+    "source": "f4ZzHtww6Tc",
+    "labels": [
+      "very-unsteady",
+      "complex-motion",
+      "regular-speed",
+      "tail-tracking",
+      "arc-tracking"
+    ],
+    "range": [
+      0,
+      5.0
+    ],
+    "samples": [
+      0,
+      9,
+      17,
+      18,
+      26,
+      35,
+      44,
+      52,
+      61,
+      70
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "低位背跟，前方有台阶"
+      },
+      {
+        "index": 26,
+        "s": 1.86,
+        "observation": "人与板离开台阶边缘向下"
+      },
+      {
+        "index": 70,
+        "s": 5.0,
+        "observation": "路面恢复平缓，画面回到背面"
+      }
+    ],
+    "cluster": 8,
+    "pairs": [],
+    "measurement": {
+      "coverage": 0.972,
+      "interruptions": 2.0,
+      "edgeTravel": 0.15377,
+      "quietRange": 0.2709,
+      "quietMean": 0.1605,
+      "horizontal": 17.41115,
+      "vertical": 7.47991,
+      "scale": 32.1283,
+      "roll": 11.94363,
+      "residual": 7.66036,
+      "layer": 0.12063,
+      "locked": 0.085,
+      "lost": 0.24875,
+      "p50": 19.04,
+      "p90": 31.5056,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0.07,
+        0.36
+      ],
+      "滚转反转": [
+        0.64,
+        1.21
+      ],
+      "连续减速": [
+        0.36,
+        1.21
+      ],
+      "连续加速": [
+        1.21,
+        2.07
+      ],
+      "纵向反转": [
+        3.36,
+        3.93
+      ]
+    },
+    "phaseCount": 27
+  },
+  {
+    "id": "CB:3epU697sU9E.10.10",
+    "clip": "3epU697sU9E.10.10",
+    "code": "N15",
+    "source": "3epU697sU9E",
+    "labels": [
+      "unsteady",
+      "complex-motion",
+      "regular-speed",
+      "zoom-out"
+    ],
+    "range": [
+      0,
+      5.21
+    ],
+    "samples": [
+      0,
+      9,
+      18,
+      27,
+      36,
+      46,
+      55,
+      56,
+      64,
+      73
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "悬挂屏幕单独占上部"
+      },
+      {
+        "index": 36,
+        "s": 2.57,
+        "observation": "画底两侧先后露出后脑轮廓"
+      },
+      {
+        "index": 73,
+        "s": 5.21,
+        "observation": "两人分列下边，屏幕在他们之间偏左"
+      }
+    ],
+    "cluster": 5,
+    "pairs": [],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.15059,
+      "quietRange": 0.3542,
+      "quietMean": 0.34207,
+      "horizontal": 2.42217,
+      "vertical": 4.46054,
+      "scale": 12.0774,
+      "roll": 0.26595,
+      "residual": 0.1867,
+      "layer": 0.0,
+      "locked": 0.0,
+      "lost": 0.00849,
+      "p50": 3.072,
+      "p90": 11.6368,
+      "still": 0.05556
+    },
+    "events": {
+      "同窗多轴": [
+        0.86,
+        1.14
+      ],
+      "连续加速": [
+        0.57,
+        1.43
+      ],
+      "连续减速": [
+        2.0,
+        2.86
+      ],
+      "相邻换轴": [
+        4.0,
+        4.57
+      ]
+    },
+    "phaseCount": 14
+  },
+  {
+    "id": "CB:h1PjJ9_Yd2c.5.3",
+    "clip": "h1PjJ9_Yd2c.5.3",
+    "code": "N16",
+    "source": "h1PjJ9_Yd2c",
+    "labels": [
+      "unsteady",
+      "no-motion",
+      "regular-speed"
+    ],
+    "range": [
+      0,
+      4.07
+    ],
+    "samples": [
+      0,
+      7,
+      8,
+      14,
+      21,
+      28,
+      36,
+      43,
+      50,
+      57
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "发光小屏位于脸上方"
+      },
+      {
+        "index": 43,
+        "s": 3.07,
+        "observation": "手向一侧移，小屏离开近脸区域"
+      },
+      {
+        "index": 57,
+        "s": 4.07,
+        "observation": "近处深色轮廓盖住画面一角"
+      }
+    ],
+    "cluster": 12,
+    "pairs": [],
+    "measurement": {
+      "coverage": 0.914,
+      "interruptions": 3.0,
+      "edgeTravel": 0.27855,
+      "quietRange": 0.4166,
+      "quietMean": 0.48491,
+      "horizontal": 6.77588,
+      "vertical": 9.80929,
+      "scale": 6.61463,
+      "roll": 2.20772,
+      "residual": 4.21797,
+      "layer": 0.05197,
+      "locked": 0.03108,
+      "lost": 0.10828,
+      "p50": 7.921,
+      "p90": 14.1428,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0,
+        0.29
+      ],
+      "横向反转": [
+        0,
+        0.57
+      ],
+      "纵向反转": [
+        0,
+        0.57
+      ],
+      "近匀速": [
+        0.57,
+        1.43
+      ],
+      "连续减速": [
+        2.0,
+        2.86
+      ],
+      "连续加速": [
+        2.57,
+        3.43
+      ]
+    },
+    "phaseCount": 23
+  },
+  {
+    "id": "CB:8SphTOiOe6k.0.7",
+    "clip": "8SphTOiOe6k.0.7",
+    "code": "N17",
+    "source": "8SphTOiOe6k",
+    "labels": [
+      "minimal-shaking",
+      "complex-motion",
+      "regular-speed",
+      "dolly-in",
+      "truck-right",
+      "pan-right"
+    ],
+    "range": [
+      0,
+      5.14
+    ],
+    "samples": [
+      0,
+      9,
+      16,
+      18,
+      27,
+      28,
+      36,
+      45,
+      54,
+      63,
+      72
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "大屋檐在左，墙面横挡视线"
+      },
+      {
+        "index": 45,
+        "s": 3.21,
+        "observation": "转角退出，右方露出纵深长街"
+      },
+      {
+        "index": 72,
+        "s": 5.14,
+        "observation": "道路两侧向同一远点收拢"
+      }
+    ],
+    "cluster": 2,
+    "pairs": [],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.08963,
+      "quietRange": 0.2083,
+      "quietMean": 0.10988,
+      "horizontal": 15.63373,
+      "vertical": 3.88947,
+      "scale": 6.97393,
+      "roll": 2.04719,
+      "residual": 0.59648,
+      "layer": 0.00774,
+      "locked": 0.03033,
+      "lost": 0.03688,
+      "p50": 14.55,
+      "p90": 23.7103,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0,
+        0.29
+      ],
+      "连续加速": [
+        0,
+        0.86
+      ],
+      "近匀速": [
+        1.14,
+        2.0
+      ],
+      "连续减速": [
+        1.71,
+        2.57
+      ]
+    },
+    "phaseCount": 7
+  },
+  {
+    "id": "CB:lJXaNYTVjrQ.1.2",
+    "clip": "lJXaNYTVjrQ.1.2",
+    "code": "N18",
+    "source": "lJXaNYTVjrQ",
+    "labels": [
+      "no-shaking",
+      "complex-motion",
+      "regular-speed",
+      "dolly-in"
+    ],
+    "range": [
+      0,
+      15.71
+    ],
+    "samples": [
+      0,
+      28,
+      55,
+      82,
+      110,
+      138,
+      165,
+      192,
+      208,
+      220
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "暗底人物两侧各有一排灯"
+      },
+      {
+        "index": 165,
+        "s": 11.79,
+        "observation": "手从左入又撤，脸占幅增大"
+      },
+      {
+        "index": 220,
+        "s": 15.71,
+        "observation": "两侧灯点变虚，烟雾遮脸"
+      }
+    ],
+    "cluster": 9,
+    "pairs": [],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.25785,
+      "quietRange": 0.5,
+      "quietMean": 0.39263,
+      "horizontal": 0.87467,
+      "vertical": 1.92776,
+      "scale": 8.15191,
+      "roll": 0.98167,
+      "residual": 1.93649,
+      "layer": 0.05262,
+      "locked": 0.01548,
+      "lost": 0.03855,
+      "p50": 1.107,
+      "p90": 4.0122,
+      "still": 0.38182
+    },
+    "events": {
+      "同窗多轴": [
+        3.43,
+        3.71
+      ],
+      "连续加速": [
+        14.29,
+        15.14
+      ],
+      "连续减速": [
+        14.86,
+        15.71
+      ]
+    },
+    "phaseCount": 40
+  },
+  {
+    "id": "CB:mIiPt1YVkP8.10.2",
+    "clip": "mIiPt1YVkP8.10.2",
+    "code": "N19",
+    "source": "mIiPt1YVkP8",
+    "labels": [
+      "minimal-shaking",
+      "complex-motion",
+      "regular-speed",
+      "tilt-down"
+    ],
+    "range": [
+      0,
+      9.14
+    ],
+    "samples": [
+      0,
+      16,
+      28,
+      32,
+      48,
+      64,
+      80,
+      96,
+      112,
+      128
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "跑道白线由画底向远处收束"
+      },
+      {
+        "index": 80,
+        "s": 5.71,
+        "observation": "中间小物沿白线移动，地面范围扩大"
+      },
+      {
+        "index": 128,
+        "s": 9.14,
+        "observation": "跑道仍居中，无法凭速度断定实机升降"
+      }
+    ],
+    "cluster": 5,
+    "pairs": [],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.17186,
+      "quietRange": 0.2709,
+      "quietMean": 0.62193,
+      "horizontal": 0.34598,
+      "vertical": 4.00994,
+      "scale": 3.63452,
+      "roll": 0.55646,
+      "residual": 0.45686,
+      "layer": 0.00184,
+      "locked": 0.0,
+      "lost": 0.00333,
+      "p50": 3.398,
+      "p90": 6.0194,
+      "still": 0.0625
+    },
+    "events": {
+      "同窗多轴": [
+        0,
+        0.29
+      ],
+      "连续加速": [
+        1.14,
+        2.0
+      ],
+      "近匀速": [
+        3.14,
+        4.0
+      ],
+      "连续减速": [
+        6.0,
+        6.86
+      ]
+    },
+    "phaseCount": 15
+  },
+  {
+    "id": "CB:TktL3QR8Yg8.0.3",
+    "clip": "TktL3QR8Yg8.0.3",
+    "code": "N20",
+    "source": "TktL3QR8Yg8",
+    "labels": [
+      "static",
+      "no-motion",
+      "regular-speed"
+    ],
+    "range": [
+      0,
+      3.79
+    ],
+    "samples": [
+      0,
+      4,
+      7,
+      12,
+      13,
+      20,
+      26,
+      33,
+      40,
+      46,
+      53
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "桌面上方有大片暗部"
+      },
+      {
+        "index": 12,
+        "s": 0.86,
+        "observation": "浅色小物沿近景下行，手仍扶着它"
+      },
+      {
+        "index": 53,
+        "s": 3.79,
+        "observation": "手从上方压下，小物低头，背后圆窗未跟移"
+      }
+    ],
+    "cluster": 10,
+    "pairs": [],
+    "measurement": {
+      "coverage": 0.97889,
+      "interruptions": 1.0,
+      "edgeTravel": 0.13016,
+      "quietRange": 0.2084,
+      "quietMean": 0.17052,
+      "horizontal": 0.99716,
+      "vertical": 2.07303,
+      "scale": 2.26949,
+      "roll": 1.4554,
+      "residual": 3.33255,
+      "layer": 0.0669,
+      "locked": 0.00871,
+      "lost": 0.12969,
+      "p50": 1.435,
+      "p90": 6.3812,
+      "still": 0.46154
+    },
+    "events": {
+      "静后快起": [
+        0.29,
+        0.86
+      ],
+      "同窗多轴": [
+        0.57,
+        0.86
+      ],
+      "滚转反转": [
+        0.57,
+        1.14
+      ],
+      "连续减速": [
+        0.57,
+        1.43
+      ],
+      "静后缓起": [
+        2.0,
+        2.57
+      ],
+      "连续加速": [
+        2.0,
+        2.86
+      ]
+    },
+    "phaseCount": 15
+  },
+  {
+    "id": "CB:pNGMY3xVkVE.0.1",
+    "clip": "pNGMY3xVkVE.0.1",
+    "code": "N21",
+    "source": "pNGMY3xVkVE",
+    "labels": [
+      "minimal-shaking",
+      "complex-motion",
+      "slow-speed",
+      "dolly-in"
+    ],
+    "range": [
+      0,
+      10.5
+    ],
+    "samples": [
+      0,
+      18,
+      37,
+      55,
+      74,
+      92,
+      110,
+      122,
+      129,
+      130,
+      147
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "两侧人影夹住暗通道"
+      },
+      {
+        "index": 74,
+        "s": 5.29,
+        "observation": "中央出口发白，两边仍能看到肩线"
+      },
+      {
+        "index": 147,
+        "s": 10.5,
+        "observation": "亮雾吞掉出口细节，人物只剩暗边"
+      }
+    ],
+    "cluster": 9,
+    "pairs": [],
+    "measurement": {
+      "coverage": 0.98667,
+      "interruptions": 2.0,
+      "edgeTravel": 0.30452,
+      "quietRange": 0.625,
+      "quietMean": 0.85136,
+      "horizontal": 0.6625,
+      "vertical": 1.20514,
+      "scale": 4.98949,
+      "roll": 0.99623,
+      "residual": 1.63802,
+      "layer": 0.03304,
+      "locked": 0.00692,
+      "lost": 0.09622,
+      "p50": 1.354,
+      "p90": 2.3975,
+      "still": 0.27778
+    },
+    "events": {
+      "相邻换轴": [
+        2.86,
+        3.43
+      ],
+      "静后缓起": [
+        8.71,
+        9.29
+      ]
+    },
+    "phaseCount": 49
+  },
+  {
+    "id": "CB:RolttrarOOA.0.5",
+    "clip": "RolttrarOOA.0.5",
+    "code": "N22",
+    "source": "RolttrarOOA",
+    "labels": [
+      "static",
+      "no-motion",
+      "regular-speed"
+    ],
+    "range": [
+      0,
+      4.0
+    ],
+    "samples": [
+      0,
+      7,
+      14,
+      21,
+      28,
+      35,
+      42,
+      49,
+      56
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "右侧后脑与左侧脸分占两半"
+      },
+      {
+        "index": 28,
+        "s": 2.0,
+        "observation": "左脸嘴形改变，背景小物相近"
+      },
+      {
+        "index": 56,
+        "s": 4.0,
+        "observation": "头部关系仍稳，未见明显换位"
+      }
+    ],
+    "cluster": 1,
+    "pairs": [],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.00894,
+      "quietRange": 0.0625,
+      "quietMean": 0.3465,
+      "horizontal": 0.2853,
+      "vertical": 0.23878,
+      "scale": 0.46524,
+      "roll": 0.08131,
+      "residual": 0.28767,
+      "layer": 0.00092,
+      "locked": 0.0,
+      "lost": 0.0,
+      "p50": 0.3895,
+      "p90": 0.6107,
+      "still": 1.0
+    },
+    "events": {},
+    "phaseCount": 1
+  },
+  {
+    "id": "CB:Vm-b2AVwARw.1.4",
+    "clip": "Vm-b2AVwARw.1.4",
+    "code": "N23",
+    "source": "Vm-b2AVwARw",
+    "labels": [
+      "no-shaking",
+      "complex-motion",
+      "regular-speed",
+      "truck-right",
+      "pan-right"
+    ],
+    "range": [
+      0,
+      3.57
+    ],
+    "samples": [
+      0,
+      6,
+      12,
+      19,
+      25,
+      31,
+      38,
+      44,
+      50
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "画中圆盘与小模型占大部"
+      },
+      {
+        "index": 19,
+        "s": 1.36,
+        "observation": "相邻的多层圆台从右侧进入，两组边缘同框"
+      },
+      {
+        "index": 50,
+        "s": 3.57,
+        "observation": "单层盘退到左边，多层圆台居中"
+      }
+    ],
+    "cluster": 2,
+    "pairs": [],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.06813,
+      "quietRange": 0.0625,
+      "quietMean": 0.01795,
+      "horizontal": 17.54397,
+      "vertical": 6.58796,
+      "scale": 3.85943,
+      "roll": 1.41299,
+      "residual": 0.44503,
+      "layer": 0.0,
+      "locked": 0.0,
+      "lost": 0.02201,
+      "p50": 18.248,
+      "p90": 38.0689,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0,
+        0.29
+      ],
+      "连续加速": [
+        0,
+        0.86
+      ],
+      "连续减速": [
+        0.86,
+        1.71
+      ]
+    },
+    "phaseCount": 7
+  },
+  {
+    "id": "CB:wm7U8nEH59o.0.0",
+    "clip": "wm7U8nEH59o.0.0",
+    "code": "N24",
+    "source": "wm7U8nEH59o",
+    "labels": [
+      "unsteady",
+      "complex-motion",
+      "regular-speed",
+      "truck-left",
+      "side-tracking"
+    ],
+    "range": [
+      0,
+      3.0
+    ],
+    "samples": [
+      0,
+      5,
+      10,
+      16,
+      21,
+      26,
+      32,
+      37,
+      42
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "暗车内侧脸被一条亮线勾出"
+      },
+      {
+        "index": 21,
+        "s": 1.5,
+        "observation": "窗外小灯从后方闪过"
+      },
+      {
+        "index": 42,
+        "s": 3.0,
+        "observation": "亮斑移出，脸仍在近似位置"
+      }
+    ],
+    "cluster": 3,
+    "pairs": [],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.09982,
+      "quietRange": 0.125,
+      "quietMean": 0.70881,
+      "horizontal": 4.57525,
+      "vertical": 5.79279,
+      "scale": 8.76784,
+      "roll": 4.3446,
+      "residual": 2.835,
+      "layer": 0.07677,
+      "locked": 0.07415,
+      "lost": 0.12783,
+      "p50": 9.2085,
+      "p90": 11.5271,
+      "still": 0.0
+    },
+    "events": {
+      "相邻换轴": [
+        0,
+        0.57
+      ],
+      "连续加速": [
+        0,
+        0.86
+      ],
+      "同窗多轴": [
+        0.57,
+        0.86
+      ],
+      "尺度反转": [
+        0.86,
+        1.43
+      ],
+      "横向反转": [
+        1.71,
+        2.29
+      ],
+      "近匀速": [
+        1.71,
+        2.57
+      ],
+      "连续减速": [
+        2.0,
+        2.86
+      ]
+    },
+    "phaseCount": 14
+  },
+  {
+    "id": "CB:upC8hjr2b4g.6.4",
+    "clip": "upC8hjr2b4g.6.4",
+    "code": "N25",
+    "source": "upC8hjr2b4g",
+    "labels": [
+      "minimal-shaking",
+      "complex-motion",
+      "regular-speed",
+      "dolly-in",
+      "pan-right",
+      "tilt-up"
+    ],
+    "range": [
+      0,
+      5.36
+    ],
+    "samples": [
+      0,
+      9,
+      19,
+      28,
+      38,
+      47,
+      56,
+      66,
+      75
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "蓝衣小人位于多排白色人形之间"
+      },
+      {
+        "index": 38,
+        "s": 2.71,
+        "observation": "前后轮廓叠在一起，近侧变虚"
+      },
+      {
+        "index": 75,
+        "s": 5.36,
+        "observation": "白色人形放大，中心变软，不能确认身份"
+      }
+    ],
+    "cluster": 4,
+    "pairs": [
+      "推进与上仰"
+    ],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.0445,
+      "quietRange": 0.1458,
+      "quietMean": 0.27632,
+      "horizontal": 1.89655,
+      "vertical": 1.7376,
+      "scale": 1.63022,
+      "roll": 0.12836,
+      "residual": 0.24872,
+      "layer": 0.0,
+      "locked": 0.0,
+      "lost": 0.00204,
+      "p50": 2.657,
+      "p90": 3.0982,
+      "still": 0.0
+    },
+    "events": {
+      "近匀速": [
+        0.57,
+        1.43
+      ]
+    },
+    "phaseCount": 2
+  },
+  {
+    "id": "CB:RZs5Hz1klno.1.1",
+    "clip": "RZs5Hz1klno.1.1",
+    "code": "N26",
+    "source": "RZs5Hz1klno",
+    "labels": [
+      "no-shaking",
+      "complex-motion",
+      "regular-speed",
+      "dolly-in",
+      "pedestal-down",
+      "pan-left"
+    ],
+    "range": [
+      0,
+      7.64
+    ],
+    "samples": [
+      0,
+      13,
+      27,
+      40,
+      54,
+      67,
+      80,
+      94,
+      107
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "竖隔板挡住部分深色屏幕"
+      },
+      {
+        "index": 80,
+        "s": 5.71,
+        "observation": "隔板滑向左边，屏幕边界打开"
+      },
+      {
+        "index": 107,
+        "s": 7.64,
+        "observation": "彩色界面占右侧，隔板仍留一条边"
+      }
+    ],
+    "cluster": 5,
+    "pairs": [
+      "推进与下降"
+    ],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.15222,
+      "quietRange": 0.3333,
+      "quietMean": 0.45409,
+      "horizontal": 0.84726,
+      "vertical": 2.5804,
+      "scale": 13.84323,
+      "roll": 1.19618,
+      "residual": 0.56028,
+      "layer": 0.00317,
+      "locked": 0.00935,
+      "lost": 0.01634,
+      "p50": 2.686,
+      "p90": 3.6384,
+      "still": 0.03704
+    },
+    "events": {
+      "同窗多轴": [
+        0,
+        0.29
+      ],
+      "连续加速": [
+        6.29,
+        7.14
+      ]
+    },
+    "phaseCount": 5
+  },
+  {
+    "id": "CB:6h6bMAWLYAI.8.0",
+    "clip": "6h6bMAWLYAI.8.0",
+    "code": "N27",
+    "source": "6h6bMAWLYAI",
+    "labels": [
+      "minimal-shaking",
+      "complex-motion",
+      "regular-speed"
+    ],
+    "range": [
+      0,
+      9.21
+    ],
+    "samples": [
+      0,
+      16,
+      32,
+      48,
+      64,
+      81,
+      97,
+      113,
+      129
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "三个人围桌，画底有固定横条"
+      },
+      {
+        "index": 64,
+        "s": 4.57,
+        "observation": "左人抬手遮嘴，右人出框"
+      },
+      {
+        "index": 129,
+        "s": 9.21,
+        "observation": "右人再入，后面的亮色底图仍在"
+      }
+    ],
+    "cluster": 6,
+    "pairs": [],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.07762,
+      "quietRange": 0.0833,
+      "quietMean": 0.03414,
+      "horizontal": 3.22976,
+      "vertical": 2.58522,
+      "scale": 7.18852,
+      "roll": 1.01117,
+      "residual": 1.24085,
+      "layer": 0.03501,
+      "locked": 0.11173,
+      "lost": 0.02542,
+      "p50": 3.067,
+      "p90": 11.3757,
+      "still": 0.0625
+    },
+    "events": {
+      "连续加速": [
+        2.29,
+        3.14
+      ],
+      "同窗多轴": [
+        2.86,
+        3.14
+      ],
+      "近匀速": [
+        3.14,
+        4.0
+      ],
+      "连续减速": [
+        3.71,
+        4.57
+      ]
+    },
+    "phaseCount": 28
+  },
+  {
+    "id": "CB:wQ09HsEKmvE.1.1",
+    "clip": "wQ09HsEKmvE.1.1",
+    "code": "N28",
+    "source": "wQ09HsEKmvE",
+    "labels": [
+      "minimal-shaking",
+      "complex-motion",
+      "regular-speed",
+      "pan-right",
+      "tilt-up",
+      "tilt-tracking"
+    ],
+    "range": [
+      0,
+      4.79
+    ],
+    "samples": [
+      0,
+      8,
+      17,
+      25,
+      34,
+      42,
+      50,
+      59,
+      67
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "俯视行人跨过亮暗边界"
+      },
+      {
+        "index": 42,
+        "s": 3.0,
+        "observation": "右上出现长影，影子先抵近中部"
+      },
+      {
+        "index": 67,
+        "s": 4.79,
+        "observation": "右边第二人可辨，两条影子方向一致"
+      }
+    ],
+    "cluster": 7,
+    "pairs": [],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.14051,
+      "quietRange": 0.1458,
+      "quietMean": 0.21844,
+      "horizontal": 4.92514,
+      "vertical": 14.55834,
+      "scale": 4.38932,
+      "roll": 1.99214,
+      "residual": 3.59306,
+      "layer": 0.14293,
+      "locked": 0.31165,
+      "lost": 0.11721,
+      "p50": 14.373,
+      "p90": 22.6926,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0,
+        0.29
+      ],
+      "连续减速": [
+        0,
+        0.86
+      ],
+      "相邻换轴": [
+        0.29,
+        0.86
+      ],
+      "连续加速": [
+        0.86,
+        1.71
+      ]
+    },
+    "phaseCount": 13
+  },
+  {
+    "id": "CB:Uofofz62A2E.0.2",
+    "clip": "Uofofz62A2E.0.2",
+    "code": "N29",
+    "source": "Uofofz62A2E",
+    "labels": [
+      "very-unsteady",
+      "complex-motion",
+      "regular-speed",
+      "truck-right",
+      "side-tracking"
+    ],
+    "range": [
+      0,
+      4.71
+    ],
+    "samples": [
+      0,
+      8,
+      16,
+      25,
+      33,
+      41,
+      50,
+      58,
+      66
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "圆形暗边内，滑板在台沿附近"
+      },
+      {
+        "index": 33,
+        "s": 2.36,
+        "observation": "脚从板面伸出，建筑边缘弯曲"
+      },
+      {
+        "index": 66,
+        "s": 4.71,
+        "observation": "人向前方远离，环形暗边仍在"
+      }
+    ],
+    "cluster": 8,
+    "pairs": [],
+    "measurement": {
+      "coverage": 0.95329,
+      "interruptions": 1.0,
+      "edgeTravel": 0.12495,
+      "quietRange": 0.2083,
+      "quietMean": 0.20491,
+      "horizontal": 9.47957,
+      "vertical": 8.93315,
+      "scale": 5.9585,
+      "roll": 14.1464,
+      "residual": 5.49085,
+      "layer": 0.11775,
+      "locked": 0.03729,
+      "lost": 0.15519,
+      "p50": 12.15,
+      "p90": 20.4968,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0,
+        0.29
+      ],
+      "横向反转": [
+        0,
+        0.57
+      ],
+      "连续加速": [
+        0.29,
+        1.14
+      ],
+      "连续减速": [
+        0.86,
+        1.71
+      ],
+      "纵向反转": [
+        2.0,
+        2.57
+      ],
+      "尺度反转": [
+        2.0,
+        2.57
+      ],
+      "滚转反转": [
+        2.0,
+        2.57
+      ]
+    },
+    "phaseCount": 24
+  },
+  {
+    "id": "CB:oRt5NPY7yYA.3.3",
+    "clip": "oRt5NPY7yYA.3.3",
+    "code": "N30",
+    "source": "oRt5NPY7yYA",
+    "labels": [
+      "static",
+      "no-motion",
+      "regular-speed"
+    ],
+    "range": [
+      0,
+      3.86
+    ],
+    "samples": [
+      0,
+      7,
+      14,
+      20,
+      27,
+      34,
+      40,
+      47,
+      54
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "蓝色线框向一侧密集排列"
+      },
+      {
+        "index": 27,
+        "s": 1.93,
+        "observation": "正面轮廓变窄，纵线相互遮合"
+      },
+      {
+        "index": 54,
+        "s": 3.86,
+        "observation": "密集竖线换到另一边，外框没有实景标定"
+      }
+    ],
+    "cluster": 9,
+    "pairs": [],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.21227,
+      "quietRange": 0.6667,
+      "quietMean": 0.64811,
+      "horizontal": 1.76415,
+      "vertical": 0.63478,
+      "scale": 2.73534,
+      "roll": 2.67745,
+      "residual": 3.51973,
+      "layer": 0.07226,
+      "locked": 0.01582,
+      "lost": 0.15051,
+      "p50": 1.013,
+      "p90": 5.1414,
+      "still": 0.46154
+    },
+    "events": {
+      "静后缓起": [
+        0.29,
+        0.86
+      ],
+      "连续加速": [
+        0.29,
+        1.14
+      ],
+      "同窗多轴": [
+        0.86,
+        1.14
+      ],
+      "相邻换轴": [
+        1.14,
+        1.71
+      ],
+      "横向反转": [
+        2.0,
+        2.57
+      ]
+    },
+    "phaseCount": 12
+  },
+  {
+    "id": "CB:GdRJCTR1KDQ.1.3",
+    "clip": "GdRJCTR1KDQ.1.3",
+    "code": "N31",
+    "source": "GdRJCTR1KDQ",
+    "labels": [
+      "static",
+      "no-motion",
+      "regular-speed"
+    ],
+    "range": [
+      0,
+      9.21
+    ],
+    "samples": [
+      0,
+      16,
+      32,
+      48,
+      64,
+      81,
+      97,
+      113,
+      129
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "西瓜置中，底下有人手托住"
+      },
+      {
+        "index": 48,
+        "s": 3.43,
+        "observation": "小白点靠近，随后红色碎片在顶部张开"
+      },
+      {
+        "index": 129,
+        "s": 9.21,
+        "observation": "两瓣分离，底部托物留在相近位置"
+      }
+    ],
+    "cluster": 10,
+    "pairs": [],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.13728,
+      "quietRange": 0.2291,
+      "quietMean": 0.23269,
+      "horizontal": 0.32403,
+      "vertical": 0.65438,
+      "scale": 5.07215,
+      "roll": 0.27612,
+      "residual": 0.83496,
+      "layer": 0.02281,
+      "locked": 0.01395,
+      "lost": 0.01715,
+      "p50": 0.7275,
+      "p90": 1.529,
+      "still": 0.59375
+    },
+    "events": {},
+    "phaseCount": 7
+  },
+  {
+    "id": "CB:urgDBUXShos.0.4",
+    "clip": "urgDBUXShos.0.4",
+    "code": "N32",
+    "source": "urgDBUXShos",
+    "labels": [
+      "minimal-shaking",
+      "complex-motion",
+      "regular-speed",
+      "arc-CCW"
+    ],
+    "range": [
+      0,
+      6.29
+    ],
+    "samples": [
+      0,
+      11,
+      22,
+      33,
+      44,
+      55,
+      66,
+      77,
+      88
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "一张浅色脸从背影外露出"
+      },
+      {
+        "index": 55,
+        "s": 3.93,
+        "observation": "两张脸短时分开，近侧后脑再盖住中部"
+      },
+      {
+        "index": 88,
+        "s": 6.29,
+        "observation": "另一张脸从右边露出，原先正脸退到背面"
+      }
+    ],
+    "cluster": 11,
+    "pairs": [],
+    "measurement": {
+      "coverage": 0.81558,
+      "interruptions": 11.0,
+      "edgeTravel": 0.27911,
+      "quietRange": 0.4375,
+      "quietMean": 0.55665,
+      "horizontal": 32.46013,
+      "vertical": 7.59224,
+      "scale": 26.17361,
+      "roll": 9.33943,
+      "residual": 14.71392,
+      "layer": 0.19393,
+      "locked": 0.08392,
+      "lost": 0.29018,
+      "p50": 34.318,
+      "p90": 71.189,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0,
+        0.29
+      ],
+      "滚转反转": [
+        0.29,
+        0.86
+      ],
+      "横向反转": [
+        3.79,
+        4.36
+      ],
+      "连续加速": [
+        3.79,
+        4.64
+      ]
+    },
+    "phaseCount": 41
+  },
+  {
+    "id": "CB:vQwotuKuUzE.0.0",
+    "clip": "vQwotuKuUzE.0.0",
+    "code": "N33",
+    "source": "vQwotuKuUzE",
+    "labels": [
+      "no-shaking",
+      "complex-motion",
+      "regular-speed",
+      "arc-CCW"
+    ],
+    "range": [
+      0,
+      8.29
+    ],
+    "samples": [
+      0,
+      14,
+      29,
+      44,
+      58,
+      72,
+      87,
+      102,
+      116
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "单人背面和斜梁挡住亮天空"
+      },
+      {
+        "index": 72,
+        "s": 5.14,
+        "observation": "右下多出第二张脸，左人手还在耳边"
+      },
+      {
+        "index": 116,
+        "s": 8.29,
+        "observation": "两人同框，右人抬手，背景变亮"
+      }
+    ],
+    "cluster": 12,
+    "pairs": [],
+    "measurement": {
+      "coverage": 0.98311,
+      "interruptions": 2.0,
+      "edgeTravel": 0.2586,
+      "quietRange": 0.4792,
+      "quietMean": 0.43002,
+      "horizontal": 6.57223,
+      "vertical": 10.75119,
+      "scale": 13.73324,
+      "roll": 8.16424,
+      "residual": 2.60565,
+      "layer": 0.05276,
+      "locked": 0.02945,
+      "lost": 0.08881,
+      "p50": 11.552,
+      "p90": 26.3091,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0,
+        0.29
+      ],
+      "横向反转": [
+        0,
+        0.57
+      ],
+      "滚转反转": [
+        0.93,
+        1.5
+      ],
+      "近匀速": [
+        1.21,
+        2.07
+      ],
+      "连续减速": [
+        2.36,
+        3.21
+      ],
+      "尺度反转": [
+        3.64,
+        4.21
+      ],
+      "连续加速": [
+        3.64,
+        4.5
+      ]
+    },
+    "phaseCount": 33
+  },
+  {
+    "id": "CB:yKHjA7oooPE.4.2",
+    "clip": "yKHjA7oooPE.4.2",
+    "code": "N34",
+    "source": "yKHjA7oooPE",
+    "labels": [
+      "static",
+      "no-motion",
+      "regular-speed"
+    ],
+    "range": [
+      0,
+      6.07
+    ],
+    "samples": [
+      0,
+      11,
+      21,
+      32,
+      42,
+      53,
+      64,
+      74,
+      85
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "彩色形块包围暗圆口"
+      },
+      {
+        "index": 42,
+        "s": 3.0,
+        "observation": "内部图案及小点变化，外侧花状形块位置相近"
+      },
+      {
+        "index": 85,
+        "s": 6.07,
+        "observation": "绿色区域内有黑点，背景近固定"
+      }
+    ],
+    "cluster": 1,
+    "pairs": [],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.03745,
+      "quietRange": 0.1041,
+      "quietMean": 0.28391,
+      "horizontal": 0.07133,
+      "vertical": 0.13428,
+      "scale": 0.3216,
+      "roll": 0.18633,
+      "residual": 0.30549,
+      "layer": 0.01394,
+      "locked": 0.0,
+      "lost": 0.00906,
+      "p50": 0.157,
+      "p90": 0.212,
+      "still": 1.0
+    },
+    "events": {},
+    "phaseCount": 1
+  },
+  {
+    "id": "CB:VaSlqE0Nx2Q.7.2",
+    "clip": "VaSlqE0Nx2Q.7.2",
+    "code": "N35",
+    "source": "VaSlqE0Nx2Q",
+    "labels": [
+      "unsteady",
+      "complex-motion",
+      "regular-speed",
+      "truck-right",
+      "side-tracking",
+      "lead-tracking"
+    ],
+    "range": [
+      0,
+      6.29
+    ],
+    "samples": [
+      0,
+      11,
+      22,
+      33,
+      44,
+      55,
+      66,
+      77,
+      88
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "人沿林地右侧移动"
+      },
+      {
+        "index": 44,
+        "s": 3.14,
+        "observation": "近树干从人旁穿过，躯干一度与树贴合"
+      },
+      {
+        "index": 88,
+        "s": 6.29,
+        "observation": "人再回到中部偏左，树干退到侧边"
+      }
+    ],
+    "cluster": 3,
+    "pairs": [],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.11731,
+      "quietRange": 0.25,
+      "quietMean": 0.26873,
+      "horizontal": 9.33572,
+      "vertical": 3.4091,
+      "scale": 7.21458,
+      "roll": 11.10479,
+      "residual": 2.95119,
+      "layer": 0.10087,
+      "locked": 0.05524,
+      "lost": 0.0627,
+      "p50": 10.7025,
+      "p90": 17.1838,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0,
+        0.29
+      ],
+      "连续加速": [
+        0,
+        0.86
+      ],
+      "连续减速": [
+        0.86,
+        1.71
+      ],
+      "近匀速": [
+        2.0,
+        2.86
+      ]
+    },
+    "phaseCount": 12
+  },
+  {
+    "id": "CB:LNHBMFCzznE.5.9",
+    "clip": "LNHBMFCzznE.5.9",
+    "code": "N36",
+    "source": "LNHBMFCzznE",
+    "labels": [
+      "minimal-shaking",
+      "complex-motion",
+      "regular-speed",
+      "pan-left",
+      "pan-tracking"
+    ],
+    "range": [
+      0,
+      3.86
+    ],
+    "samples": [
+      0,
+      7,
+      14,
+      20,
+      27,
+      34,
+      40,
+      47,
+      54
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "蓝底人物面朝一侧"
+      },
+      {
+        "index": 34,
+        "s": 2.43,
+        "observation": "脸转向正面，双手分开"
+      },
+      {
+        "index": 54,
+        "s": 3.86,
+        "observation": "手伸向画面右侧，面朝方向跟着变"
+      }
+    ],
+    "cluster": 3,
+    "pairs": [],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.1329,
+      "quietRange": 0.125,
+      "quietMean": 0.65379,
+      "horizontal": 7.78438,
+      "vertical": 3.11393,
+      "scale": 7.76617,
+      "roll": 5.96663,
+      "residual": 2.07014,
+      "layer": 0.08005,
+      "locked": 0.06208,
+      "lost": 0.01802,
+      "p50": 8.124,
+      "p90": 14.1088,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0,
+        0.29
+      ],
+      "滚转反转": [
+        0.57,
+        1.14
+      ],
+      "纵向反转": [
+        0.86,
+        1.43
+      ],
+      "横向反转": [
+        1.43,
+        2.0
+      ],
+      "连续加速": [
+        2.29,
+        3.14
+      ],
+      "连续减速": [
+        2.86,
+        3.71
+      ]
+    },
+    "phaseCount": 18
+  },
+  {
+    "id": "CB:0kpu6VM3rZU.5",
+    "clip": "0kpu6VM3rZU.5",
+    "code": "N37",
+    "source": "0kpu6VM3rZU",
+    "labels": [
+      "unsteady",
+      "complex-motion",
+      "regular-speed",
+      "zoom-out"
+    ],
+    "range": [
+      0,
+      3.64
+    ],
+    "samples": [
+      0,
+      6,
+      13,
+      19,
+      26,
+      32,
+      38,
+      45,
+      51
+    ],
+    "continuous": [],
+    "scope": "全段抽样",
+    "frames": [
+      {
+        "index": 0,
+        "s": 0,
+        "observation": "单人脸在中间，左下话筒已露"
+      },
+      {
+        "index": 13,
+        "s": 0.93,
+        "observation": "另一张脸从左缘进入，话筒位于中间"
+      },
+      {
+        "index": 51,
+        "s": 3.64,
+        "observation": "两人面向彼此，背后人群仍可见"
+      }
+    ],
+    "cluster": 6,
+    "pairs": [],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.11216,
+      "quietRange": 0.1042,
+      "quietMean": 0.04489,
+      "horizontal": 5.38599,
+      "vertical": 2.91526,
+      "scale": 14.27316,
+      "roll": 1.42593,
+      "residual": 1.55157,
+      "layer": 0.04715,
+      "locked": 0.06154,
+      "lost": 0.02142,
+      "p50": 3.163,
+      "p90": 18.6042,
+      "still": 0.0
+    },
+    "events": {
+      "同窗多轴": [
+        0.29,
+        0.57
+      ],
+      "连续加速": [
+        0,
+        0.86
+      ],
+      "连续减速": [
+        0.57,
+        1.43
+      ]
+    },
+    "phaseCount": 11
+  },
+  {
+    "id": "CB:0u4NY-YtVII.5.2",
+    "clip": "0u4NY-YtVII.5.2",
+    "code": "N38",
+    "source": "0u4NY-YtVII",
+    "labels": [
+      "no-shaking",
+      "complex-motion",
+      "fast-speed",
+      "zoom-out"
+    ],
+    "range": [
+      1.86,
+      4.86
+    ],
+    "samples": [],
+    "continuous": [
+      1.86,
+      4.86
+    ],
+    "scope": "仅局部连续帧",
+    "frames": [
+      {
+        "index": 26,
+        "s": 1.86,
+        "observation": "高亮轮廓内两个图标可辨"
+      },
+      {
+        "index": 48,
+        "s": 3.43,
+        "observation": "原轮廓缩到左下，右边逐渐露出另一块大陆"
+      },
+      {
+        "index": 68,
+        "s": 4.86,
+        "observation": "弧线向右上展开，两个地区的关系变得可读"
+      }
+    ],
+    "cluster": 12,
+    "pairs": [],
+    "measurement": {
+      "coverage": 0.98946,
+      "interruptions": 1.0,
+      "edgeTravel": 0.35246,
+      "quietRange": 0.3333,
+      "quietMean": 0.72829,
+      "horizontal": 9.19119,
+      "vertical": 15.61726,
+      "scale": 33.50439,
+      "roll": 0.17984,
+      "residual": 0.28514,
+      "layer": 0.00287,
+      "locked": 0.03261,
+      "lost": 0.02075,
+      "p50": 0.056,
+      "p90": 63.373,
+      "still": 0.69565
+    },
+    "events": {
+      "静后快起": [
+        2.0,
+        2.57
+      ],
+      "同窗多轴": [
+        2.29,
+        2.57
+      ],
+      "连续加速": [
+        2.0,
+        2.86
+      ],
+      "连续减速": [
+        3.57,
+        4.43
+      ],
+      "快后停顿": [
+        4.14,
+        4.71
+      ]
+    },
+    "phaseCount": 12
+  },
+  {
+    "id": "CB:rs4B8-qoY1I.7.4",
+    "clip": "rs4B8-qoY1I.7.4",
+    "code": "N39",
+    "source": "rs4B8-qoY1I",
+    "labels": [
+      "no-shaking",
+      "complex-motion",
+      "regular-speed",
+      "aerial-tracking"
+    ],
+    "range": [
+      8.0,
+      10.43
+    ],
+    "samples": [],
+    "continuous": [
+      8.0,
+      10.43
+    ],
+    "scope": "仅局部连续帧",
+    "frames": [
+      {
+        "index": 112,
+        "s": 8.0,
+        "observation": "下方界面条固定，暗底亮点靠近左侧"
+      },
+      {
+        "index": 129,
+        "s": 9.21,
+        "observation": "地砖相对亮点位置短时稳定"
+      },
+      {
+        "index": 146,
+        "s": 10.43,
+        "observation": "亮点与地砖又错开，界面条仍未移位"
+      }
+    ],
+    "cluster": 7,
+    "pairs": [],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.09875,
+      "quietRange": 0.2084,
+      "quietMean": 0.61649,
+      "horizontal": 9.96227,
+      "vertical": 3.93371,
+      "scale": 0.21868,
+      "roll": 0.10588,
+      "residual": 0.72725,
+      "layer": 0.05164,
+      "locked": 0.64774,
+      "lost": 0.00911,
+      "p50": 14.418,
+      "p90": 21.7055,
+      "still": 0.19444
+    },
+    "events": {
+      "连续加速": [
+        0,
+        0.86
+      ],
+      "连续减速": [
+        0.57,
+        1.43
+      ],
+      "同窗多轴": [
+        1.43,
+        1.71
+      ],
+      "近匀速": [
+        2.29,
+        3.14
+      ],
+      "快后停顿": [
+        6.29,
+        6.86
+      ],
+      "静后快起": [
+        8.29,
+        8.86
+      ],
+      "停后再起": [
+        8.86,
+        9.71
+      ]
+    },
+    "phaseCount": 30
+  },
+  {
+    "id": "CB:30KKutVrpDs.0.1",
+    "clip": "30KKutVrpDs.0.1",
+    "code": "N40",
+    "source": "30KKutVrpDs",
+    "labels": [
+      "very-unsteady",
+      "complex-motion",
+      "regular-speed",
+      "arc-CCW"
+    ],
+    "range": [
+      1.0,
+      2.86
+    ],
+    "samples": [],
+    "continuous": [
+      1.0,
+      2.86
+    ],
+    "scope": "仅局部连续帧",
+    "frames": [
+      {
+        "index": 14,
+        "s": 1.0,
+        "observation": "人和长凳同框，手靠近身侧"
+      },
+      {
+        "index": 21,
+        "s": 1.5,
+        "observation": "手向外伸，浅色小片与手分开"
+      },
+      {
+        "index": 40,
+        "s": 2.86,
+        "observation": "小片保持在手外，墙角与长凳方向仍略有改变"
+      }
+    ],
+    "cluster": 8,
+    "pairs": [],
+    "measurement": {
+      "coverage": 1.0,
+      "interruptions": 0.0,
+      "edgeTravel": 0.13982,
+      "quietRange": 0.2292,
+      "quietMean": 0.04744,
+      "horizontal": 19.41677,
+      "vertical": 8.18169,
+      "scale": 21.06137,
+      "roll": 4.58912,
+      "residual": 4.445,
+      "layer": 0.14223,
+      "locked": 0.08833,
+      "lost": 0.08608,
+      "p50": 15.405,
+      "p90": 43.792,
+      "still": 0.2
+    },
+    "events": {
+      "静后快起": [
+        1.14,
+        1.71
+      ],
+      "同窗多轴": [
+        1.43,
+        1.71
+      ],
+      "横向反转": [
+        1.43,
+        2.0
+      ],
+      "纵向反转": [
+        1.43,
+        2.0
+      ],
+      "连续加速": [
+        2.57,
+        3.43
+      ],
+      "连续减速": [
+        3.14,
+        4.0
+      ],
+      "近匀速": [
+        3.71,
+        4.57
+      ],
+      "尺度反转": [
+        5.71,
+        6.29
+      ]
+    },
+    "phaseCount": 26
+  }
+]

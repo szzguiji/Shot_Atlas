@@ -6,6 +6,12 @@
 
 [通用拆解方法 1.3](METHOD.md) 先沿全片寻找变化，再分别挑出值得暂停、值得连看和值得细听的地方，最后结合剧情判断哪种设计最值得学。
 
+## 原创导演实验
+
+[TASK_008A–E 总览与复盘](reports/TASK_008/README.md) · [创作流程](reports/TASK_008E/METHOD.md) · [《第四次换手》双版](reports/TASK_008D/TASK_008D_AB.mp4) · [《最后一块面包》三版](reports/TASK_008E/TASK_008E_ABC.mp4)
+
+从一句情境出发，记录选案依据，再检索拍法、制作动态分镜、复查误读。实验保留独立快照，不改变 Film 或正式检索入口。
+
 ## 从拆解到导演选择
 
 [005F–007E 成果索引与复盘](reports/TASK_007/README.md) · [《伞往回走》三种取景](reports/TASK_007C/TASK_007C.html) · [三维预演与切点对照](reports/TASK_007D/preview.mp4) · [《最后一贯》双人版](reports/TASK_007E/2X.mp4) / [单人版](reports/TASK_007E/2Y.mp4)

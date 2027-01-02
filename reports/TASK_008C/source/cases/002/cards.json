@@ -1,0 +1,144 @@
+{
+  "source": "仙剑奇侠传｜雨中对决（上传节选）",
+  "fps": 30,
+  "time": "end_s exclusive; windows for review, not cut boundaries",
+  "cards": [
+    {
+      "id": "002-01",
+      "question": "怎样让不到一秒的碎片值得回看？",
+      "keywords": [
+        "闪切",
+        "重现",
+        "出场"
+      ],
+      "evidence_and_conditions": "2.53–3.20 已给手、半张脸和伞影，轮廓可辨",
+      "sequence": "回到握伞的位置，沿发丝看到眼神，最后留全身和空地",
+      "tradeoff": "只想隐瞒身份时，先闪出清楚侧影可能过早",
+      "windows": [
+        {
+          "section": "怎样让不到一秒的碎片值得回看？",
+          "start_s": 1.8,
+          "end_s": 9
+        }
+      ]
+    },
+    {
+      "id": "002-02",
+      "question": "怎样在开口前拍出两个人还有旧情？",
+      "keywords": [
+        "道具",
+        "移焦",
+        "赴约"
+      ],
+      "evidence_and_conditions": "剑先出现，随后能看清两坛酒",
+      "sequence": "先看物，换焦看接收者，进入伞下，递出后再问",
+      "tradeoff": "若看不出道具能分享，递出的动作应提早",
+      "windows": [
+        {
+          "section": "怎样在开口前拍出两个人还有旧情？",
+          "start_s": 12,
+          "end_s": 51
+        }
+      ]
+    },
+    {
+      "id": "002-03",
+      "question": "怎样让观众担心一个人会不会下狠手？",
+      "keywords": [
+        "遮挡",
+        "伞",
+        "反应"
+      ],
+      "evidence_and_conditions": "地上已有伞和剑，观众知道谁占上风",
+      "sequence": "露出挥击，伞挡落点，顺身体下移，等对方转脸",
+      "tradeoff": "直立的剑先已存在，单看它不能证明收手",
+      "windows": [
+        {
+          "section": "怎样让观众担心一个人会不会下狠手？",
+          "start_s": 125,
+          "end_s": 146
+        }
+      ]
+    },
+    {
+      "id": "002-04",
+      "question": "怎样让一句告别显得难说出口？",
+      "keywords": [
+        "停顿",
+        "前景",
+        "声音"
+      ],
+      "evidence_and_conditions": "被否认的人还留在画里",
+      "sequence": "保留听者的模糊轮廓，停在说话者脸上，让雨声进入断句",
+      "tradeoff": "若关键在听者作出的决定，应更早切回",
+      "windows": [
+        {
+          "section": "怎样让一句告别显得难说出口？",
+          "start_s": 146,
+          "end_s": 166
+        }
+      ]
+    },
+    {
+      "id": "002-05",
+      "question": "怎样延迟交代一次突发动作？",
+      "keywords": [
+        "动作重叠",
+        "画外",
+        "反应"
+      ],
+      "evidence_and_conditions": "呼声引发转头，贴近后两人的表情值得读",
+      "sequence": "重叠回身，用声音报异常，把胸口留在画外，再降到持剑的手",
+      "tradeoff": "若需看懂交手过程，参考 108 秒的双人远景",
+      "windows": [
+        {
+          "section": "怎样延迟交代一次突发动作？",
+          "start_s": 166,
+          "end_s": 188.5
+        }
+      ]
+    },
+    {
+      "id": "002-06",
+      "question": "怎样判断绕拍有没有用？",
+      "keywords": [
+        "低机位",
+        "遮挡",
+        "投影"
+      ],
+      "evidence_and_conditions": "起点持剑的手与身体重叠",
+      "sequence": "比较起中末三处，等剑身投影拉长，让眼睛能从手走到胸口",
+      "tradeoff": "起幅已经清楚时继续绕可能令线索再次重叠",
+      "windows": [
+        {
+          "section": "怎样判断绕拍有没有用？",
+          "start_s": 181,
+          "end_s": 192
+        }
+      ]
+    },
+    {
+      "id": "002-07",
+      "question": "怎样让重复的警告改变含义？",
+      "keywords": [
+        "台词",
+        "回收"
+      ],
+      "evidence_and_conditions": "约 146 和 199 秒同一句话，后一次已看清伤口",
+      "sequence": "先让人猜后悔什么，行动产生后果，再让原话回来",
+      "tradeoff": "若中间只多一轮争论，重复更接近强调",
+      "windows": [
+        {
+          "section": "怎样让重复的警告改变含义？",
+          "start_s": 145,
+          "end_s": 149
+        },
+        {
+          "section": "警告重现",
+          "start_s": 194,
+          "end_s": 201
+        }
+      ]
+    }
+  ]
+}

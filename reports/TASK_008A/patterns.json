@@ -1,0 +1,362 @@
+[
+  {
+    "id": "M01",
+    "name": "停留后放宽",
+    "relation": "先静后动",
+    "methods": [
+      "hold",
+      "zoom",
+      "truck"
+    ],
+    "sequence": "先认局部，再放宽偏向一边，保留旧中心作证",
+    "caution": "若四边同步缩小，复核是否仅扩幅"
+  },
+  {
+    "id": "M02",
+    "name": "反摇抵消横移",
+    "relation": "构图补偿",
+    "methods": [
+      "truck",
+      "pan",
+      "tracking"
+    ],
+    "sequence": "先对准目标，侧移时向反侧摇，观察主体与远处错位",
+    "caution": "目标自行侧行也可造成同样的抵消"
+  },
+  {
+    "id": "M03",
+    "name": "追随中换面",
+    "relation": "依次接力",
+    "methods": [
+      "tracking",
+      "arc",
+      "pan"
+    ],
+    "sequence": "从正面或背面进入，等轮廓脱离再换到侧面",
+    "caution": "失配处不补连续圆弧"
+  },
+  {
+    "id": "M04",
+    "name": "固定位置看背景通过",
+    "relation": "主辅配合",
+    "methods": [
+      "tracking",
+      "dolly"
+    ],
+    "sequence": "先保住熟悉的轮廓，再放过有纵深的背景",
+    "caution": "静态人像配移动图层亦可成立"
+  },
+  {
+    "id": "M05",
+    "name": "遮挡后接回",
+    "relation": "依次接力",
+    "methods": [
+      "tracking",
+      "truck"
+    ],
+    "sequence": "先辨路径，近物擦过，沿未断的边线找回目标",
+    "caution": "遮挡后核实身份"
+  },
+  {
+    "id": "M06",
+    "name": "贴近动作再退让",
+    "relation": "主辅配合",
+    "methods": [
+      "tracking",
+      "arc"
+    ],
+    "sequence": "先看到支撑面，让动作暂占近景，再容纳复位",
+    "caution": "动作自身靠近不等于推轨"
+  },
+  {
+    "id": "M07",
+    "name": "后撤并升高",
+    "relation": "同段组合",
+    "methods": [
+      "dolly",
+      "pedestal"
+    ],
+    "sequence": "退开给环境，抬高打开上下遮挡",
+    "caution": "上边界变化也可能来自上仰"
+  },
+  {
+    "id": "M08",
+    "name": "越过后转向痕迹",
+    "relation": "依次接力",
+    "methods": [
+      "tracking",
+      "arc",
+      "pan"
+    ],
+    "sequence": "先贴近轮廓，再换朝向，最后给行迹留长边",
+    "caution": "尾迹连续性需另查"
+  },
+  {
+    "id": "M09",
+    "name": "标记引导尺度转换",
+    "relation": "分层变化",
+    "methods": [
+      "layers",
+      "zoom"
+    ],
+    "sequence": "保留标记，改变底图大小或方向，最后转交新文字",
+    "caution": "图层先后要分开量"
+  },
+  {
+    "id": "M10",
+    "name": "让表演独立完成变化",
+    "relation": "近固定",
+    "methods": [
+      "static",
+      "hold"
+    ],
+    "sequence": "建立边界，等待主体转向或变形，保留变化后的画面",
+    "caution": "微晃与真实固定分列"
+  },
+  {
+    "id": "M11",
+    "name": "跟随中收紧",
+    "relation": "同段组合",
+    "methods": [
+      "tracking",
+      "zoom",
+      "pan"
+    ],
+    "sequence": "先跟住方向，逐渐收窄，动作出口仍可见",
+    "caution": "放大可能来自主体走近"
+  },
+  {
+    "id": "M12",
+    "name": "先给参照再换角度",
+    "relation": "主辅配合",
+    "methods": [
+      "arc",
+      "tracking",
+      "pedestal"
+    ],
+    "sequence": "从侧面留下高度标尺，顶点之后换角度交代落点",
+    "caution": "坡顶早退会丢失尺度"
+  },
+  {
+    "id": "M13",
+    "name": "迎拍保留后方",
+    "relation": "构图补偿",
+    "methods": [
+      "dolly",
+      "tracking"
+    ],
+    "sequence": "后撤匹配前进，在主体旁边留下可读背景",
+    "caution": "不要求绝对锁定"
+  },
+  {
+    "id": "M14",
+    "name": "尾随中交给消失点",
+    "relation": "依次接力",
+    "methods": [
+      "tracking",
+      "dolly"
+    ],
+    "sequence": "先看物体，再让道路占更多画幅",
+    "caution": "轨道汇聚也会因俯角改变"
+  },
+  {
+    "id": "M15",
+    "name": "借重复边框进入纵深",
+    "relation": "主辅配合",
+    "methods": [
+      "pedestal",
+      "dolly"
+    ],
+    "sequence": "接近时保留内层框线，让最外层退出",
+    "caution": "仅能确认投影变化"
+  },
+  {
+    "id": "M16",
+    "name": "转至对齐或越过",
+    "relation": "方向转折",
+    "methods": [
+      "roll",
+      "pedestal"
+    ],
+    "sequence": "用长直线保持方向，在平行处停或穿过",
+    "caution": "转动底图可模拟滚转"
+  },
+  {
+    "id": "M17",
+    "name": "升高配下俯",
+    "relation": "构图补偿",
+    "methods": [
+      "pedestal",
+      "tilt",
+      "truck",
+      "pan"
+    ],
+    "sequence": "抬高看见平面，用下俯或反摇保留上沿",
+    "caution": "单纯下俯不能保证解除遮挡"
+  },
+  {
+    "id": "M18",
+    "name": "跟着选中物重构图",
+    "relation": "主辅配合",
+    "methods": [
+      "pan",
+      "tilt"
+    ],
+    "sequence": "先让局部动作触发选择，再跟它离开原群体",
+    "caution": "需比较动作与背景起动时点"
+  },
+  {
+    "id": "M19",
+    "name": "推进并降到对视高度",
+    "relation": "同段组合",
+    "methods": [
+      "dolly",
+      "pedestal",
+      "tilt"
+    ],
+    "sequence": "先保留桌面，推进降机时略上仰使脸不出框",
+    "caution": "近人前倾也会扩大"
+  },
+  {
+    "id": "M20",
+    "name": "高速转向后留住落幅",
+    "relation": "先动后静",
+    "methods": [
+      "tracking",
+      "arc",
+      "hold"
+    ],
+    "sequence": "换面时保留识别点，动作完成后参考背景决定何时减速",
+    "caution": "仅末帧清晰不能叫停稳"
+  },
+  {
+    "id": "M21",
+    "name": "推进与上仰",
+    "relation": "同段组合",
+    "methods": [
+      "dolly",
+      "tilt"
+    ],
+    "sequence": "沿长轴靠近，把下部细节交给上方目标",
+    "caution": "需核对目标自身抬头"
+  },
+  {
+    "id": "M22",
+    "name": "横移接下一组",
+    "relation": "依次接力",
+    "methods": [
+      "truck",
+      "pan"
+    ],
+    "sequence": "保留前组一角，移到相邻新组，等新结构可读",
+    "caution": "两组没有共同尺度时勿作大小比较"
+  },
+  {
+    "id": "M23",
+    "name": "推进到明暗界面",
+    "relation": "主辅配合",
+    "methods": [
+      "dolly"
+    ],
+    "sequence": "从暗框进入亮口，透视与明度一起变化",
+    "caution": "高亮不代表已见出口外部"
+  },
+  {
+    "id": "M24",
+    "name": "动作暂停后视点继续",
+    "relation": "错时",
+    "methods": [
+      "arc",
+      "hold"
+    ],
+    "sequence": "先让肢体展开，姿势趋稳后继续观察侧面",
+    "caution": "不能据此确认定格工艺"
+  },
+  {
+    "id": "M25",
+    "name": "横摇上仰接影子",
+    "relation": "同段组合",
+    "methods": [
+      "pan",
+      "tilt",
+      "tracking"
+    ],
+    "sequence": "先留一块亮地，让影子先入，再容纳来人",
+    "caution": "影子可能属于画外第三者"
+  },
+  {
+    "id": "M26",
+    "name": "运动中两次改换中心",
+    "relation": "方向转折",
+    "methods": [
+      "arc"
+    ],
+    "sequence": "沿两人关系线换面，保留至少一个连续外轮廓",
+    "caution": "人物自身换位也能造成左右反转"
+  },
+  {
+    "id": "M27",
+    "name": "拉开后交给观看者",
+    "relation": "依次接力",
+    "methods": [
+      "zoom"
+    ],
+    "sequence": "由被看物向外展开，露出两侧视线来源",
+    "caution": "人物是否看屏幕还要查朝向"
+  },
+  {
+    "id": "M28",
+    "name": "间歇后沿原方向续走",
+    "relation": "停后再起",
+    "methods": [
+      "tracking",
+      "layers"
+    ],
+    "sequence": "区分界面和移动底层，在同一地标上查停顿和重启",
+    "caution": "滚动内容会伪装成真实机位"
+  },
+  {
+    "id": "M29",
+    "name": "保留双人关系再收窄间隙",
+    "relation": "主辅配合",
+    "methods": [
+      "hold"
+    ],
+    "sequence": "先见两人和中间空隙，由人物运动盖住空隙",
+    "caution": "只能确认投影距离缩短"
+  },
+  {
+    "id": "M30",
+    "name": "环绕并接近",
+    "relation": "同段组合",
+    "methods": [
+      "arc",
+      "dolly"
+    ],
+    "sequence": "环绕时另查尺度，比较目标和远处两组变化",
+    "caution": "水面纹理不足时只作标签索引"
+  },
+  {
+    "id": "M31",
+    "name": "环绕并后撤",
+    "relation": "同段组合",
+    "methods": [
+      "arc",
+      "dolly"
+    ],
+    "sequence": "换面同时扩大周围环境范围",
+    "caution": "单一平面难以辨出轨迹"
+  },
+  {
+    "id": "M32",
+    "name": "反向折返",
+    "relation": "方向反转",
+    "methods": [
+      "pan",
+      "tilt",
+      "hold"
+    ],
+    "sequence": "沿同一轴检查反向前后的参照和留下的新信息",
+    "caution": "局部向量变号不能直接认定摇摄反转"
+  }
+]
